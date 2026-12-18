@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1080" viewBox="0 0 1600 1080" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+<path d="M0,0 L10,5 L0,10 z" fill="#334155"/></marker><style>
+.h1{font-size:34px;font-weight:700;fill:#0F172A}.h2{font-size:23px;font-weight:700;fill:#0F172A}
+.h3{font-size:17px;font-weight:700;fill:#0F172A}.t{font-size:15px;fill:#1E293B}.t2{font-size:14px;fill:#1E293B}
+.t2b{font-size:14px;font-weight:700;fill:#0F172A}.s{font-size:13px;fill:#475569}.th{font-size:13px;font-weight:700;fill:#FFFFFF}
+.tag{font-size:12px;font-weight:700;fill:#FFFFFF}.hw{font-size:19px;font-weight:700;fill:#FFFFFF}
+.m{font-family:Consolas, monospace;font-size:13px;fill:#1E293B}.big{font-size:40px;font-weight:700}
+</style></defs>
+<rect width="1600" height="1080" fill="#F8FAFC"/>
+<text x="48" y="56" class="h1">Study Architecture: Global Salmonella Typhi Genomic AMR Surveillance (2010-2026)</text>
+<text x="48" y="86" class="t">Four public data streams feed parallel trend modeling, robustness ablations, core-genome phylogenetics, and cross-platform validation.</text>
+<rect x="40" y="114" width="1520" height="228" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="54" y="126" width="82" height="22" rx="11" fill="#1E293B"/>
+<text x="95.0" y="141" class="tag" text-anchor="middle">LAYER 1</text>
+<text x="148" y="143" class="h2">Public Data Streams &amp; Assembly Quality Control</text>
+<rect x="48" y="166" width="359" height="160" rx="11" fill="#EFF6FF" stroke="#2563EB" stroke-width="1.5"/>
+<rect x="62" y="180" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.2"/>
+<g transform="translate(69,187)" fill="none" stroke="#2563EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v6c0 1.66 3.58 3 8 3s8-1.34 8-3V5"/><path d="M4 11v6c0 1.66 3.58 3 8 3s8-1.34 8-3v-6"/></g>
+<text x="112" y="198" class="h3">NCBI Pathogen Detection</text>
+<text x="112" y="217" class="s">PDG000000002.4271 (pinned)</text>
+<line x1="62" y1="232" x2="393" y2="232" stroke="#CBD5E1" stroke-width="1"/>
+<text x="64" y="260" class="t2b">21,163 deduplicated S. Typhi</text>
+<text x="64" y="284" class="s">7,375 post-2020 | 99.96% pass QC</text>
+<text x="64" y="309" class="s" style="fill:#2563EB">Primary surveillance cohort</text>
+<rect x="429" y="166" width="359" height="160" rx="11" fill="#ECFEFF" stroke="#0E7490" stroke-width="1.5"/>
+<rect x="443" y="180" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#0E7490" stroke-width="1.2"/>
+<g transform="translate(450,187)" fill="none" stroke="#0E7490" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><line x1="3" y1="12" x2="21" y2="12"/></g>
+<text x="493" y="198" class="h3">GTGC / Pathogenwatch</text>
+<text x="493" y="217" class="s">Carey et al. (2023) Zenodo</text>
+<line x1="443" y1="232" x2="774" y2="232" stroke="#CBD5E1" stroke-width="1"/>
+<text x="445" y="260" class="t2b">4,164 overlapping genomes</text>
+<text x="445" y="284" class="s">862 years &amp; 2,254 travel origins</text>
+<text x="445" y="309" class="s" style="fill:#0E7490">Lineage &amp; travel-origin recovery</text>
+<rect x="810" y="166" width="359" height="160" rx="11" fill="#FFFBEB" stroke="#D97706" stroke-width="1.5"/>
+<rect x="824" y="180" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+<g transform="translate(831,187)" fill="none" stroke="#D97706" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3h6M10 3v5.5L4.5 18a2 2 0 0 0 1.7 3h11.6a2 2 0 0 0 1.7-3L14 8.5V3"/><line x1="7.5" y1="14" x2="16.5" y2="14"/></g>
+<text x="874" y="198" class="h3">BV-BRC Taxon 90370</text>
+<text x="874" y="217" class="s">REST API + AMR phenotypes</text>
+<line x1="824" y1="232" x2="1155" y2="232" stroke="#CBD5E1" stroke-width="1"/>
+<text x="826" y="260" class="t2b">1,136 sp_gene genomes</text>
+<text x="826" y="284" class="s">166-172 lab AST (947 comp. excl.)</text>
+<text x="826" y="309" class="s" style="fill:#D97706">Strict Laboratory Method AST</text>
+<rect x="1191" y="166" width="359" height="160" rx="11" fill="#F5F3FF" stroke="#6D28D9" stroke-width="1.5"/>
+<rect x="1205" y="180" width="38" height="38" rx="9" fill="#FFFFFF" stroke="#6D28D9" stroke-width="1.2"/>
+<g transform="translate(1212,187)" fill="none" stroke="#6D28D9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="2"/><rect x="3" y="14" width="18" height="6" rx="2"/><circle cx="7" cy="7" r="1" fill="{col}"/><circle cx="7" cy="17" r="1" fill="{col}"/></g>
+<text x="1255" y="198" class="h3">ENA-Only WGS Reads</text>
+<text x="1255" y="217" class="s">Absent from Pathogen Detection</text>
+<line x1="1205" y1="232" x2="1536" y2="232" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1207" y="260" class="t2b">257 in-window runs assembled</text>
+<text x="1207" y="284" class="s">SPAdes 4.3 + AMRFinderPlus 4.2.7</text>
+<text x="1207" y="309" class="s" style="fill:#6D28D9">Independent external check</text>
+<line x1="227" y1="342" x2="227" y2="380" stroke="#2563EB" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="608" y1="342" x2="608" y2="380" stroke="#0E7490" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="989" y1="342" x2="989" y2="380" stroke="#6D28D9" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1370" y1="342" x2="1370" y2="380" stroke="#D97706" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="227" y1="360" x2="1370" y2="360" stroke="#64748B" stroke-width="1.6" stroke-dasharray="5 4"/>
+<rect x="40" y="386" width="1520" height="278" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="54" y="398" width="82" height="22" rx="11" fill="#2563EB"/>
+<text x="95.0" y="413" class="tag" text-anchor="middle">LAYER 2</text>
+<text x="148" y="415" class="h2">Core Analytical, Phylogenomic &amp; Validation Engines</text>
+<rect x="48" y="438" width="359" height="210" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M59,438 h337 a11,11 0 0 1 11,11 v41 h-359 v-41 a11,11 0 0 1 11,-11 z" fill="#2563EB"/>
+<g transform="translate(62,452)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="20" x2="20" y2="20"/><rect x="6" y="12" width="3" height="8" rx="1"/><rect x="11" y="7" width="3" height="13" rx="1"/><rect x="16" y="4" width="3" height="16" rx="1"/></g>
+<text x="96" y="463" class="h3" style="fill:#FFFFFF">A. Prevalence &amp; Trends</text>
+<text x="96" y="482" class="s" style="fill:#E2E8F0">7 AMR markers | 2010-2026</text>
+<text x="62" y="514" class="t2">- Wilson 95% CIs across 9 regions</text>
+<text x="62" y="539" class="t2">- Binomial GLM (n = 14,538)</text>
+<text x="62" y="564" class="t2">- BioProject-clustered SEs (214)</text>
+<text x="62" y="589" class="t2">- Benjamini-Hochberg FDR control</text>
+<line x1="62" y1="616" x2="393" y2="616" stroke="#CBD5E1" stroke-width="1"/>
+<text x="62" y="636" class="m" style="fill:#475569">Tables 1-3 | Figs 1-5, 7</text>
+<rect x="429" y="438" width="359" height="210" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M440,438 h337 a11,11 0 0 1 11,11 v41 h-359 v-41 a11,11 0 0 1 11,-11 z" fill="#0E7490"/>
+<g transform="translate(443,452)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 4.5-3 8.5-7 10-4-1.5-7-5.5-7-10V6l7-3z"/><polyline points="9 12 11 14 15 10"/></g>
+<text x="477" y="463" class="h3" style="fill:#FFFFFF">B. Robustness &amp; Bias</text>
+<text x="477" y="482" class="s" style="fill:#E2E8F0">Ablations &amp; GBD weighting</text>
+<text x="443" y="514" class="t2">- 6 model specs &amp; 14 rule variants</text>
+<text x="443" y="539" class="t2">- Post-emergence (2016-2026) check</text>
+<text x="443" y="564" class="t2">- AMRFinderPlus v4.2.5-locked</text>
+<text x="443" y="589" class="t2">- GBD 2017 incidence weighting</text>
+<line x1="443" y1="616" x2="774" y2="616" stroke="#CBD5E1" stroke-width="1"/>
+<text x="443" y="636" class="m" style="fill:#475569">Tables 4-5, T11 | Fig 8</text>
+<rect x="810" y="438" width="359" height="210" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M821,438 h337 a11,11 0 0 1 11,11 v41 h-359 v-41 a11,11 0 0 1 11,-11 z" fill="#6D28D9"/>
+<g transform="translate(824,452)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h5v12H4M9 12h4"/><circle cx="17" cy="12" r="4.5"/><path d="M17 7.5a4.5 4.5 0 0 1 4.5 4.5" stroke-width="3"/></g>
+<text x="858" y="463" class="h3" style="fill:#FFFFFF">C. Phylogeny &amp; Plasmids</text>
+<text x="858" y="482" class="s" style="fill:#E2E8F0">98 GenBank assemblies</text>
+<text x="824" y="514" class="t2">- 32 blaNDM + 50 XDR + 15 ESBL</text>
+<text x="824" y="539" class="t2">- SKA2 + IQ-TREE 2 (GTR+G, 1000)</text>
+<text x="824" y="564" class="t2">- Mykrobe GenoTyphi subclades</text>
+<text x="824" y="589" class="t2">- ABRicate PlasmidFinder contigs</text>
+<line x1="824" y1="616" x2="1155" y2="616" stroke="#CBD5E1" stroke-width="1"/>
+<text x="824" y="636" class="m" style="fill:#475569">Tables T13, S24, S27 | Fig 10</text>
+<rect x="1191" y="438" width="359" height="210" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<path d="M1202,438 h337 a11,11 0 0 1 11,11 v41 h-359 v-41 a11,11 0 0 1 11,-11 z" fill="#D97706"/>
+<g transform="translate(1205,452)" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="12" r="6"/><circle cx="15" cy="12" r="6"/></g>
+<text x="1239" y="463" class="h3" style="fill:#FFFFFF">D. Validation &amp; Pilot</text>
+<text x="1239" y="482" class="s" style="fill:#E2E8F0">AST, 3-platform &amp; ENA</text>
+<text x="1205" y="514" class="t2">- Lab AST (amp, chl, sxt, cip)</text>
+<text x="1205" y="539" class="t2">- Pre-2012 CLSI breakpoint audit</text>
+<text x="1205" y="564" class="t2">- BV-BRC (1,136) &amp; GTGC (4,164)</text>
+<text x="1205" y="589" class="t2">- ENA pilot geo-standardisation</text>
+<line x1="1205" y1="616" x2="1536" y2="616" stroke="#CBD5E1" stroke-width="1"/>
+<text x="1205" y="636" class="m" style="fill:#475569">Tables 6-8, T9-T10 | Figs 6, 9</text>
+<line x1="227" y1="664" x2="227" y2="700" stroke="#2563EB" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="608" y1="664" x2="608" y2="700" stroke="#0E7490" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="989" y1="664" x2="989" y2="700" stroke="#6D28D9" stroke-width="2" marker-end="url(#ar)"/>
+<line x1="1370" y1="664" x2="1370" y2="700" stroke="#D97706" stroke-width="2" marker-end="url(#ar)"/>
+<rect x="40" y="706" width="1520" height="268" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="54" y="718" width="82" height="22" rx="11" fill="#047857"/>
+<text x="95.0" y="733" class="tag" text-anchor="middle">LAYER 3</text>
+<text x="148" y="735" class="h2">Verified Headline Findings</text>
+<rect x="48" y="758" width="359" height="198" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="48" y="758" width="359.0" height="6" rx="3" fill="#2563EB"/>
+<text x="64" y="790" class="h3">ESBL/AmpC Surge</text>
+<text x="64" y="838" class="big" style="fill:#2563EB">+20% / yr</text>
+<text x="64" y="866" class="t2b">OR 1.20 (1.13-1.27), q &lt; 0.001</text>
+<text x="64" y="890" class="s">GBD-weighted: 13.1% (vs 6.5% crude)</text>
+<rect x="64" y="914" width="143" height="22" rx="11" fill="#047857"/>
+<text x="135.6" y="929" class="tag" text-anchor="middle">ROBUST: ALL SPECS</text>
+<rect x="429" y="758" width="359" height="198" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="429" y="758" width="359.0" height="6" rx="3" fill="#6D28D9"/>
+<text x="445" y="790" class="h3">Independent blaNDM-5</text>
+<text x="445" y="838" class="big" style="fill:#6D28D9">31/32</text>
+<text x="445" y="866" class="t2b">H58 subclade 4.3.1.1 (India)</text>
+<text x="445" y="890" class="s">30/32 IncX3 + IncFIB(K); XDR = 4.3.1.1.P1/IncY</text>
+<rect x="445" y="914" width="113" height="22" rx="11" fill="#6D28D9"/>
+<text x="501.4" y="929" class="tag" text-anchor="middle">36/36 PASS QC</text>
+<rect x="810" y="758" width="359" height="198" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="810" y="758" width="359.0" height="6" rx="3" fill="#0E7490"/>
+<text x="826" y="790" class="h3">3-Platform Benchmark</text>
+<text x="826" y="838" class="big" style="fill:#0E7490">κ = 0.92</text>
+<text x="826" y="866" class="t2b">BV-BRC 97.0% (n = 1,136)</text>
+<text x="826" y="890" class="s">GTGC/Pathogenwatch: κ = 0.975-1.00 (n = 4,164)</text>
+<rect x="826" y="914" width="196" height="22" rx="11" fill="#B91C1C"/>
+<text x="924.2" y="929" class="tag" text-anchor="middle">qnrB MISLABEL (κ = 0.04)</text>
+<rect x="1191" y="758" width="359" height="198" rx="11" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.2"/>
+<rect x="1191" y="758" width="359.0" height="6" rx="3" fill="#D97706"/>
+<text x="1207" y="790" class="h3">Lab AST &amp; Pilot QC</text>
+<text x="1207" y="838" class="big" style="fill:#D97706">95-100%</text>
+<text x="1207" y="866" class="t2b">Sensitivity: amp, chl, sxt, cip</text>
+<text x="1207" y="890" class="s">5/6 gyrB S464F = pre-2012 CLSI; Iraq 2019 = contam.</text>
+<rect x="1207" y="914" width="136" height="22" rx="11" fill="#D97706"/>
+<text x="1274.8" y="929" class="tag" text-anchor="middle">BREAKPOINT AUDIT</text>
+<text x="48" y="998" class="s">Source: NCBI Pathogen Detection PDG000000002.4271, GTGC (Zenodo 7487862), BV-BRC taxon 90370, ENA WGS. All numbers asserted from results/summary_master.json.</text>
+</svg>
