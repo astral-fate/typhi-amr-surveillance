@@ -1,0 +1,308 @@
+{
+  "dataset": {
+    "release": "PDG000000002.4271",
+    "primary_genomes": 21163,
+    "post_2020_genomes": 7375,
+    "new_vs_gtgc_post_2020": 7374,
+    "qc_pass_count": 21154,
+    "qc_pass_pct": 99.96,
+    "countries": 68,
+    "bioprojects": 304
+  },
+  "prevalence_crude_vs_gbd": [
+    {
+      "marker": "MDR",
+      "crude_all_pct": 23.01,
+      "crude_endemic_pct": 27.04,
+      "gbd_weighted_pct": 27.61,
+      "gbd_ci_lo": 26.25,
+      "gbd_ci_hi": 28.97,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "CipNS",
+      "crude_all_pct": 66.12,
+      "crude_endemic_pct": 46.9,
+      "gbd_weighted_pct": 77.59,
+      "gbd_ci_lo": 76.47,
+      "gbd_ci_hi": 78.7,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "CipR",
+      "crude_all_pct": 13.34,
+      "crude_endemic_pct": 10.83,
+      "gbd_weighted_pct": 21.21,
+      "gbd_ci_lo": 19.81,
+      "gbd_ci_hi": 22.62,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "ESBL",
+      "crude_all_pct": 6.53,
+      "crude_endemic_pct": 6.44,
+      "gbd_weighted_pct": 13.14,
+      "gbd_ci_lo": 11.97,
+      "gbd_ci_hi": 14.32,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "XDR",
+      "crude_all_pct": 3.7,
+      "crude_endemic_pct": 1.61,
+      "gbd_weighted_pct": 3.15,
+      "gbd_ci_lo": 2.53,
+      "gbd_ci_hi": 3.77,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "AziR",
+      "crude_all_pct": 0.88,
+      "crude_endemic_pct": 0.81,
+      "gbd_weighted_pct": 1.47,
+      "gbd_ci_lo": 1.05,
+      "gbd_ci_hi": 1.9,
+      "n_endemic": 6290
+    },
+    {
+      "marker": "Carbapenemase",
+      "crude_all_pct": 0.17,
+      "crude_endemic_pct": 0.49,
+      "gbd_weighted_pct": 1.02,
+      "gbd_ci_lo": 0.67,
+      "gbd_ci_hi": 1.38,
+      "n_endemic": 6290
+    }
+  ],
+  "trends_primary_all_regions": [
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "MDR",
+      "n": 14538,
+      "events": 3223,
+      "or_yr": 0.987,
+      "ci_lo": 0.918,
+      "ci_hi": 1.061,
+      "p": 0.7217163035179096
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "CipNS",
+      "n": 14538,
+      "events": 10568,
+      "or_yr": 1.079,
+      "ci_lo": 0.973,
+      "ci_hi": 1.198,
+      "p": 0.1507015188987849
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "CipR",
+      "n": 14538,
+      "events": 2260,
+      "or_yr": 1.089,
+      "ci_lo": 1.038,
+      "ci_hi": 1.143,
+      "p": 0.0005554527385009
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "ESBL",
+      "n": 14538,
+      "events": 1221,
+      "or_yr": 1.195,
+      "ci_lo": 1.125,
+      "ci_hi": 1.27,
+      "p": 7.244661501648633e-09
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "XDR",
+      "n": 14538,
+      "events": 667,
+      "or_yr": 1.121,
+      "ci_lo": 1.059,
+      "ci_hi": 1.186,
+      "p": 7.181588510036209e-05
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "AziR",
+      "n": 14538,
+      "events": 160,
+      "or_yr": 1.11,
+      "ci_lo": 0.955,
+      "ci_hi": 1.289,
+      "p": 0.1739197997176509
+    },
+    {
+      "specification": "Primary (PD year & region)",
+      "marker": "Carbapenemase",
+      "n": 14538,
+      "events": 36,
+      "or_yr": 1.591,
+      "ci_lo": 1.242,
+      "ci_hi": 2.038,
+      "p": 0.0002360926840177
+    }
+  ],
+  "trends_gbd_weighted": [
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "MDR",
+      "n": 4769,
+      "events": 1414,
+      "or_yr": 0.916,
+      "ci_lo": 0.795,
+      "ci_hi": 1.055,
+      "p": 0.2234811828042395
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "CipNS",
+      "n": 4769,
+      "events": 2124,
+      "or_yr": 0.947,
+      "ci_lo": 0.824,
+      "ci_hi": 1.088,
+      "p": 0.4403211547424807
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "CipR",
+      "n": 4769,
+      "events": 587,
+      "or_yr": 1.245,
+      "ci_lo": 1.073,
+      "ci_hi": 1.444,
+      "p": 0.0038399627623079
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "ESBL",
+      "n": 4769,
+      "events": 395,
+      "or_yr": 1.482,
+      "ci_lo": 1.159,
+      "ci_hi": 1.893,
+      "p": 0.0016729805982868
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "XDR",
+      "n": 4769,
+      "events": 97,
+      "or_yr": 1.112,
+      "ci_lo": 0.993,
+      "ci_hi": 1.245,
+      "p": 0.0658084628736906
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "AziR",
+      "n": 4769,
+      "events": 50,
+      "or_yr": 0.966,
+      "ci_lo": 0.839,
+      "ci_hi": 1.112,
+      "p": 0.6269221798118175
+    },
+    {
+      "specification": "GBD 2017 burden-weighted (endemic countries)",
+      "marker": "Carbapenemase",
+      "n": 4769,
+      "events": 31,
+      "or_yr": 3.19,
+      "ci_lo": 1.29,
+      "ci_hi": 7.892,
+      "p": 0.01206338943072
+    }
+  ],
+  "trends_post_emergence_2016_2026": [
+    {
+      "analysis": "Post-emergence (2016-2026)",
+      "marker": "ESBL",
+      "n": 12941,
+      "events": 1215,
+      "clusters": 188,
+      "or_yr": 1.161,
+      "ci_lo": 1.091,
+      "ci_hi": 1.236,
+      "p": 2.59464914885675e-06
+    },
+    {
+      "analysis": "Post-emergence (2016-2026)",
+      "marker": "XDR",
+      "n": 12941,
+      "events": 665,
+      "clusters": 188,
+      "or_yr": 1.07,
+      "ci_lo": 1.01,
+      "ci_hi": 1.133,
+      "p": 0.0211227506655212
+    },
+    {
+      "analysis": "Post-emergence (2016-2026)",
+      "marker": "CipR",
+      "n": 12941,
+      "events": 2131,
+      "clusters": 188,
+      "or_yr": 1.083,
+      "ci_lo": 1.022,
+      "ci_hi": 1.147,
+      "p": 0.0065807783905631
+    }
+  ],
+  "phylogeny_plasmids": {
+    "n_assemblies": 98,
+    "ndm_n": 32,
+    "ndm_4311_n": 31,
+    "ndm_incx3_n": 30,
+    "xdr_n": 50,
+    "xdr_4311p1_n": 50,
+    "xdr_incy_n": 37,
+    "ndm_qc_pass": 36,
+    "ndm_total_primary": 36
+  },
+  "concordance": {
+    "bvbrc_expanded_n": 1136,
+    "bvbrc_overall_agree_pct": 96.95,
+    "bvbrc_overall_kappa": 0.92,
+    "bvbrc_qnrb_kappa": 0.037,
+    "bvbrc_qrdr_kappa": -0.078,
+    "gtgc_n": 4164,
+    "gtgc_markers": [
+      {
+        "marker": "MDR",
+        "agreement_pct": 99.74,
+        "kappa": 0.993
+      },
+      {
+        "marker": "CipNS",
+        "agreement_pct": 99.88,
+        "kappa": 0.997
+      },
+      {
+        "marker": "CipR",
+        "agreement_pct": 99.4,
+        "kappa": 0.975
+      },
+      {
+        "marker": "XDR",
+        "agreement_pct": 99.98,
+        "kappa": 0.996
+      },
+      {
+        "marker": "AziR",
+        "agreement_pct": 100.0,
+        "kappa": 1.0
+      }
+    ]
+  },
+  "pilot": {
+    "in_window_n": 257,
+    "region_mappable_n": 247,
+    "positive_control": "SRR10279247",
+    "positive_control_exact_match": true
+  }
+}

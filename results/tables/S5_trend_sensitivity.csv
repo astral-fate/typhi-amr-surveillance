@@ -1,0 +1,281 @@
+analysis,region,marker,or_per_year,lo,hi,p,n,events,n_clusters,exploratory_lt20_clusters,q_bh
+endemic countries only,South Asia,MDR,0.9350690317756951,0.8260266056353074,1.0585059708984306,0.2885892070071705,1441,208,65.0,False,0.43288381051075575
+endemic countries only,South Asia,CipNS,0.9808921931545279,0.7997338473136136,1.2030871243269952,0.8530762665713745,1441,1308,65.0,False,0.8781451055535201
+endemic countries only,South Asia,CipR,1.2432173206491943,1.0572748417647218,1.4618614245869908,0.008443420942443446,1441,486,65.0,False,0.028948871802663242
+endemic countries only,South Asia,ESBL,1.810953095071215,1.3013161232676609,2.5201801882796304,0.00042824550013605367,1441,374,65.0,False,0.004559167393374719
+endemic countries only,South Asia,XDR,1.1142498286069893,0.9714015887774924,1.2781044368202004,0.12222886662582846,1441,86,65.0,False,0.2256532922322987
+endemic countries only,South Asia,AziR,0.9064054305638549,0.7868343670977879,1.0441470770855923,0.1733636438821825,1441,37,65.0,False,0.29719481808374143
+endemic countries only,South Asia,Carbapenemase,16.07019689508957,2.660760684129428,97.05917175765981,0.0024734154167325904,1441,31,65.0,False,0.009893661666930361
+endemic countries only,Southeast Asia,MDR,0.46042309886802846,0.290666105243583,0.7293228420754034,0.0009498265402863999,241,143,8.0,True,0.004559167393374719
+endemic countries only,Southeast Asia,CipNS,0.9602594804455653,0.7576641354917091,1.2170277390616666,0.7373109476358709,241,215,8.0,True,0.8426410830124239
+endemic countries only,Southeast Asia,CipR,2.441514601816174,1.4389544613730105,4.142586656421201,0.0009359305713463714,241,52,8.0,True,0.004559167393374719
+endemic countries only,Southeast Asia,ESBL,,,,,241,0,,False,
+endemic countries only,Southeast Asia,XDR,,,,,241,0,,False,
+endemic countries only,Southeast Asia,AziR,,,,,241,6,,False,
+endemic countries only,Southeast Asia,Carbapenemase,,,,,241,0,,False,
+endemic countries only,East Asia,MDR,,,,,264,9,,False,
+endemic countries only,East Asia,CipNS,1.0820288246480099,0.9835166996910243,1.1904082337767734,0.10550397189793824,264,85,8.0,True,0.21100794379587648
+endemic countries only,East Asia,CipR,,,,,264,4,,False,
+endemic countries only,East Asia,ESBL,,,,,264,2,,False,
+endemic countries only,East Asia,XDR,,,,,264,2,,False,
+endemic countries only,East Asia,AziR,,,,,264,0,,False,
+endemic countries only,East Asia,Carbapenemase,,,,,264,0,,False,
+endemic countries only,Sub-Saharan Africa,MDR,0.9567861483454275,0.8671140720882813,1.0557316080236294,0.3789502113859404,1507,1047,25.0,False,0.5052669485145872
+endemic countries only,Sub-Saharan Africa,CipNS,0.8918540572649504,0.8106695275107848,0.9811688147478463,0.018752979871595212,1507,477,25.0,False,0.0500079463242539
+endemic countries only,Sub-Saharan Africa,CipR,0.9331212986423789,0.8312542183923795,1.0474718067163338,0.24054232573738177,1507,39,25.0,False,0.38486772117981083
+endemic countries only,Sub-Saharan Africa,ESBL,,,,,1507,9,,False,
+endemic countries only,Sub-Saharan Africa,XDR,,,,,1507,6,,False,
+endemic countries only,Sub-Saharan Africa,AziR,,,,,1507,5,,False,
+endemic countries only,Sub-Saharan Africa,Carbapenemase,,,,,1507,0,,False,
+endemic countries only,North Africa & Middle East,MDR,,,,,24,5,,False,
+endemic countries only,North Africa & Middle East,CipNS,1.6748449706241098,1.355346085650195,2.06966007082921,1.7921057614154148e-06,24,11,7.0,True,4.3010538273969956e-05
+endemic countries only,North Africa & Middle East,CipR,,,,,24,4,,False,
+endemic countries only,North Africa & Middle East,ESBL,,,,,24,9,,False,
+endemic countries only,North Africa & Middle East,XDR,,,,,24,3,,False,
+endemic countries only,North Africa & Middle East,AziR,,,,,24,0,,False,
+endemic countries only,North Africa & Middle East,Carbapenemase,,,,,24,0,,False,
+endemic countries only,Latin America & Caribbean,MDR,,,,,128,0,,False,
+endemic countries only,Latin America & Caribbean,CipNS,0.946364987802143,0.8138221788879458,1.1004943258754136,0.4739333905916985,128,16,29.0,False,0.5986527039053033
+endemic countries only,Latin America & Caribbean,CipR,,,,,128,2,,False,
+endemic countries only,Latin America & Caribbean,ESBL,,,,,128,1,,False,
+endemic countries only,Latin America & Caribbean,XDR,,,,,128,0,,False,
+endemic countries only,Latin America & Caribbean,AziR,,,,,128,0,,False,
+endemic countries only,Latin America & Caribbean,Carbapenemase,,,,,128,0,,False,
+endemic countries only,Oceania,MDR,,,,,1164,2,,False,
+endemic countries only,Oceania,CipNS,1.0128440809310626,0.8603756295068715,1.1923316945472546,0.8781451055535201,1164,12,6.0,True,0.8781451055535201
+endemic countries only,Oceania,CipR,,,,,1164,0,,False,
+endemic countries only,Oceania,ESBL,,,,,1164,0,,False,
+endemic countries only,Oceania,XDR,,,,,1164,0,,False,
+endemic countries only,Oceania,AziR,,,,,1164,2,,False,
+endemic countries only,Oceania,Carbapenemase,,,,,1164,0,,False,
+endemic countries only,Europe,MDR,,,,,0,0,,False,
+endemic countries only,Europe,CipNS,,,,,0,0,,False,
+endemic countries only,Europe,CipR,,,,,0,0,,False,
+endemic countries only,Europe,ESBL,,,,,0,0,,False,
+endemic countries only,Europe,XDR,,,,,0,0,,False,
+endemic countries only,Europe,AziR,,,,,0,0,,False,
+endemic countries only,Europe,Carbapenemase,,,,,0,0,,False,
+endemic countries only,North America,MDR,,,,,0,0,,False,
+endemic countries only,North America,CipNS,,,,,0,0,,False,
+endemic countries only,North America,CipR,,,,,0,0,,False,
+endemic countries only,North America,ESBL,,,,,0,0,,False,
+endemic countries only,North America,XDR,,,,,0,0,,False,
+endemic countries only,North America,AziR,,,,,0,0,,False,
+endemic countries only,North America,Carbapenemase,,,,,0,0,,False,
+endemic countries only,All regions,MDR,1.021084191861777,0.8728277232589602,1.19452315627317,0.7943423769014691,4769,1414,143.0,False,0.8665553202561482
+endemic countries only,All regions,CipNS,0.9379498963321717,0.8219518852019548,1.0703181340272439,0.3415690383561737,4769,2124,143.0,False,0.4822151129734217
+endemic countries only,All regions,CipR,1.1745425260248776,0.9722464955694666,1.4189304376282341,0.09528505326572816,4769,587,143.0,False,0.20923943099856418
+endemic countries only,All regions,ESBL,1.3631810162917894,1.0716905232467382,1.7339543859626754,0.011600597412221284,4769,395,143.0,False,0.03480179223666385
+endemic countries only,All regions,XDR,1.1049762101507463,0.9824729328188636,1.242754262446652,0.09590140587434191,4769,97,143.0,False,0.20923943099856418
+endemic countries only,All regions,AziR,0.9695472765910834,0.8339229229567053,1.1272287829818892,0.6874966793431274,4769,50,143.0,False,0.8249960152117528
+endemic countries only,All regions,Carbapenemase,2.1244566648433905,1.365391404005108,3.3055108649128546,0.0008353225706426306,4769,31,143.0,False,0.004559167393374719
+exclude isolates with partial/HMM hits,South Asia,MDR,0.9172163997322688,0.8068953409958186,1.0426208718711447,0.18628865633981606,1395,175,64.0,False,0.25943593968126494
+exclude isolates with partial/HMM hits,South Asia,CipNS,0.9770353762551142,0.7983608385699338,1.1956975847711908,0.8216170268208693,1395,1262,64.0,False,0.858133339124019
+exclude isolates with partial/HMM hits,South Asia,CipR,1.2419499383886696,1.052132670697733,1.4660125024353963,0.010451320495103465,1395,453,64.0,False,0.018892771664225493
+exclude isolates with partial/HMM hits,South Asia,ESBL,1.9213285867404968,1.401021906323212,2.6348649664687076,5.06232961223025e-05,1395,340,64.0,False,0.00014870593235926359
+exclude isolates with partial/HMM hits,South Asia,XDR,1.1294026093363774,0.989873395203975,1.2885993907463045,0.07049507760271997,1395,64,64.0,False,0.11425064301130479
+exclude isolates with partial/HMM hits,South Asia,AziR,0.9100532789427618,0.7893306538173915,1.049239588642749,0.19427373505539935,1395,37,64.0,False,0.26088187278867914
+exclude isolates with partial/HMM hits,South Asia,Carbapenemase,17.12277575476173,2.6225952796295005,111.7936312267273,0.0030052115884998533,1395,30,64.0,False,0.00588520602747888
+exclude isolates with partial/HMM hits,Southeast Asia,MDR,0.5284034981267248,0.41519333282889054,0.6724825153867,2.1559066367132823e-07,256,144,10.0,True,7.79443168657879e-07
+exclude isolates with partial/HMM hits,Southeast Asia,CipNS,0.9675702169922026,0.7689067277702252,1.2175626652731062,0.7785871817189398,256,228,10.0,True,0.8316726713815947
+exclude isolates with partial/HMM hits,Southeast Asia,CipR,2.0326995247551363,1.5998841243469384,2.582604136800443,6.3658607710509045e-09,256,59,10.0,True,2.991954562393925e-08
+exclude isolates with partial/HMM hits,Southeast Asia,ESBL,,,,,256,1,,False,
+exclude isolates with partial/HMM hits,Southeast Asia,XDR,,,,,256,0,,False,
+exclude isolates with partial/HMM hits,Southeast Asia,AziR,,,,,256,9,,False,
+exclude isolates with partial/HMM hits,Southeast Asia,Carbapenemase,,,,,256,0,,False,
+exclude isolates with partial/HMM hits,East Asia,MDR,1.0577555068190454,0.9389993203651519,1.1915309073609615,0.3554271023372255,355,12,16.0,True,0.4514884813472865
+exclude isolates with partial/HMM hits,East Asia,CipNS,1.0482983385226379,0.8864030599081918,1.2397626500332066,0.5815580495334314,355,157,16.0,True,0.6666641055627139
+exclude isolates with partial/HMM hits,East Asia,CipR,0.9450823379057709,0.7825424760478904,1.1413829316107007,0.5574662929103493,355,39,16.0,True,0.6550228941696604
+exclude isolates with partial/HMM hits,East Asia,ESBL,,,,,355,1,,False,
+exclude isolates with partial/HMM hits,East Asia,XDR,,,,,355,1,,False,
+exclude isolates with partial/HMM hits,East Asia,AziR,,,,,355,0,,False,
+exclude isolates with partial/HMM hits,East Asia,Carbapenemase,,,,,355,0,,False,
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,MDR,0.978562661850939,0.8901030185152894,1.0758135443311572,0.6539463241900896,1220,777,25.0,False,0.7317970770698622
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,CipNS,0.9085235047837447,0.799531144047461,1.0323737416481948,0.14119631417406445,1220,234,25.0,False,0.22120755887270097
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,CipR,0.9996139871146354,0.862750050258232,1.158189585658253,0.9958994534554273,1220,12,25.0,False,0.9958994534554273
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,ESBL,,,,,1220,7,,False,
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,XDR,,,,,1220,4,,False,
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,AziR,,,,,1220,5,,False,
+exclude isolates with partial/HMM hits,Sub-Saharan Africa,Carbapenemase,,,,,1220,0,,False,
+exclude isolates with partial/HMM hits,North Africa & Middle East,MDR,0.9907675029449011,0.8007973135402343,1.2258036188358856,0.9319416183039476,54,17,11.0,True,0.9522012187018596
+exclude isolates with partial/HMM hits,North Africa & Middle East,CipNS,1.6673773790438775,1.26839603462997,2.191860624160879,0.00024846942486480563,54,41,11.0,True,0.0005839031484322932
+exclude isolates with partial/HMM hits,North Africa & Middle East,CipR,1.438620152786379,1.1939487776130309,1.7334311009059788,0.0001314244480015513,54,22,11.0,True,0.00032510258189857427
+exclude isolates with partial/HMM hits,North Africa & Middle East,ESBL,1.1700986868489012,0.9136816127158445,1.4984770601828048,0.21323882167906738,54,21,11.0,True,0.2783951283032269
+exclude isolates with partial/HMM hits,North Africa & Middle East,XDR,1.1617496738573403,0.9489725208887397,1.4222353914354013,0.14634513718262743,54,13,11.0,True,0.22187811121237064
+exclude isolates with partial/HMM hits,North Africa & Middle East,AziR,,,,,54,0,,False,
+exclude isolates with partial/HMM hits,North Africa & Middle East,Carbapenemase,,,,,54,0,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,MDR,,,,,126,0,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,CipNS,0.9418199414237234,0.8103927710087967,1.0945615925956442,0.43439471274660435,126,16,29.0,False,0.5372776710286948
+exclude isolates with partial/HMM hits,Latin America & Caribbean,CipR,,,,,126,2,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,ESBL,,,,,126,1,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,XDR,,,,,126,0,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,AziR,,,,,126,0,,False,
+exclude isolates with partial/HMM hits,Latin America & Caribbean,Carbapenemase,,,,,126,0,,False,
+exclude isolates with partial/HMM hits,Oceania,MDR,1.2239320160068135,1.0918027431544939,1.372051489336228,0.0005264743038425749,2153,68,15.0,True,0.0011247405582091373
+exclude isolates with partial/HMM hits,Oceania,CipNS,1.4692427677409712,1.2790624363816274,1.6877004977691927,5.3253270537836296e-08,2153,834,15.0,True,2.085753096065255e-07
+exclude isolates with partial/HMM hits,Oceania,CipR,1.3398242144368222,1.154307852368533,1.5551561239991647,0.00011948145073639273,2153,160,15.0,True,0.0003119793435894699
+exclude isolates with partial/HMM hits,Oceania,ESBL,1.6080556817162628,1.3716254132523928,1.8852399864540375,4.782054281976576e-09,2153,43,15.0,True,2.4972950139211008e-08
+exclude isolates with partial/HMM hits,Oceania,XDR,1.3356146439630951,1.1738600814530686,1.5196585226413846,1.1140996022381341e-05,2153,20,15.0,True,3.7401915217994506e-05
+exclude isolates with partial/HMM hits,Oceania,AziR,1.7196501257683514,1.4574306017757792,2.0290479364519762,1.3415532766607029e-10,2153,10,15.0,True,7.88162550038163e-10
+exclude isolates with partial/HMM hits,Oceania,Carbapenemase,,,,,2153,0,,False,
+exclude isolates with partial/HMM hits,Europe,MDR,0.9928968371988668,0.9736345736744905,1.0125401829137433,0.47572891085854563,4236,1044,33.0,False,0.573314328470555
+exclude isolates with partial/HMM hits,Europe,CipNS,1.175127650077308,1.1408014181314652,1.210486743817388,1.4174558882916638e-26,4236,3879,33.0,False,1.3324085349941639e-25
+exclude isolates with partial/HMM hits,Europe,CipR,1.0522966369981022,1.0440339246104489,1.0606247422953072,8.225258184313795e-37,4236,694,33.0,False,9.664678366568709e-36
+exclude isolates with partial/HMM hits,Europe,ESBL,1.1862131567256684,1.1745625077116355,1.197979370149051,4.734675538202181e-252,4236,363,33.0,False,1.1126487514775126e-250
+exclude isolates with partial/HMM hits,Europe,XDR,1.1734866103520993,1.1589148085839558,1.1882416330137868,5.7457698282575856e-139,4236,230,33.0,False,9.001706064270218e-138
+exclude isolates with partial/HMM hits,Europe,AziR,1.2458190541569507,1.2312739980622458,1.2605359311925113,1.3744093434727997e-294,4236,53,33.0,False,6.459723914322159e-293
+exclude isolates with partial/HMM hits,Europe,Carbapenemase,,,,,4236,5,,False,
+exclude isolates with partial/HMM hits,North America,MDR,0.9851360126164777,0.9734276206887927,0.9969852331364673,0.014090006949902688,4093,437,14.0,True,0.023651083094479514
+exclude isolates with partial/HMM hits,North America,CipNS,1.0881019085356767,1.0449118784671512,1.133077140529609,4.3887313353001846e-05,4093,3323,14.0,True,0.00013751358183940578
+exclude isolates with partial/HMM hits,North America,CipR,1.0454288410966175,1.03513739495744,1.0558226058885183,1.3452029539161427e-18,4093,552,14.0,True,1.0537423139009786e-17
+exclude isolates with partial/HMM hits,North America,ESBL,1.1284008988827945,1.0819170616439033,1.176881882854143,1.8185913119200677e-08,4093,206,14.0,True,7.770344696385743e-08
+exclude isolates with partial/HMM hits,North America,XDR,1.0547497403029409,1.0111689346894184,1.1002088538359083,0.013289560474083527,4093,120,14.0,True,0.023133679343775027
+exclude isolates with partial/HMM hits,North America,AziR,1.263379326080222,1.078601951760553,1.4798112676892805,0.0037567108630007077,4093,43,14.0,True,0.007062616422441331
+exclude isolates with partial/HMM hits,North America,Carbapenemase,,,,,4093,0,,False,
+exclude isolates with partial/HMM hits,All regions,MDR,0.9881108140251089,0.913585952367496,1.068714966843771,0.7649824803572328,13888,2674,211.0,False,0.8316726713815947
+exclude isolates with partial/HMM hits,All regions,CipNS,1.0787459145762681,0.9724360058260517,1.1966779728877595,0.1521545256284452,13888,9974,211.0,False,0.2234769595167789
+exclude isolates with partial/HMM hits,All regions,CipR,1.088532059599483,1.0358683939600812,1.1438731519223801,0.0007998848230521931,13888,1993,211.0,False,0.0016345472471066555
+exclude isolates with partial/HMM hits,All regions,ESBL,1.2213872520807183,1.1510370065726454,1.2960372351426537,3.912367290202267e-11,13888,983,211.0,False,2.6268751805643794e-10
+exclude isolates with partial/HMM hits,All regions,XDR,1.1466385631901652,1.071041990621696,1.2275709132856971,8.412374239941918e-05,13888,452,211.0,False,0.00023257740545721772
+exclude isolates with partial/HMM hits,All regions,AziR,1.105905656455856,0.9520928333020027,1.2845673007950427,0.1876770627481491,13888,157,211.0,False,0.25943593968126494
+exclude isolates with partial/HMM hits,All regions,Carbapenemase,1.576968507875754,1.2302631886657118,2.021380219893424,0.0003232116822503666,13888,35,211.0,False,0.0007233785269412967
+2015-2025 only,South Asia,MDR,0.8420128234182175,0.6744975856289581,1.051131404925046,0.1286646763137257,1078,136,60.0,False,0.18262083089690098
+2015-2025 only,South Asia,CipNS,0.912243450705067,0.7515098650676175,1.107354875879655,0.35299157545642657,1078,976,60.0,False,0.3982469056431479
+2015-2025 only,South Asia,CipR,1.4272401391813203,1.0773491735153624,1.8907652829431238,0.013166740323976227,1078,436,60.0,False,0.023173462970198157
+2015-2025 only,South Asia,ESBL,1.7914274576651539,1.2599495892812271,2.54709582302211,0.0011668380195863836,1078,374,60.0,False,0.0030200513448118164
+2015-2025 only,South Asia,XDR,0.9129896727003097,0.7194854218561815,1.1585365278242394,0.4538138061095932,1078,86,60.0,False,0.47542398735290714
+2015-2025 only,South Asia,AziR,0.5224346992134349,0.33306418061349063,0.8194757371972318,0.004701094852378572,1078,25,60.0,False,0.009849913024031293
+2015-2025 only,South Asia,Carbapenemase,16.070196895015428,2.6570841104760543,97.19347130426144,0.0024925071917140697,1078,31,60.0,False,0.006092795357523281
+2015-2025 only,Southeast Asia,MDR,,,,,96,3,,False,
+2015-2025 only,Southeast Asia,CipNS,2.325158191825917,1.760967043741537,3.0701089132981396,2.6713570747380084e-09,96,76,7.0,True,1.6791387326924624e-08
+2015-2025 only,Southeast Asia,CipR,1.9469866366320585,1.3949712800930147,2.7174444501617643,8.971215783301636e-05,96,59,7.0,True,0.00030364114958867077
+2015-2025 only,Southeast Asia,ESBL,,,,,96,1,,False,
+2015-2025 only,Southeast Asia,XDR,,,,,96,0,,False,
+2015-2025 only,Southeast Asia,AziR,,,,,96,9,,False,
+2015-2025 only,Southeast Asia,Carbapenemase,,,,,96,0,,False,
+2015-2025 only,East Asia,MDR,1.4339103544288379,1.2170424796729786,1.689422463783444,1.649104357945215e-05,227,10,15.0,True,6.046715979132455e-05
+2015-2025 only,East Asia,CipNS,1.261305702903162,0.9498469714939836,1.6748930342682224,0.10862729964963411,227,90,15.0,True,0.15932003948613002
+2015-2025 only,East Asia,CipR,1.1744426168230742,0.774007818615514,1.7820433166649974,0.4497519313552095,227,19,15.0,True,0.47542398735290714
+2015-2025 only,East Asia,ESBL,,,,,227,4,,False,
+2015-2025 only,East Asia,XDR,,,,,227,4,,False,
+2015-2025 only,East Asia,AziR,,,,,227,0,,False,
+2015-2025 only,East Asia,Carbapenemase,,,,,227,0,,False,
+2015-2025 only,Sub-Saharan Africa,MDR,0.933447065822193,0.8144886693535344,1.0697796758592568,0.3220783887815124,1300,923,25.0,False,0.37293287122069857
+2015-2025 only,Sub-Saharan Africa,CipNS,0.8242079510130456,0.7565418026962227,0.8979262535026006,9.715629312026414e-06,1300,442,25.0,False,3.8862517248105656e-05
+2015-2025 only,Sub-Saharan Africa,CipR,0.8552810209170095,0.7308820215917503,1.000853219987179,0.0512518585512772,1300,38,25.0,False,0.07776144056055852
+2015-2025 only,Sub-Saharan Africa,ESBL,,,,,1300,8,,False,
+2015-2025 only,Sub-Saharan Africa,XDR,,,,,1300,5,,False,
+2015-2025 only,Sub-Saharan Africa,AziR,,,,,1300,4,,False,
+2015-2025 only,Sub-Saharan Africa,Carbapenemase,,,,,1300,0,,False,
+2015-2025 only,North Africa & Middle East,MDR,0.24058614786002858,0.015341708492359402,3.772832378542078,0.3103524319727695,53,23,8.0,True,0.36906775694059074
+2015-2025 only,North Africa & Middle East,CipNS,,,,,53,48,,False,
+2015-2025 only,North Africa & Middle East,CipR,0.8874747541503917,0.395494858173275,1.9914581011043841,0.7722089496129834,53,30,8.0,True,0.7901672972784015
+2015-2025 only,North Africa & Middle East,ESBL,0.06822955026386333,0.0015918971106585913,2.9243545314829427,0.16141547771886366,53,29,8.0,True,0.2152206369584849
+2015-2025 only,North Africa & Middle East,XDR,0.28979679688210214,0.02813018733492301,2.9854825523633948,0.297946176729983,53,21,8.0,True,0.3641564382255348
+2015-2025 only,North Africa & Middle East,AziR,,,,,53,0,,False,
+2015-2025 only,North Africa & Middle East,Carbapenemase,,,,,53,0,,False,
+2015-2025 only,Latin America & Caribbean,MDR,,,,,111,0,,False,
+2015-2025 only,Latin America & Caribbean,CipNS,0.8759490669930916,0.6543735734629362,1.1725515807516436,0.3733803183957741,111,14,26.0,False,0.4107183502353515
+2015-2025 only,Latin America & Caribbean,CipR,,,,,111,2,,False,
+2015-2025 only,Latin America & Caribbean,ESBL,,,,,111,0,,False,
+2015-2025 only,Latin America & Caribbean,XDR,,,,,111,0,,False,
+2015-2025 only,Latin America & Caribbean,AziR,,,,,111,0,,False,
+2015-2025 only,Latin America & Caribbean,Carbapenemase,,,,,111,0,,False,
+2015-2025 only,Oceania,MDR,1.1001769553134424,0.9645590644258188,1.2548628462926477,0.1549122624755915,1965,66,15.0,True,0.21300436090393832
+2015-2025 only,Oceania,CipNS,1.425443321624218,1.2318026553088035,1.6495245033009809,1.9486860794670037e-06,1965,760,15.0,True,9.526909721838684e-06
+2015-2025 only,Oceania,CipR,1.2776198387139193,1.108059377125835,1.4731272402652213,0.0007450438070247085,1965,146,15.0,True,0.002048870469317948
+2015-2025 only,Oceania,ESBL,1.2087074530347113,1.053656352625503,1.3865751422474712,0.00680582946812009,1965,35,15.0,True,0.01361165893624018
+2015-2025 only,Oceania,XDR,1.092820990866297,0.9442562617505011,1.2647601784117701,0.23380058953737803,1965,24,15.0,True,0.30256546881307744
+2015-2025 only,Oceania,AziR,,,,,1965,9,,False,
+2015-2025 only,Oceania,Carbapenemase,,,,,1965,0,,False,
+2015-2025 only,Europe,MDR,0.9860677130955328,0.9628322409526926,1.0098639134137886,0.24882352569314514,3828,1048,33.0,False,0.31280671801423965
+2015-2025 only,Europe,CipNS,1.2261113417176481,1.1683561726473828,1.2867215130829557,1.2248114474403284e-16,3828,3520,33.0,False,1.3472925921843611e-15
+2015-2025 only,Europe,CipR,1.042736785966648,1.0317689060605177,1.0538212563117115,8.692518972008866e-15,3828,713,33.0,False,7.649416695367802e-14
+2015-2025 only,Europe,ESBL,1.151175321982286,1.1344944542825672,1.1681014542984736,1.0476306337536595e-79,3828,424,33.0,False,2.3047873942580506e-78
+2015-2025 only,Europe,XDR,1.0979587641494986,1.0739696323991526,1.122483738278227,1.118553367223038e-16,3828,301,33.0,False,1.3472925921843611e-15
+2015-2025 only,Europe,AziR,1.392970696080499,1.37721418120776,1.4089074790366793,0.0,3828,43,33.0,False,0.0
+2015-2025 only,Europe,Carbapenemase,,,,,3828,5,,False,
+2015-2025 only,North America,MDR,0.980901028232629,0.9701505867864054,0.9917705975677213,0.0006042723099694683,3858,473,10.0,True,0.0017725321092437738
+2015-2025 only,North America,CipNS,1.0818338172979527,1.0358498035684502,1.1298591786353716,0.0003861383490782192,3858,3145,10.0,True,0.001213577668531546
+2015-2025 only,North America,CipR,1.0578943130179819,1.0409648334015378,1.0750991211286145,8.044157041966664e-12,3858,569,10.0,True,5.89904849744222e-11
+2015-2025 only,North America,ESBL,1.130181225717329,1.0707901580217625,1.192866401876253,8.854063165189181e-06,3858,245,10.0,True,3.8862517248105656e-05
+2015-2025 only,North America,XDR,1.058259028174289,1.0064798009362994,1.1127020827149914,0.026942505356934217,3858,161,10.0,True,0.04559500906558098
+2015-2025 only,North America,AziR,1.2984490983499763,1.0681906239745782,1.5783419393184925,0.00873254625453334,3858,40,10.0,True,0.016705740660846388
+2015-2025 only,North America,Carbapenemase,,,,,3858,0,,False,
+2015-2025 only,All regions,MDR,1.0074720784544162,0.9415651196046498,1.0779923424642641,0.8292513792467264,12516,2682,195.0,False,0.8292513792467264
+2015-2025 only,All regions,CipNS,1.1290117302381322,1.0073981548810296,1.2653065531630192,0.03690987480998573,12516,9071,195.0,False,0.06014942561627303
+2015-2025 only,All regions,CipR,1.107787520383985,1.0343955552348678,1.1863867590187531,0.0034230776560551096,12516,2012,195.0,False,0.007927127203496044
+2015-2025 only,All regions,ESBL,1.209939188464776,1.120232777197881,1.306829142640061,1.2423596449910996e-06,12516,1120,195.0,False,6.832978047451048e-06
+2015-2025 only,All regions,XDR,1.0839564416167264,1.0259581550689854,1.1452334206002694,0.004060729231937889,12516,602,195.0,False,0.008933604310263356
+2015-2025 only,All regions,AziR,1.1826024753407294,1.0028906745431312,1.3945175183916554,0.04611673098530093,12516,130,195.0,False,0.07246914869118719
+2015-2025 only,All regions,Carbapenemase,2.243256657979806,1.2166631568160018,4.136067082642625,0.00964623417799614,12516,36,195.0,False,0.01768476265965959
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,MDR,0.9354378825732278,0.8266469010695869,1.0585463164754825,0.29004292386885433,1444,209,67.0,False,0.35873730057463565
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,CipNS,0.9810879972203176,0.7997454044205343,1.2035500960298606,0.8547095528699421,1444,1311,67.0,False,0.8732901953236365
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,CipR,1.243679422109614,1.0576011896943014,1.462496941239246,0.0083575204877018,1444,487,67.0,False,0.014028695104356592
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,ESBL,1.8087202867288263,1.3012646664407361,2.51406893616242,0.000419558044709655,1444,376,67.0,False,0.0009390108619692279
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,XDR,1.1141682333879268,0.9713506973865275,1.277984208618731,0.12242514211737539,1444,86,67.0,False,0.18561231224247238
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,AziR,0.9091007970124227,0.7887674338480164,1.0477920660297817,0.18832753984823314,1444,38,67.0,False,0.2528969820819131
+include submitter-labelled Typhi with incomplete in silico serotype,South Asia,Carbapenemase,16.07335708426367,2.663037628783717,97.01432873715947,0.0024626091471420678,1444,31,67.0,False,0.0046297051966270875
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,MDR,0.5273688542094229,0.4141908515225837,0.671472842453632,2.0866296511646708e-07,258,146,10.0,True,8.915599418612684e-07
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,CipNS,0.9663597026358576,0.7679844949792458,1.2159764695558073,0.7703608526983505,258,230,10.0,True,0.8228854562914198
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,CipR,2.0334105516937737,1.601134701719199,2.5823926414810265,5.8775003379504105e-09,258,59,10.0,True,3.069361287596326e-08
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,ESBL,,,,,258,1,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,XDR,,,,,258,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,AziR,,,,,258,9,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Southeast Asia,Carbapenemase,,,,,258,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,MDR,1.1706317044560814,1.06480372138383,1.2869776466378167,0.0011186744859978614,358,15,16.0,True,0.002389895492813613
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,CipNS,1.058524538409829,0.8943594367940798,1.2528231405844974,0.508296901470894,358,160,16.0,True,0.5826818138812687
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,CipR,0.9925829470283354,0.7886243964987911,1.2492904240668712,0.9494192220759934,358,42,16.0,True,0.9494192220759934
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,ESBL,,,,,358,4,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,XDR,,,,,358,4,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,AziR,,,,,358,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,East Asia,Carbapenemase,,,,,358,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,MDR,0.9603636569897644,0.8716875850236329,1.0580606739302694,0.4132382731472519,1522,1054,25.0,False,0.4980050984082267
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,CipNS,0.892345321514486,0.8116503364984659,0.9810630723865861,0.01850545958077571,1522,481,25.0,False,0.029991606906774427
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,CipR,0.9350349220751135,0.8348246127075282,1.04727423244565,0.24548980210257365,1522,39,25.0,False,0.3118383972654314
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,ESBL,,,,,1522,9,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,XDR,,,,,1522,6,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,AziR,,,,,1522,5,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Sub-Saharan Africa,Carbapenemase,,,,,1522,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,MDR,1.025431314721073,0.819164012327047,1.2836371781317686,0.8265177293849596,62,25,11.0,True,0.8632518506909578
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,CipNS,1.7034774125797028,1.2987713648036188,2.234292635184494,0.0001186299414465106,62,49,11.0,True,0.00030975595822144435
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,CipR,1.4236996682701442,1.1971755708367309,1.6930856215315702,6.457033579740091e-05,62,30,11.0,True,0.0001926593353728343
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,ESBL,1.1933494515413308,0.9103140089604275,1.5643864638755676,0.20064457165651617,62,29,11.0,True,0.2619526352182294
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,XDR,1.1827462843000298,0.9431728349464086,1.4831733073663134,0.14611878845200818,62,21,11.0,True,0.2081811228133379
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,AziR,,,,,62,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,North Africa & Middle East,Carbapenemase,,,,,62,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,MDR,,,,,137,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,CipNS,0.9624626511958017,0.8262637756113657,1.1211121463741307,0.6230915026876106,137,17,29.0,False,0.6972690625313738
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,CipR,,,,,137,2,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,ESBL,,,,,137,1,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,XDR,,,,,137,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,AziR,,,,,137,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Latin America & Caribbean,Carbapenemase,,,,,137,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,MDR,1.1911861391505763,1.0576469710328034,1.3415860461632687,0.003928160718207139,2173,79,16.0,True,0.006837909398360574
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,CipNS,1.4665183203039038,1.2726058210688576,1.689978112767579,1.213062193434979e-07,2173,852,16.0,True,5.701392309144401e-07
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,CipR,1.3162997686133509,1.1464566891229493,1.5113044367834354,9.654743450767066e-05,2173,170,16.0,True,0.0002669252601094424
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,ESBL,1.424639685819622,1.234977754185864,1.6434289828566229,1.2010298662327303e-06,2173,53,16.0,True,4.7040336427448605e-06
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,XDR,1.2071536204045468,1.0626282399263947,1.3713355325064032,0.0038077470200612285,2173,30,16.0,True,0.006837909398360574
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,AziR,1.72346559643346,1.4591060437683383,2.0357215808786964,1.4811450077567958e-10,2173,10,16.0,True,1.1602302560761568e-09
+include submitter-labelled Typhi with incomplete in silico serotype,Oceania,Carbapenemase,,,,,2173,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,MDR,0.9920578669085105,0.9698294072175588,1.0147958022005885,0.4904033902217211,4496,1214,34.0,False,0.5762239835105223
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,CipNS,1.182446567553694,1.1391975978484608,1.227337459067836,1.1946312100121707e-18,4496,4122,34.0,False,1.1229533374114404e-17
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,CipR,1.0577532860954257,1.0481709524281213,1.0674232210440846,1.1548007061700459e-33,4496,826,34.0,False,1.356890829749804e-32
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,ESBL,1.153450147157599,1.1399346109005086,1.1671259292029743,1.4246698699420204e-124,4496,486,34.0,False,3.347974194363748e-123
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,XDR,1.1277411784163058,1.1110246414090172,1.1447092333459707,4.426894901076391e-56,4496,351,34.0,False,6.935468678353013e-55
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,AziR,1.2553862871507062,1.2401852899895514,1.2707736034986457,3.7668409867302965e-293,4496,53,34.0,False,1.7704152637632394e-291
+include submitter-labelled Typhi with incomplete in silico serotype,Europe,Carbapenemase,,,,,4496,5,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,North America,MDR,0.9840507787960071,0.9744221629589692,0.9937745384490023,0.0013515147421737862,4200,512,14.0,True,0.0027617909948768676
+include submitter-labelled Typhi with incomplete in silico serotype,North America,CipNS,1.0892418927365857,1.046132477347291,1.1341277769149187,3.339321070590912e-05,4200,3425,14.0,True,0.00011210577879840918
+include submitter-labelled Typhi with incomplete in silico serotype,North America,CipR,1.046140222207448,1.031479810152741,1.061009002549637,3.7401267787593727e-10,4200,611,14.0,True,2.5112279800241503e-09
+include submitter-labelled Typhi with incomplete in silico serotype,North America,ESBL,1.1125631050821592,1.060721459489111,1.166938456572974,1.179384668999818e-05,4200,266,14.0,True,4.263929187922419e-05
+include submitter-labelled Typhi with incomplete in silico serotype,North America,XDR,1.047092859333066,1.0003477269049286,1.0960223396104105,0.04827715136275176,4200,171,14.0,True,0.07563420380164443
+include submitter-labelled Typhi with incomplete in silico serotype,North America,AziR,1.2618185491985574,1.0929659455991605,1.4567572370507125,0.0015095925450714467,4200,46,14.0,True,0.002956285400764917
+include submitter-labelled Typhi with incomplete in silico serotype,North America,Carbapenemase,,,,,4200,0,,False,
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,MDR,0.9865722916015716,0.9186143737831388,1.059557649362183,0.7104469248658114,14650,3254,216.0,False,0.7765350108998403
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,CipNS,1.0796502069969043,0.9736266270141108,1.1972192800881198,0.14616972452851384,14650,10647,216.0,False,0.2081811228133379
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,CipR,1.0903612015532385,1.0392071367536293,1.144033280570588,0.00041759847724066965,14650,2266,216.0,False,0.0009390108619692279
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,ESBL,1.196845411260008,1.1268931045502468,1.2711400333094034,4.977264908772043e-09,14650,1225,216.0,False,2.9241431339035755e-08
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,XDR,1.1221689008167044,1.0604227388252152,1.1875104105700711,6.5586156722667e-05,14650,669,216.0,False,0.0001926593353728343
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,AziR,1.1100116722957636,0.9559028512412736,1.2889656213838872,0.17111963044133982,14650,161,216.0,False,0.2365477244336168
+include submitter-labelled Typhi with incomplete in silico serotype,All regions,Carbapenemase,1.5936206994718565,1.2452548943675272,2.0394434466969606,0.00021318775012540286,14650,36,216.0,False,0.0005273591713628387

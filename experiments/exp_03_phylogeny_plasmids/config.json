@@ -1,0 +1,12 @@
+{
+  "experiment": "exp_03_phylogeny_plasmids",
+  "title": "Core-Genome ML Phylogeny, GenoTyphi Lineages and Plasmid Replicons",
+  "live_script": "src/analysis/15_lineage_plasmid_phylo.py",
+  "required_tables": [
+    "T13_ndm_xdr_plasmids_lineages.csv",
+    "S24_gtgc_lineage_summary.csv",
+    "S27_plasmid_colocalization.csv",
+    "S28_ndm_assembly_qc.csv"
+  ],
+  "seed": 42
+}

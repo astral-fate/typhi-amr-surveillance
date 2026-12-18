@@ -1,0 +1,742 @@
+\pdfoutput=1
+\documentclass[11pt]{article}
+
+% ---------------------------------------------------------------- packages
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[a4paper,margin=2.5cm]{geometry}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{multirow}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage[labelfont=bf,font=small,labelsep=period,skip=4pt]{caption}
+\usepackage{subcaption}
+\usepackage[authoryear,round,sort]{natbib}
+\usepackage{enumitem}
+\usepackage[
+  colorlinks=true,
+  linkcolor=blue!50!black,
+  citecolor=blue!50!black,
+  urlcolor=blue!50!black,
+  pdftitle={Genotypic antimicrobial resistance in 21,163 public Salmonella Typhi genomes, 2010-2026: regional trends, robustness analyses and validation against laboratory phenotypes},
+  pdfauthor={Fatimah Emad Eldin}
+]{hyperref}
+\usepackage[nameinlink,capitalise,noabbrev]{cleveref}
+\usepackage{authblk}
+
+\graphicspath{{../figures/}}
+\setlist{nosep,leftmargin=1.5em}
+\renewcommand{\arraystretch}{1.12}
+\newcommand{\gene}[1]{\textit{#1}}
+\newcommand{\Typhi}{\textit{S.}~Typhi}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\crefname{table}{Table}{Tables}
+\crefname{figure}{Figure}{Figures}
+
+% ---------------------------------------------------------------- front matter
+\title{\textbf{Genotypic antimicrobial resistance in 21,163 public \textit{Salmonella} Typhi genomes, 2010--2026: regional trends, robustness analyses and validation against laboratory phenotypes}}
+
+\author{Fatimah Emad Eldin}
+\affil{Faculty of Graduate Studies for Statistical Research, Cairo University, Giza 12613, Egypt\\
+\texttt{12422024441586@pg.cu.edu.eg}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent Public repositories hold tens of thousands of \textit{Salmonella enterica} serovar Typhi genomes, yet the largest consolidated analysis ends around 2020. I analysed 21,163 \Typhi{} genomes from a pinned NCBI Pathogen Detection release annotated with AMRFinderPlus (99.96\% passing assembly QC), including 7,375 from 2021--2026 (one in the Global Typhoid Genomics Consortium [GTGC] dataset). Crude prevalences were 66.1\% ciprofloxacin non-susceptible (CipNS), 23.0\% MDR, 6.5\% ESBL/AmpC, 3.7\% XDR and 0.2\% carbapenemase; weighting endemic regions by GBD 2017 typhoid burden raised CipNS to 77.6\%, CipR to 21.2\% and ESBL to 13.1\%. In BioProject-clustered 2010--2026 models ($n=14{,}538$), annual odds rose for ESBL (OR 1.20, 95\% CI 1.13--1.27), XDR (1.12, 1.06--1.19) and CipR (1.09, 1.04--1.14), holding across post-emergence (2016--2026), AMRFinderPlus v4.2.5-locked, year-recovered and travel-reassigned analyses; MDR was flat overall. All 36 carbapenemase-positive genomes carried \gene{bla}\textsubscript{NDM} (31 from India in 2022--2025, 28 from one BioProject) and passed QC. Core-genome ML phylogeny, GenoTyphi typing and plasmid analysis ($n=98$) showed \gene{bla}\textsubscript{NDM-5} emerged on H58 subclade 4.3.1.1 (31/32) carrying \gene{IncX3} (30/32) and \gene{IncFIB(K)}, distinct from Pakistani XDR (4.3.1.1.P1, 50/50; \gene{IncY}) and non-XDR ESBL (4.3.1.2, 10/15; \gene{IncFIB(K)}). Against laboratory phenotypes ($n=166$--172), sensitivity was 94.9--100\% for ampicillin, chloramphenicol, trimethoprim--sulfamethoxazole and ciprofloxacin; lower ciprofloxacin specificity (79.5\%) reflected five pre-2012 \gene{gyrB} S464F isolates scored before CLSI breakpoint revision. AMRFinderPlus agreed closely with GTGC/Pathogenwatch ($n=4{,}164$; $\kappa=0.975$--1.00) and BV-BRC acquired genes ($n=1{,}136$; $\kappa=0.92$), though BV-BRC mislabelled \gene{qnrS} as \gene{qnrB} ($\kappa=0.04$) and failed on QRDR mutations ($\kappa=-0.08$).
+\medskip
+\noindent\textbf{Keywords:} \textit{Salmonella} Typhi; typhoid fever; antimicrobial resistance; genomic surveillance; AMRFinderPlus; BV-BRC; GenoTyphi; IncX3; genotype--phenotype concordance; sensitivity analysis
+\end{abstract}
+
+% =====================================================================
+\section{Introduction}\label{sec:intro}
+
+Typhoid fever, caused by \textit{Salmonella enterica} serovar Typhi, is a systemic infection concentrated where safe water and sanitation are limited \citep{stanaway2019,whotyphoid2023}. Its treatment has been undermined by successive waves of resistance. The H58 lineage (genotype 4.3.1) acquired resistance to chloramphenicol, ampicillin and co-trimoxazole, typically on a single composite transposon, and later reduced susceptibility to fluoroquinolones through point mutations in the quinolone-resistance-determining regions (QRDR) of \gene{gyrA} and \gene{parC} \citep{wong2015,dyson2021}. A ciprofloxacin-resistant H58 sublineage has been linked to fluoroquinolone treatment failure \citep{phanthanh2016}. Extensively drug-resistant (XDR) isolates, which add a \gene{bla}\textsubscript{CTX-M-15} extended-spectrum $\beta$-lactamase (ESBL) to MDR and fluoroquinolone resistance, emerged in Sindh, Pakistan, in 2016 and became dominant there \citep{klemm2018,dasilva2022,kamal2023,carey2023}. Azithromycin, often the last oral option, is threatened by \gene{acrB} R717 substitutions \citep{ahsan2019,octavia2021,dasilva2022}, and carbapenemase genes have been reported in \Typhi{} from India and Pakistan \citep{nizamuddin2023,thirumoorthy2025,simon2025}.
+
+Whole-genome sequencing has made these changes traceable at scale. The Global Typhoid Genomics Consortium (GTGC) assembled about 13,000 genomes and described the global distribution of genotypes and resistance up to about 2020 \citep{carey2023}; earlier analyses of public genomes documented the international spread of resistant lineages \citep{dasilva2022}. Since then, national public-health laboratories and research groups have deposited thousands more genomes, and NCBI Pathogen Detection re-annotates every deposited \textit{Salmonella} assembly with AMRFinderPlus \citep{feldgarden2019_amrfinder,feldgarden2021_amrfinderplus,sayers2023_ncbi}. These post-2020 genomes have not been analysed for regional trends within one consistent framework.
+
+Three methodological problems complicate such an analysis. First, public collections are not random samples: they are dominated by travel-associated isolates sequenced in high-income countries, they cluster by submitting project, and many records lack a collection year or country. Second, genotype definitions such as ``ciprofloxacin resistant'' or ``MDR'' are rules over gene and mutation calls, and the rules differ between studies. Third, different platforms annotate resistance differently: BV-BRC \citep{olson2022_bvbrc} and its PATRIC predecessor \citep{davis2016_patricrast} apply their own pipelines, and tools disagree on the same genomes \citep{doyle2020_discordant,papp2022_ardb}. A trend estimate is only as credible as its robustness to these choices, and that robustness is rarely reported.
+
+This study extends post-2020 \Typhi{} genomic surveillance in four ways:
+\begin{enumerate}
+  \item An update of genotypic resistance prevalence, GBD typhoid-burden-weighted global estimates and 2010--2026 regional trends in 21,163 public \Typhi{} genomes, 7,374 of which (collected 2021--2026) are new relative to the GTGC dataset (\cref{sec:res-prev,sec:res-trend}), together with core-genome maximum-likelihood phylogeny, GenoTyphi lineage typing and plasmid replicon analysis of \gene{bla}\textsubscript{NDM}, XDR and ESBL isolates (\cref{sec:res-carb}).
+  \item A systematic robustness and sampling-bias analysis re-estimating headline trends under six primary model specifications, fourteen genotype definitions, post-emergence windows (2016--2026), AMRFinderPlus version-locked and assembly QC-filtered subsets, GTGC missing-year recovery, travel-origin reassignment and GBD burden weighting (\cref{sec:res-ablation}).
+  \item A genotype--phenotype validation restricted to laboratory susceptibility results (excluding BV-BRC computational predictions), including trimethoprim--sulfamethoxazole and a forensic breakpoint audit of \gene{gyrB} S464F (\cref{sec:res-pheno}), alongside a three-platform annotation benchmark comparing AMRFinderPlus against BV-BRC ($n=1{,}136$) and GTGC/Pathogenwatch ($n=4{,}164$) (\cref{sec:res-tools}).
+  \item An external assembly-based pilot of 257 ENA genomes absent from Pathogen Detection, with geographic standardisation and assembly-fragmentation QC (\cref{sec:res-pilot}).
+\end{enumerate}
+Trends for 2010--2020 largely reproduce earlier reports; the new evidence is in the post-2020 genomes, the robustness analysis and the two concordance analyses.
+
+% =====================================================================
+\section{Data and methods}\label{sec:methods}
+
+\Cref{fig:flow} summarises the data sources and how each enters the analysis.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig0_flow.pdf}
+\caption{Study design. Blue: the primary Pathogen Detection dataset and the analyses run on it. Green: genotype--phenotype validation against BV-BRC laboratory susceptibility results. Pink: annotation-tool comparison. Grey: overlap with the Global Typhoid Genomics Consortium dataset. Orange: independent assembly-based pilot of ENA-only genomes.}
+\label{fig:flow}
+\end{figure}
+
+\subsection{Primary dataset}
+
+I used a single NCBI Pathogen Detection \textit{Salmonella} release, PDG000000002.4271 (downloaded October 2026), which contains 903,696 isolates \citep{sayers2023_ncbi,ncbi_pathogens_help}. Each record gives BioSample, BioProject and assembly accessions, collection date and location, the computed serovar, the AMRFinderPlus genotype string and the AMRFinderPlus software and database versions. I kept isolates whose computed serovar was Typhi ($n=21{,}182$) and removed duplicate BioSamples, giving a primary set of 21,163 isolates. A further 168 records labelled Typhi by the submitter but with a missing or incomplete computed serovar were used only in a sensitivity analysis. Country was taken from the location field and grouped into nine regions adapted from UN M49 sub-regions; settings where typhoid is not endemic (for example the United Kingdom, the United States and Australia) were flagged, because most isolates from them are travel-associated. AMRFinderPlus 4.2.5 with database 2025-12-03.1 annotated 19,377 isolates (91.6\%); the remainder were annotated by version 4.2.7 with databases dated January to August 2026.
+
+\subsection{Genotype definitions}
+
+Seven resistance markers were defined from AMRFinderPlus element symbols before any outcome was examined (\cref{tab:defs}). QRDR mutations were restricted to the canonical positions \gene{gyrA} S83 and D87, \gene{parC} S80 and E84, and \gene{gyrB} S464. Partial and hidden Markov model (HMM)-only hits were counted as present in the primary analysis and removed in an ablation. ``No determinant'' means that AMRFinderPlus reported nothing other than the intrinsic efflux genes \gene{mdsA} and \gene{mdsB}. Assembly quality was audited against standard \Typhi{} thresholds (total length 4.4--5.3~Mb and $\leq 500$ contigs).
+
+\begin{table}[t]
+\centering
+\caption{Genotypic resistance markers. All rules operate on AMRFinderPlus element symbols. Alternative definitions tested in the ablation analysis are listed in \cref{tab:defablation}.}
+\label{tab:defs}
+\small
+\begin{tabularx}{\textwidth}{@{}l L@{}}
+\toprule
+Marker & Definition \\
+\midrule
+MDR & Chloramphenicol (\gene{catA}, \gene{catB}, \gene{cmlA}, \gene{floR}) \emph{and} ampicillin (\gene{bla}\textsubscript{TEM}, \gene{bla}\textsubscript{SHV}, \gene{bla}\textsubscript{OXA}, \gene{bla}\textsubscript{CTX-M}, \gene{bla}\textsubscript{CMY}, \gene{bla}\textsubscript{DHA}) \emph{and} trimethoprim (\gene{dfrA}) \emph{and} sulphonamide (\gene{sul}) determinants \\
+CipNS & $\geq$1 QRDR mutation or any \gene{qnr} gene (ciprofloxacin non-susceptible genotype) \\
+CipR & $\geq$3 QRDR mutations, or a \gene{qnr} gene plus $\geq$1 QRDR mutation (ciprofloxacin-resistant genotype) \\
+ESBL & \gene{bla}\textsubscript{CTX-M}, \gene{bla}\textsubscript{SHV-12}, \gene{bla}\textsubscript{OXA-10}, or plasmid AmpC (\gene{bla}\textsubscript{CMY}, \gene{bla}\textsubscript{DHA}) \\
+XDR & MDR $+$ CipR $+$ ESBL \\
+AziR & \gene{acrB} R717L/Q, \gene{mph(A)} or \gene{erm(B)} \\
+Carbapenemase & \gene{bla}\textsubscript{NDM}, \gene{bla}\textsubscript{KPC}, \gene{bla}\textsubscript{VIM}, \gene{bla}\textsubscript{IMP}, \gene{bla}\textsubscript{OXA-48}-like \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Prevalence and trend models}
+
+Prevalence is reported with Wilson score 95\% confidence intervals \citep{wilson1927_ci}. For trends I fitted, separately for each marker and for each region and all regions combined, a binomial logistic regression of marker presence on collection year (centred at 2010), using isolates collected in 2010--2026 with a known region ($n=14{,}538$). Because public genomes arrive in projects of correlated isolates, standard errors were clustered by BioProject \citep{cameron2015_cluster}; with fewer than 20 clusters these are unreliable, so such models are flagged as exploratory. A model was fitted only with at least 10 events, 10 non-events and five distinct years. $P$-values were adjusted across all fitted models with the Benjamini--Hochberg procedure \citep{benjamini1995_fdr}. Odds ratios (OR) are per calendar year and describe odds, not absolute prevalence. 2026 is a partial year (collection up to the release date). Models were fitted with statsmodels \citep{seabold2010_statsmodels}.
+
+\subsection{Robustness (ablation) analyses}\label{sec:methods-ablation}
+
+I assessed robustness along two axes, each varying one component of the primary analysis while holding the others fixed.
+
+\paragraph{Model specification and sampling-bias corrections.} The all-regions trend for each marker was re-estimated (i) with model-based instead of cluster-robust standard errors; (ii) with region fixed effects, to separate within-region change from shifts in the regional mix of submissions; (iii) excluding the partial year 2026; (iv) excluding the United States and United Kingdom, whose national surveillance programmes contribute 41.3\% of the primary set; (v) restricted to endemic-setting countries; and (vi) weighting each BioProject equally, so that large projects do not dominate. To address convenience sampling, missing collection years, post-emergence dynamics and database drift directly, I added five further checks: (vii) post-emergence 2016--2026 models for ESBL, XDR and CipR; (viii) locking AMRFinderPlus to v4.2.5 / database 2025-12-03.1 ($n=12{,}860$); (ix) restricting to assemblies passing \Typhi{} QC (4.4--5.3~Mb, $\leq 500$ contigs); (x) recovering 862 missing collection years and reassigning travel-associated isolates to their curated \texttt{Country\_Origin} from the GTGC metadata \citep{carey2023}; and (xi) weighting endemic-setting prevalence and trends by regional Global Burden of Disease (GBD) 2017 typhoid incidence shares (South Asia 71.8\%, Sub-Saharan Africa 12.1\%, Southeast Asia 11.8\%, North Africa \& Middle East 1.8\%, East Asia 1.7\%, Latin America \& Caribbean 0.7\%, Oceania 0.1\% \citep{stanaway2019}). Four pre-specified sensitivity analyses (endemic countries, isolates without partial hits, 2015--2025, and including the 168 submitter-labelled isolates) were applied to all region-level models.
+
+\paragraph{Genotype definition.} Each marker was re-derived under alternative rules that appear in the literature or that change one contestable element of the primary rule: for example, counting a trimethoprim \emph{or} sulphonamide determinant for MDR, requiring two rather than three QRDR mutations for CipR, ignoring \gene{qnr} genes, excluding \gene{gyrB} S464, restricting ESBL to \gene{bla}\textsubscript{CTX-M}, and removing partial or HMM-only hits. For each variant I report overall prevalence and the all-regions trend, and for ciprofloxacin also sensitivity and specificity against laboratory phenotypes.
+
+\subsection{Genotype--phenotype concordance}
+
+BV-BRC genome AMR records for taxon 90370 (exported June 2026) gave a resistant or susceptible call for 5,062 genomes \citep{olson2022_bvbrc}. Genomes were linked to the primary set by BioSample, giving 1,113 linked genomes. BV-BRC labels each phenotype with an evidence type, and for 947 of the 1,113 the only phenotypes are \emph{Computational Method} predictions derived from the same resistance genes. Scoring genotypes against them would be circular, so the analysis uses only the genomes with \emph{Laboratory Method} results ($n=166$--172 depending on drug; evidence breakdown in \cref{tab:s-evidence}). Intermediate results were excluded (none were present for ciprofloxacin among linked genomes). Drug-specific mapping rules were fixed before scoring: ciprofloxacin, any \gene{gyrA}/\gene{gyrB}/\gene{parC}/\gene{parE} substitution or \gene{qnr}; ampicillin, any $\beta$-lactamase of the families listed for MDR; chloramphenicol, \gene{catA}/\gene{cmlA}/\gene{floR}; trimethoprim--sulfamethoxazole, \gene{dfrA} \emph{and} \gene{sul} (also tested as \gene{dfrA} \emph{or} \gene{sul}); third-generation cephalosporins, the ESBL rule; tetracycline, any \gene{tet} gene; azithromycin, the AziR rule. A second ciprofloxacin rule excluding \gene{gyrB} S464 and E466 was examined post hoc alongside collection years and BV-BRC breakpoint/MIC metadata to test for historical CLSI breakpoint shifts \citep{balaji2014_breakpoints}. I also audited external GTGC-linked BV-BRC laboratory records ($n=450$) by study accession to check metadata consistency. I report sensitivity, specificity, positive and negative predictive values (PPV, NPV; Wilson CIs) and Cohen's $\kappa$.
+
+\subsection{Three-platform annotation concordance}
+
+To benchmark annotation platforms at scale, I matched all primary Pathogen Detection genomes present in BV-BRC ($n=1{,}136$ by BioSample) and retrieved their \texttt{sp\_gene} antibiotic-resistance annotations via the BV-BRC REST API (198,699 hits; all 1,136 annotated), alongside the 33 genomes assembled and annotated directly on BV-BRC during earlier training work (\cref{tab:s-files}). Acquired-gene families and QRDR mutations were matched between BV-BRC (overall and stratified by internal source: CARD, NDARO, PATRIC) and AMRFinderPlus using pre-specified symbol and product-name rules. In addition, AMRFinderPlus calls were benchmarked against GTGC/Pathogenwatch calls \citep{argimon2021,carey2023} across all 4,164 overlapping primary genomes at both marker and gene/mutation levels.
+
+\subsection{Phylogeny, lineage typing and plasmid replicon analysis}
+
+To resolve genetic backgrounds and plasmid architectures behind carbapenemase and XDR emergence, I downloaded 98 GenBank FASTA assemblies via the NCBI Datasets API: all 32 primary \gene{bla}\textsubscript{NDM} genomes with assembly accessions, a country-stratified sample of 50 XDR genomes (2016--2026), 15 non-XDR ESBL genomes and the \Typhi{} CT18 reference (\texttt{GCA\_000195995.1}). GenoTyphi lineages were assigned with Mykrobe (\texttt{--species typhi}) \citep{dyson2021,ingle2025_typhimykrobe}. Plasmid replicons and resistance-gene contig coordinates were identified with ABRicate (\texttt{plasmidfinder}, $\geq 80\%$ identity / $\geq 60\%$ coverage; \texttt{ncbi}, $\geq 90\%$ identity / $\geq 60\%$ coverage) to test contig-level co-localization of \gene{bla}\textsubscript{NDM} and \gene{bla}\textsubscript{CTX-M} with plasmid replicons. A core-genome split $k$-mer alignment (162,672 columns; 543 variable SNP sites) was generated with SKA2 (\texttt{--min-freq 0.9 --filter no-const}) and a maximum-likelihood phylogeny inferred with IQ-TREE 2.4.0 under GTR+G with 1,000 ultrafast bootstrap replicates, rooted on CT18. Curated GenoTyphi lineages and Inc types were also summarised for all 4,164 GTGC-linked primary genomes.
+
+\subsection{Independent assembly-based pilot}
+
+To check whether the pattern holds outside Pathogen Detection, I sampled ENA \Typhi{} whole-genome runs that are not in Pathogen Detection and that report a collection year and country (3,425 candidates). Runs were drawn with equal allocation (quota 100) across 2010--2014, 2015--2019 and 2020--2026 with a fixed seed. Reads were downloaded with \texttt{fasterq-dump} (sra-tools 3.0.10), assembled with SPAdes 4.3.0 in isolate mode \citep{prjibelski2020_spades}, and annotated with AMRFinderPlus 4.2.7 (database 2026-08-07.1, \texttt{--organism Salmonella --plus}). Genotypes were derived with exactly the same code as the main analysis. As a positive control, run SRR10279247 (an XDR genome from Pakistan that is in Pathogen Detection) was processed through the same pipeline. Data collection stopped before the 2020--2026 quota was filled; 257 runs fall in the 2010--2026 window (100, 96 and 61 per period). Period estimates were post-stratified to the period shares of the main dataset, with Wald intervals. To test whether geography explains differences between the pilot and the main dataset, I also directly standardised the main dataset to the pilot's region $\times$ period composition. Pilot estimates were then re-computed after excluding fragmented assemblies (more than 500 or more than 200 contigs).
+
+\subsection{Overlap with published genomes and reproducibility}
+
+Primary-set BioSamples were matched against the 13,003 genomes of the GTGC dataset \citep{carey2023} (Zenodo record 7487862). All analyses are scripted in Python (pandas, NumPy, SciPy, statsmodels, matplotlib), use a pinned Pathogen Detection release and are re-run end to end by a single shell script. Reporting follows STROME-ID \citep{field2014_strome}.
+
+% =====================================================================
+\section{Results}\label{sec:results}
+
+\subsection{Dataset composition}\label{sec:res-data}
+
+The primary set comprises 21,163 genomes from 68 countries and 304 BioProjects, collected between 1960 and 2026 (\cref{tab:dataset}, \cref{fig:sampling}). Assembly quality was high: 21,154 of 21,163 genomes (99.96\%) passed standard \Typhi{} QC (4.4--5.3~Mb and $\leq 500$ contigs; median length 4.81~Mb, median 70 contigs, median N50 153.4~kb). A collection year is recorded for 78.8\% and a country for 80.0\% (recovering 862 verified years from GTGC reduced missingness from 21.2\% to 17.1\%). Sampling is heavily skewed: North America (22.5\%) and Europe (21.8\%) together contribute 44.3\% of genomes, mostly travel-associated isolates from the United States (4,446) and the United Kingdom (4,284), and 62.8\% of genomes with a known country come from non-endemic settings. South Asia, where most typhoid occurs, contributes 10.3\%. Of the 21,163 genomes, 4,164 (19.7\%) are also in the GTGC dataset, including 34.3\% of those collected in 2010--2020 but only 1 of the 7,375 collected in 2021--2026 (\cref{tab:s-overlap}). The post-2020 genomes are therefore almost entirely new; they include 1,607 MDR, 941 ESBL, 419 XDR and all 36 carbapenemase-positive genomes.
+
+\begin{table}[t]
+\centering
+\caption{Primary dataset by region ($n=21{,}163$).}
+\label{tab:dataset}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrcrr@{}}
+\toprule
+Region & Genomes & \% & Countries & Year range & BioProjects & With year (\%) \\
+\midrule
+North America & 4,769 & 22.5 & 2 & 2007--2026 & 16 & 88.3 \\
+Europe & 4,616 & 21.8 & 16 & 1972--2026 & 43 & 97.0 \\
+Oceania & 2,222 & 10.5 & 5 & 1983--2026 & 17 & 100.0 \\
+South Asia & 2,173 & 10.3 & 5 & 1994--2025 & 72 & 87.3 \\
+Sub-Saharan Africa & 1,606 & 7.6 & 15 & 1984--2026 & 31 & 96.5 \\
+East Asia & 870 & 4.1 & 4 & 1960--2023 & 19 & 99.4 \\
+Southeast Asia & 409 & 1.9 & 5 & 1998--2024 & 16 & 99.8 \\
+Latin America \& Caribbean & 184 & 0.9 & 9 & 1983--2025 & 36 & 100.0 \\
+North Africa \& Middle East & 82 & 0.4 & 7 & 2000--2022 & 13 & 100.0 \\
+Unknown & 4,232 & 20.0 & -- & 1993--2024 & 63 & 18.5 \\
+\midrule
+All & 21,163 & 100.0 & 68 & 1960--2026 & 304 & 78.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig1_sampling.pdf}
+\caption{Sampling structure of the primary dataset. (a) Genomes per collection year, stacked by region group; 4,485 genomes without a year are not shown. (b) The 20 countries with most genomes; asterisks mark non-endemic settings.}
+\label{fig:sampling}
+\end{figure}
+
+\subsection{Prevalence of genotypic resistance}\label{sec:res-prev}
+
+CipNS genotypes were the most common marker (66.1\%), followed by MDR (23.0\%), CipR (13.3\%), ESBL (6.5\%), XDR (3.7\%), AziR (0.9\%) and carbapenemase (0.2\%); 24.2\% of genomes carried no determinant (\cref{tab:prev}). Because South Asia accounts for 71.8\% of global typhoid incidence \citep{stanaway2019} but only 10.3\% of public genomes, weighting endemic-setting prevalences ($n=6{,}290$) by GBD 2017 regional typhoid burden substantially increased global estimates: CipNS rose from 66.1\% to 77.6\% (95\% CI 76.5--78.7), MDR from 23.0\% to 27.6\% (26.3--29.0), CipR from 13.3\% to 21.2\% (19.8--22.6), ESBL doubled from 6.5\% to 13.1\% (12.0--14.3), AziR rose from 0.9\% to 1.5\% (1.1--1.9) and carbapenemase from 0.2\% to 1.0\% (0.7--1.4), while XDR was 3.2\% (2.5--3.8; supplementary file \texttt{S25\_burden\_weighted\_prevalence.csv}). Prevalence differed sharply by region (\cref{fig:heatmap}). CipNS was near-universal in South Asia (90.2\%) and in travel-associated isolates from Europe (90.4\%), and South Asia also had the highest CipR (26.7\%). MDR was highest in Sub-Saharan Africa (67.6\%) and Southeast Asia (44.7\%) and lowest in Latin America (0\%), Oceania (3.6\%) and East Asia (3.8\%). The 82 genomes from North Africa and the Middle East had the highest ESBL (35.4\%) and XDR (25.6\%) prevalence, but they come from 13 BioProjects and should not be generalised.
+
+\begin{table}[t]
+\centering
+\caption{Prevalence of genotypic resistance markers in the primary dataset ($n=21{,}163$), with Wilson 95\% CIs. Regional values are in \cref{fig:heatmap}.}
+\label{tab:prev}
+\small
+\begin{tabular}{@{}lrrc@{}}
+\toprule
+Marker & Genomes & \% & 95\% CI \\
+\midrule
+CipNS & 13,994 & 66.1 & 65.5--66.8 \\
+MDR & 4,870 & 23.0 & 22.4--23.6 \\
+CipR & 2,824 & 13.3 & 12.9--13.8 \\
+ESBL & 1,381 & 6.5 & 6.2--6.9 \\
+XDR & 783 & 3.7 & 3.5--4.0 \\
+AziR & 186 & 0.9 & 0.8--1.0 \\
+Carbapenemase & 36 & 0.2 & 0.1--0.2 \\
+No determinant & 5,118 & 24.2 & 23.6--24.8 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{Fig2_prevalence_heatmap.pdf}
+\caption{Prevalence (\%) of each genotypic marker by region of isolation. Row labels give the number of genomes.}
+\label{fig:heatmap}
+\end{figure}
+
+The underlying fluoroquinolone genotypes also differed (\cref{fig:fq}). A single \gene{gyrA} S83F/Y substitution was the commonest genotype in South Asia, Europe and North America, whereas in Sub-Saharan Africa 12.2\% of genomes carried a \gene{qnr} gene with no QRDR mutation, a pattern absent elsewhere. \gene{gyrA} S83F alone was present in 48.7\% of all genomes (\cref{tab:s-qrdr}). The MDR determinants \gene{sul1}, \gene{sul2}, \gene{catA1}, \gene{bla}\textsubscript{TEM-1}, \gene{dfrA7}, \gene{aph(3'')-Ib} and \gene{aph(6)-Id} were each found in 24--26\% of genomes and co-occurred almost perfectly, consistent with carriage on a single mobile element; \gene{qnrS1} and \gene{bla}\textsubscript{CTX-M-15} formed a second, smaller block (\cref{fig:cooc}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{Fig4_fq_genotypes.pdf}
+\caption{Composition of fluoroquinolone-resistance genotypes by region.}
+\label{fig:fq}
+\end{figure}
+
+\subsection{Temporal trends, 2010--2026}\label{sec:res-trend}
+
+Of 47 estimable region--marker models, 29 had $q<0.05$ (\cref{tab:trends}, \cref{fig:forest}). Across all regions, the odds of ESBL (OR 1.20 per year, 95\% CI 1.13--1.27), XDR (1.12, 1.06--1.19), CipR (1.09, 1.04--1.14) and carbapenemase genotypes (1.59, 1.24--2.04) increased. MDR (0.99, 0.92--1.06), CipNS (1.08, 0.97--1.20) and AziR (1.11, 0.96--1.29) did not change significantly. Annual prevalence by region is shown in \cref{fig:trends}.
+
+\begin{table}[p]
+\centering
+\caption{Logistic trend models, 2010--2026: odds ratio per year with BioProject-clustered 95\% CI and Benjamini--Hochberg $q$. All-regions models are shown for every marker; regional models are shown when $q<0.05$. $^\dagger$Fewer than 20 BioProject clusters (exploratory). Full results: supplementary file \texttt{T3\_trend\_models.csv}.}
+\label{tab:trends}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}llrcrrr@{}}
+\toprule
+Region & Marker & OR/year & 95\% CI & $q$ & Genomes (events) & Clusters \\
+\midrule
+\multirow{7}{*}{All regions} & ESBL & 1.20 & 1.13--1.27 & $<$0.001 & 14,538 (1,221) & 214 \\
+ & XDR & 1.12 & 1.06--1.19 & $<$0.001 & 14,538 (667) & 214 \\
+ & CipR & 1.09 & 1.04--1.14 & 0.001 & 14,538 (2,260) & 214 \\
+ & Carbapenemase & 1.59 & 1.24--2.04 & 0.001 & 14,538 (36) & 214 \\
+ & CipNS & 1.08 & 0.97--1.20 & 0.22 & 14,538 (10,568) & 214 \\
+ & AziR & 1.11 & 0.96--1.29 & 0.23 & 14,538 (160) & 214 \\
+ & MDR & 0.99 & 0.92--1.06 & 0.79 & 14,538 (3,223) & 214 \\
+\midrule
+\multirow{3}{*}{South Asia} & ESBL & 1.81 & 1.30--2.52 & 0.001 & 1,441 (374) & 65 \\
+ & CipR & 1.24 & 1.06--1.46 & 0.014 & 1,441 (486) & 65 \\
+ & Carbapenemase & 16.07 & 2.66--97.06 & 0.005 & 1,441 (31) & 65 \\
+\multirow{2}{*}{Southeast Asia} & MDR & 0.53 & 0.41--0.67 & $<$0.001 & 258 (146) & 10$^\dagger$ \\
+ & CipR & 2.03 & 1.60--2.58 & $<$0.001 & 258 (59) & 10$^\dagger$ \\
+East Asia & MDR & 1.17 & 1.06--1.29 & 0.002 & 358 (15) & 16$^\dagger$ \\
+Sub-Saharan Africa & CipNS & 0.89 & 0.81--0.98 & 0.030 & 1,507 (477) & 25 \\
+\multirow{2}{*}{N. Africa \& Middle East} & CipNS & 1.70 & 1.30--2.23 & $<$0.001 & 62 (49) & 11$^\dagger$ \\
+ & CipR & 1.42 & 1.20--1.69 & $<$0.001 & 62 (30) & 11$^\dagger$ \\
+\multirow{6}{*}{Oceania} & AziR & 1.72 & 1.46--2.03 & $<$0.001 & 2,164 (10) & 16$^\dagger$ \\
+ & CipNS & 1.47 & 1.27--1.69 & $<$0.001 & 2,164 (845) & 16$^\dagger$ \\
+ & ESBL & 1.42 & 1.23--1.64 & $<$0.001 & 2,164 (53) & 16$^\dagger$ \\
+ & CipR & 1.32 & 1.15--1.51 & $<$0.001 & 2,164 (170) & 16$^\dagger$ \\
+ & XDR & 1.21 & 1.06--1.37 & 0.007 & 2,164 (30) & 16$^\dagger$ \\
+ & MDR & 1.19 & 1.06--1.34 & 0.007 & 2,164 (79) & 16$^\dagger$ \\
+\multirow{5}{*}{Europe} & AziR & 1.25 & 1.24--1.26 & $<$0.001 & 4,423 (53) & 34 \\
+ & CipNS & 1.18 & 1.14--1.22 & $<$0.001 & 4,423 (4,059) & 34 \\
+ & ESBL & 1.15 & 1.14--1.16 & $<$0.001 & 4,423 (484) & 34 \\
+ & XDR & 1.12 & 1.11--1.14 & $<$0.001 & 4,423 (349) & 34 \\
+ & CipR & 1.05 & 1.04--1.06 & $<$0.001 & 4,423 (822) & 34 \\
+\multirow{5}{*}{North America} & AziR & 1.26 & 1.09--1.46 & 0.003 & 4,197 (46) & 14$^\dagger$ \\
+ & ESBL & 1.11 & 1.06--1.17 & $<$0.001 & 4,197 (266) & 14$^\dagger$ \\
+ & CipNS & 1.09 & 1.05--1.13 & $<$0.001 & 4,197 (3,424) & 14$^\dagger$ \\
+ & CipR & 1.05 & 1.03--1.06 & $<$0.001 & 4,197 (610) & 14$^\dagger$ \\
+ & MDR & 0.98 & 0.97--0.99 & 0.003 & 4,197 (512) & 14$^\dagger$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[p]
+\centering
+\includegraphics[width=0.78\textwidth]{Fig7_forest_trends.pdf}
+\caption{Odds ratios per year for genotypic markers, 2010--2026. Diamonds: all regions (open if $q\geq0.05$). Circles: regional models with $q<0.05$. Bars: BioProject-clustered 95\% CIs. $^\dagger$Fewer than 20 BioProject clusters.}
+\label{fig:forest}
+\end{figure}
+
+Regional trends were heterogeneous. In South Asia, the region with the highest burden, the odds of ESBL rose by 81\% per year (1.81, 1.30--2.52) and those of CipR by 24\% (1.24, 1.06--1.46), and carbapenemase genotypes appeared. In Southeast Asia MDR declined steeply (0.53, 0.41--0.67) while CipR rose (2.03, 1.60--2.58). Sub-Saharan Africa showed the only significant decline in a fluoroquinolone marker (CipNS 0.89, 0.81--0.98). Among non-endemic settings, which mirror travel-associated infections, Europe and North America showed increases in CipNS, CipR, ESBL and AziR, Europe also in XDR, and Oceania in all six non-carbapenemase markers. Several regional estimates rest on fewer than 20 clusters (\cref{tab:trends}) and should be treated as exploratory; the very narrow intervals in Europe and North America reflect a few large surveillance projects and are likely too narrow.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig3_trends.pdf}
+\caption{Annual prevalence of six genotypic markers by region, 2010--2026 (2026 partial). Years with fewer than 10 genomes in a region are omitted, so lines break.}
+\label{fig:trends}
+\end{figure}
+
+\subsection{Robustness of the trends}\label{sec:res-ablation}
+
+\paragraph{Model specification.} \Cref{tab:modelablation} and \cref{fig:ablation} show the all-regions trend for each marker under seven specifications. The ESBL increase was the most robust finding: its odds ratio ranged from 1.14 to 1.36 and its interval excluded 1 under every specification, including restriction to endemic-setting countries (1.36, 1.07--1.73) and exclusion of the United States and United Kingdom (1.29, 1.12--1.49). The XDR (1.07--1.13) and CipR (1.09--1.17) point estimates were stable, but their intervals touched or crossed 1 when the United States and United Kingdom were excluded or when the analysis was restricted to the 4,769 genomes from endemic settings (and, for XDR, when BioProjects were weighted equally). No specification produced a clear MDR trend. Clustering mattered: with model-based standard errors, the AziR trend appeared significant (1.11, 1.06--1.16) and the CipNS interval narrowed from 0.97--1.20 to 1.07--1.09, so naive analyses of public genomes would over-report trends. Adjusting for region strengthened the CipNS trend (1.11, 1.02--1.20), which indicates a within-region increase partly masked by the growing share of genomes from regions with lower CipNS prevalence. The carbapenemase trend was not identifiable once region was adjusted for (5.08, 0.74--34.81), because 31 of 36 events come from India; it should be read as a regional emergence rather than a global trend.
+
+\begin{table}[t]
+\centering
+\caption{Model-specification ablation: all-regions odds ratio per year (95\% CI) for each marker, 2010--2026. Bold: interval excludes 1. $n$ is the number of genomes in the model.}
+\label{tab:modelablation}
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrccccccc@{}}
+\toprule
+Specification & $n$ & MDR & CipNS & CipR & ESBL & XDR & AziR & Carbapenemase \\
+\midrule
+Primary (clustered SE) & 14,538 & 0.99 (0.92--1.06) & 1.08 (0.97--1.20) & \textbf{1.09 (1.04--1.14)} & \textbf{1.20 (1.13--1.27)} & \textbf{1.12 (1.06--1.19)} & 1.11 (0.96--1.29) & \textbf{1.59 (1.24--2.04)} \\
+Model-based SE & 14,538 & 0.99 (0.98--1.00) & \textbf{1.08 (1.07--1.09)} & \textbf{1.09 (1.08--1.10)} & \textbf{1.20 (1.17--1.22)} & \textbf{1.12 (1.10--1.15)} & \textbf{1.11 (1.06--1.16)} & \textbf{1.59 (1.35--1.88)} \\
+Region fixed effects & 14,538 & 0.97 (0.93--1.00) & \textbf{1.11 (1.02--1.20)} & \textbf{1.12 (1.05--1.20)} & \textbf{1.25 (1.12--1.39)} & \textbf{1.11 (1.07--1.16)} & 1.13 (0.99--1.29) & 5.08 (0.74--34.81) \\
+Excluding 2026 & 13,653 & 0.98 (0.91--1.06) & 1.08 (0.97--1.19) & \textbf{1.10 (1.04--1.17)} & \textbf{1.23 (1.14--1.33)} & \textbf{1.13 (1.07--1.18)} & 1.11 (0.94--1.32) & \textbf{2.24 (1.22--4.13)} \\
+Excluding USA and UK & 6,438 & 1.00 (0.86--1.16) & 0.99 (0.86--1.14) & 1.13 (1.00--1.28) & \textbf{1.29 (1.12--1.49)} & 1.09 (1.00--1.19) & 0.99 (0.86--1.15) & \textbf{1.96 (1.51--2.54)} \\
+Endemic settings only & 4,769 & 1.02 (0.87--1.19) & 0.94 (0.82--1.07) & 1.17 (0.97--1.42) & \textbf{1.36 (1.07--1.73)} & 1.10 (0.98--1.24) & 0.97 (0.83--1.13) & \textbf{2.12 (1.37--3.31)} \\
+BioProjects weighted equally & 14,538 & 1.00 (0.94--1.06) & \textbf{1.13 (1.06--1.21)} & \textbf{1.11 (1.03--1.19)} & \textbf{1.14 (1.06--1.22)} & 1.07 (1.00--1.14) & 0.98 (0.89--1.09) & \textbf{3.38 (2.13--5.37)} \\
+\bottomrule
+\end{tabular}}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig8_ablation.pdf}
+\caption{Model-specification ablation of the all-regions trends. Each panel shows one marker; rows are specifications. The grey vertical band marks the primary estimate; the dashed line marks OR $=1$.}
+\label{fig:ablation}
+\end{figure}
+
+At the regional level, the four pre-specified sensitivity analyses preserved the direction of 96--100\% of significant associations (\cref{tab:s-sens}), with the single reversal occurring in the 2015--2025 restricted window. Five additional methodological checks confirmed these findings (supplementary files \texttt{T11}, \texttt{S29}): (i) in post-emergence 2016--2026 models ($n=12{,}941$), ESBL (OR 1.16, 1.09--1.24), XDR (1.07, 1.01--1.13) and CipR (1.08, 1.02--1.15) all remained significantly positive; (ii) locking AMRFinderPlus to v4.2.5 / database 2025-12-03.1 ($n=12{,}860$) gave ESBL 1.23 (1.14--1.33), XDR 1.13 (1.07--1.19) and CipR 1.10 (1.04--1.16), ruling out database-version drift; (iii) assembly QC filtering ($n=14{,}533$) left every estimate unchanged to three decimal places; (iv) adding the 862 GTGC-recovered collection years left all ORs virtually identical; and (v) reassigning 2,254 travel-associated genomes to their GTGC \texttt{Country\_Origin} (endemic regions, $n=7{,}019$) preserved significant increases in ESBL (1.34, 1.13--1.58) and XDR (1.11, 1.01--1.22), while GBD 2017 burden-weighted endemic models ($n=4{,}769$) strengthened ESBL (1.48, 1.16--1.89) and CipR (1.25, 1.07--1.44) while keeping MDR (0.92, 0.80--1.06) and AziR (0.97, 0.84--1.11) null.
+
+\paragraph{Genotype definition.} Prevalence was sensitive to some definitional choices but trends were not (\cref{tab:defablation}). Requiring only three of the four MDR classes raised MDR prevalence from 23.0\% to 27.6\%, and ignoring \gene{qnr} in the CipR rule nearly halved CipR prevalence (13.3\% to 7.2\%) and removed its trend (1.04, 0.99--1.09). The CipR trend therefore depends on genomes that combine \gene{qnr} with a QRDR mutation, the typical XDR configuration. XDR prevalence and trend were identical under all three XDR definitions, because every XDR genome carries \gene{bla}\textsubscript{CTX-M} together with \gene{qnrS} and at least one QRDR mutation. Removing partial and HMM-only hits changed no estimate by more than 0.1 percentage points.
+
+\begin{table}[t]
+\centering
+\caption{Genotype-definition ablation. Prevalence in the primary dataset ($n=21{,}163$) and all-regions odds ratio per year (2010--2026, clustered 95\% CI) under each definition. For CipNS, sensitivity and specificity are against laboratory ciprofloxacin phenotypes (144 genomes). Primary definitions are in bold.}
+\label{tab:defablation}
+\small
+\begin{tabularx}{\textwidth}{@{}l L rrc rr@{}}
+\toprule
+Marker & Definition & Genomes & \% & OR/year (95\% CI) & Sens. & Spec. \\
+\midrule
+\multirow{4}{*}{MDR} & \textbf{Chl + Amp + \gene{dfrA} + \gene{sul}} & 4,870 & 23.0 & 0.99 (0.92--1.06) & & \\
+ & Trimethoprim \emph{or} sulphonamide & 4,878 & 23.1 & 0.99 (0.92--1.06) & & \\
+ & $\geq$3 of the 4 classes & 5,838 & 27.6 & 1.02 (0.95--1.08) & & \\
+ & Complete hits only & 4,854 & 22.9 & 0.99 (0.92--1.06) & & \\
+\midrule
+\multirow{4}{*}{CipNS} & \textbf{$\geq$1 QRDR or \gene{qnr}} & 13,994 & 66.1 & 1.08 (0.97--1.20) & 100.0 & 79.5 \\
+ & \gene{gyrB} S464 excluded & 13,499 & 63.8 & 1.08 (0.98--1.19) & 97.0 & 93.2 \\
+ & QRDR only (\gene{qnr} ignored) & 13,774 & 65.1 & 1.08 (0.97--1.20) & 100.0 & 79.5 \\
+ & Complete hits only & 13,993 & 66.1 & 1.08 (0.97--1.20) & 100.0 & 79.5 \\
+\midrule
+\multirow{4}{*}{CipR} & \textbf{$\geq$3 QRDR, or \gene{qnr} + $\geq$1 QRDR} & 2,824 & 13.3 & 1.09 (1.04--1.14) & & \\
+ & $\geq$2 QRDR, or \gene{qnr} + $\geq$1 QRDR & 3,254 & 15.4 & 1.09 (1.04--1.14) & & \\
+ & $\geq$3 QRDR only (\gene{qnr} ignored) & 1,521 & 7.2 & 1.04 (0.99--1.09) & & \\
+ & \gene{gyrB} S464 excluded & 2,821 & 13.3 & 1.09 (1.04--1.14) & & \\
+\midrule
+\multirow{3}{*}{ESBL} & \textbf{CTX-M, SHV-12, OXA-10, CMY, DHA} & 1,381 & 6.5 & 1.20 (1.13--1.27) & & \\
+ & \gene{bla}\textsubscript{CTX-M} only & 1,345 & 6.4 & 1.19 (1.12--1.27) & & \\
+ & Complete hits only & 1,378 & 6.5 & 1.20 (1.13--1.27) & & \\
+\midrule
+\multirow{3}{*}{XDR} & \textbf{MDR + CipR + ESBL} & 783 & 3.7 & 1.12 (1.06--1.19) & & \\
+ & CipR at $\geq$2 QRDR & 783 & 3.7 & 1.12 (1.06--1.19) & & \\
+ & ESBL = \gene{bla}\textsubscript{CTX-M} only & 783 & 3.7 & 1.12 (1.06--1.19) & & \\
+\midrule
+\multirow{2}{*}{AziR} & \textbf{\gene{acrB} R717, \gene{mph(A)}, \gene{erm(B)}} & 186 & 0.9 & 1.11 (0.96--1.29) & & \\
+ & \gene{acrB} R717 only & 173 & 0.8 & 1.10 (0.94--1.30) & & \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Carbapenemase, XDR, lineage typing and plasmid architecture}\label{sec:res-carb}
+
+All 36 carbapenemase-positive genomes carried \gene{bla}\textsubscript{NDM}: 35 had \gene{bla}\textsubscript{NDM-5} (one with an additional unassigned \gene{bla}\textsubscript{NDM} call) and one had \gene{bla}\textsubscript{NDM-1}. Every carbapenemase-positive assembly passed strict \Typhi{} QC (36/36; length 4.89--5.19~Mb, 3--148 contigs, median 92; supplementary file \texttt{S28}), ruling out gross cross-species contamination. Thirty-one were from India, four from the United Kingdom and one from Germany, collected in 2022 ($n=5$), 2024 ($n=15$) and 2025 ($n=16$). However, sampling was highly concentrated: 28 of the 36 isolates came from a single Indian BioProject (\texttt{PRJEB88734}), with the remainder from four BioProjects (\texttt{PRJNA248792}, $n=4$; \texttt{PRJNA1212325}, $n=2$; \texttt{PRJEB62461}, $n=1$; \texttt{PRJEB67705}, $n=1$). Among Indian genomes in 2022--2025, carbapenemase carriage was 1/77 (1.3\%) in 2022, 0/205 (0\%) in 2023, 14/18 (77.8\%) in 2024 and 16/24 (66.7\%) in 2025 (31/324, 9.6\% overall across three BioProjects), reflecting targeted sequencing of resistant isolates \citep{thirumoorthy2025,guo2026_ndm5} rather than a uniform national rate; accordingly, carbapenemase carriage should be interpreted descriptively rather than via a 2010--2026 log-linear slope. XDR genotypes (783 genomes) first appeared in 2015 and were sampled predominantly in non-endemic settings---the United Kingdom (343), United States (168), Australia (27), Qatar (18) and Canada (10)---versus 88 from Pakistan.
+
+Core-genome maximum-likelihood phylogeny, GenoTyphi lineage typing and PlasmidFinder replicon analysis of 98 assemblies (32 \gene{bla}\textsubscript{NDM}, 50 stratified XDR, 15 non-XDR ESBL and CT18) revealed three distinct lineage--plasmid architectures (\cref{fig:phylo}; supplementary files \texttt{T13}, \texttt{S27}):
+\begin{itemize}
+  \item \textbf{Carbapenemase (\gene{bla}\textsubscript{NDM}, $n=32$):} 31/32 (96.9\%) belonged to H58 subclade \textbf{4.3.1.1} (forming a monophyletic Indian cluster) and 1/32 to \textbf{4.3.1.2}---none belonged to the Pakistani XDR subclade 4.3.1.1.P1. Thirty of 32 (93.8\%) carried \textbf{IncX3\_1} (29/32 with the dual \texttt{IncFIB(K)\_1\_Kpn3;IncX3\_1} signature), and \gene{bla}\textsubscript{NDM-5} co-localized directly on the same contig as \texttt{IncX3\_1} in three assemblies (while \gene{bla}\textsubscript{CTX-M-15} co-localized with \texttt{IncFIB(K)} in three).
+  \item \textbf{XDR ($n=50$):} 50/50 (100\%) belonged to H58 subclade \textbf{4.3.1.1.P1}, with \textbf{IncY\_1} present in 37/50 (74.0\%; 27 \texttt{IncQ1\_1;IncY\_1}, 10 \texttt{IncY\_1}), \gene{bla}\textsubscript{CTX-M-15} co-localizing on \texttt{IncY\_1}, and 11/50 lacking detected plasmid replicons (consistent with chromosomal integration).
+  \item \textbf{Non-XDR ESBL ($n=15$):} 10/15 (66.7\%) belonged to \textbf{4.3.1.2} (8/15 carrying the \texttt{IncFIB(K);IncFIB(pHCM2);IncX10;IncX1} plasmid profile) and 5/15 to 4.3.1.1.P1.
+\end{itemize}
+This lineage structure matched the 4,164 GTGC-linked primary genomes, where H58 accounted for 100\% of XDR (136/136, all 4.3.1.1.P1), 99.5\% of CipR (563/566), 97.5\% of ESBL (153/157), 93.4\% of MDR (1,039/1,112) and 100\% of AziR (26/26; supplementary file \texttt{S24}).
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig10_phylo_ndm_xdr.pdf}
+\caption{Core-genome maximum-likelihood phylogeny, GenoTyphi lineage and plasmid replicon architecture of 98 \Typhi{} assemblies (32 \gene{bla}\textsubscript{NDM}, 50 stratified XDR, 15 non-XDR ESBL and CT18 reference). (A) SKA2/IQ-TREE 2 GTR+G tree rooted on CT18 (black circles: ultrafast bootstrap $\geq 90\%$). (B) Aligned resistance group, GenoTyphi subclade, origin (India/Pakistan) and PlasmidFinder replicon presence, showing separation of \gene{bla}\textsubscript{NDM-5} (4.3.1.1 / IncX3 + IncFIB(K)), XDR (4.3.1.1.P1 / IncY + IncQ1) and non-XDR ESBL (4.3.1.2 / IncFIB(K) + IncX1/X10).}
+\label{fig:phylo}
+\end{figure}
+
+\subsection{Genotype--phenotype concordance}\label{sec:res-pheno}
+
+Concordance with laboratory susceptibility results was high for ampicillin (sensitivity 97.6\%, specificity 96.3\%, $\kappa=0.94$; 84 of 166 resistant), chloramphenicol (98.8\%, 97.6\%, $\kappa=0.96$; 83 of 166) and trimethoprim--sulfamethoxazole using the primary MDR rule (\gene{dfrA} \emph{and} \gene{sul}: sensitivity 94.9\%, specificity 78.5\%, $\kappa=0.72$; 79 of 172; outperforming \gene{dfrA} \emph{or} \gene{sul}, specificity 67.7\%, $\kappa=0.62$) (\cref{tab:conc}). Ceftriaxone and tetracycline were fully or almost fully concordant but had only 10 and 18 resistant genomes. For ciprofloxacin ($n=144$; no Intermediate calls recorded), sensitivity was 100\% (96.3--100) but specificity 79.5\% (65.5--88.8): nine phenotypically susceptible genomes carried a QRDR substitution, six of them \gene{gyrB} S464F alone (\cref{tab:s-cipfp}). Crucially, auditing the underlying BV-BRC AST metadata revealed that five of the six susceptible \gene{gyrB} S464F isolates were collected in 2000--2009---prior to the 2012 CLSI revision that lowered the \Typhi{} ciprofloxacin susceptibility breakpoint to $\leq 0.06$~mg/L \citep{balaji2014_breakpoints}---and BV-BRC lacked \texttt{testing\_standard} and MIC values for all 249 linked records (supplementary file \texttt{S30}). Thus, apparent ``false positives'' for \gene{gyrB} S464F likely reflect legacy breakpoint classification of decreased-susceptibility isolates rather than true biological inactivity; excluding \gene{gyrB} S464/E466 post hoc raised apparent specificity to 93.2\% (81.8--97.7; sensitivity 97.0\%, $\kappa=0.90$) only against these unstandardized labels. Azithromycin could not be assessed for sensitivity (0 resistant among 93 tested), and cefotaxime had only one tested genome. An external audit of 450 GTGC-linked BV-BRC laboratory records further showed strong study-level heterogeneity: 33 of 35 ampicillin false negatives came from a single legacy study (\texttt{ERP001718}), whereas contemporary projects showed 96--100\% sensitivity (supplementary file \texttt{T12}).
+
+\begin{table}[t]
+\centering
+\caption{Genotype--phenotype concordance against BV-BRC laboratory susceptibility results (linked by BioSample). Values in \%, 95\% Wilson CIs for sensitivity and specificity in parentheses. PPV, positive predictive value; NPV, negative predictive value.}
+\label{tab:conc}
+\small
+\setlength{\tabcolsep}{3pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lrrcccc r@{}}
+\toprule
+Drug & $n$ & R & Sensitivity & Specificity & PPV & NPV & $\kappa$ \\
+\midrule
+Ampicillin & 166 & 84 & 97.6 (91.7--99.3) & 96.3 (89.8--98.7) & 96.5 & 97.5 & 0.94 \\
+Chloramphenicol & 166 & 83 & 98.8 (93.5--99.8) & 97.6 (91.6--99.3) & 97.6 & 98.8 & 0.96 \\
+Trimethoprim--sulfamethoxazole & 172 & 79 & 94.9 (87.7--98.0) & 78.5 (69.1--85.6) & 78.9 & 94.8 & 0.72 \\
+Ciprofloxacin (primary rule) & 144 & 100 & 100.0 (96.3--100) & 79.5 (65.5--88.8) & 91.7 & 100.0 & 0.84 \\
+Ciprofloxacin (excl. \gene{gyrB} S464)$^a$ & 144 & 100 & 97.0 (91.5--99.0) & 93.2 (81.8--97.7) & 97.0 & 93.2 & 0.90 \\
+Ceftriaxone & 164 & 10 & 100.0 (72.2--100) & 100.0 (97.6--100) & 100.0 & 100.0 & 1.00 \\
+Tetracycline & 95 & 18 & 100.0 (82.4--100) & 98.7 (93.0--99.8) & 94.7 & 100.0 & 0.97 \\
+Azithromycin & 93 & 0 & -- & 100.0 (96.0--100) & -- & 100.0 & -- \\
+\bottomrule
+\end{tabular}}
+\par\smallskip{\footnotesize $^a$Post hoc rule excluding \gene{gyrB} S464/E466; 5 of 6 susceptible \gene{gyrB} S464F isolates were collected in 2000--2009 under pre-2012 CLSI breakpoints without recorded MICs.\par}
+\end{table}
+
+\subsection{Three-platform annotation concordance}\label{sec:res-tools}
+
+Across all 1,136 primary Pathogen Detection genomes annotated in BV-BRC (\texttt{sp\_gene}, 198,699 hits), acquired-gene calls agreed in 96.95\% of genome--family pairs ($\kappa=0.920$), with identical profiles in 882/1,136 genomes (77.6\%; \cref{tab:tools}, supplementary files \texttt{T9}, \texttt{S21}). This closely replicated the 33-genome in-house check (98.5\%, $\kappa=0.96$; \cref{fig:tools}) and exposed three systematic platform-wide discrepancies at scale: (i) BV-BRC mislabelled \gene{qnrS1}-positive genomes under \gene{qnrB} (50 false positives against 1 true \gene{qnrB}, $\kappa=0.037$); (ii) BV-BRC missed 185/516 \gene{sul1} calls ($\kappa=0.656$, although generic \gene{sul} agreement was 99.91\%, $\kappa=0.998$) and 181/539 \gene{dfrA} calls ($\kappa=0.670$); and (iii) BV-BRC \texttt{sp\_gene} QRDR mutant calls broke down completely against AMRFinderPlus (agreement 64.2\%, $\kappa=-0.078$; 269 FP, 138 FN). Agreement also depended on BV-BRC's internal source field: CARD-derived calls drove sensitivity, whereas NDARO and PATRIC missed \gene{sul}, \gene{dfrA} and \gene{qnrS} almost completely (\cref{tab:s-tools-source}).
+
+In contrast, AMRFinderPlus and GTGC/Pathogenwatch showed near-perfect concordance across all 4,164 overlapping primary genomes (supplementary files \texttt{T10}, \texttt{S22}): marker agreement was 100.0\% for AziR ($\kappa=1.000$), 99.98\% for XDR ($\kappa=0.996$), 99.88\% for CipNS ($\kappa=0.997$), 99.74\% for MDR ($\kappa=0.993$) and 99.40\% for CipR ($\kappa=0.975$), with 99.78--100.0\% agreement ($\kappa \geq 0.993$) on individual QRDR mutations (\gene{gyrA} S83F/Y/D87N, \gene{parC} S80I, \gene{gyrB} S464F, \gene{acrB} R717Q/L) and major acquired genes (\gene{bla}\textsubscript{TEM}, \gene{bla}\textsubscript{CTX-M-15}, \gene{catA1}, \gene{qnrS}).
+
+\begin{table}[t]
+\centering
+\caption{Expanded concordance of BV-BRC (\texttt{sp\_gene}, any source) versus AMRFinderPlus across 1,136 overlapping primary genomes (and AMRFinderPlus versus GTGC/Pathogenwatch across 4,164 genomes in supplementary files \texttt{T10}, \texttt{S22}). TP, FP and FN treat AMRFinderPlus as the reference.}
+\label{tab:tools}
+\small
+\begin{tabular}{@{}lrrrrrrc@{}}
+\toprule
+Family & AMRFinderPlus & BV-BRC & TP & FP & FN & Agree (\%) & $\kappa$ \\
+\midrule
+\gene{bla}\textsubscript{TEM} & 510 & 511 & 510 & 1 & 0 & 99.91 & 0.998 \\
+\gene{bla}\textsubscript{CTX-M} & 49 & 49 & 49 & 0 & 0 & 100.00 & 1.000 \\
+\gene{bla}\textsubscript{SHV} & 1 & 1 & 1 & 0 & 0 & 100.00 & 1.000 \\
+\gene{catA1} & 506 & 508 & 505 & 3 & 1 & 99.65 & 0.993 \\
+\gene{sul1} & 516 & 334 & 331 & 3 & 185 & 83.45 & 0.656 \\
+\gene{sul2} & 498 & 493 & 493 & 0 & 5 & 99.56 & 0.991 \\
+\gene{sul} (any) & 539 & 538 & 538 & 0 & 1 & 99.91 & 0.998 \\
+\gene{dfrA} (any) & 539 & 361 & 358 & 3 & 181 & 83.80 & 0.670 \\
+\gene{aph(3'')-Ib} & 491 & 492 & 490 & 2 & 1 & 99.74 & 0.995 \\
+\gene{aph(6)-Id} & 488 & 489 & 487 & 2 & 1 & 99.74 & 0.995 \\
+\gene{qnrS} & 52 & 46 & 46 & 0 & 6 & 99.47 & 0.936 \\
+\gene{qnrB} (BV-BRC label) & 1 & 51 & 1 & 50 & 0 & 95.60 & 0.037 \\
+\gene{tet(A)} & 19 & 19 & 19 & 0 & 0 & 100.00 & 1.000 \\
+\gene{tet(B)} & 301 & 298 & 296 & 2 & 5 & 99.38 & 0.984 \\
+QRDR mutation & 838 & 969 & 700 & 269 & 138 & 64.17 & $-0.078$ \\
+\midrule
+\multicolumn{8}{@{}l}{Overall acquired-gene agreement 96.95\%, $\kappa=0.920$; identical profiles in 882/1,136 genomes (77.6\%).} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.9\textwidth]{Fig6_concordance.pdf}
+\caption{Per-genome agreement between BV-BRC and AMRFinderPlus resistance calls on 33 genomes.}
+\label{fig:tools}
+\end{figure}
+
+\subsection{Independent assembly-based pilot}\label{sec:res-pilot}
+
+The positive control reproduced Pathogen Detection exactly: the pilot pipeline called the same ten determinants (\gene{aph(3'')-Ib}, \gene{aph(6)-Id}, \gene{bla}\textsubscript{CTX-M-15}, \gene{bla}\textsubscript{TEM-1}, \gene{catA1}, \gene{dfrA7}, gyrA S83F, \gene{qnrS1}, \gene{sul1}, \gene{sul2}) for SRR10279247. Across the 257 in-window ENA-only genomes, period-specific prevalences matched the main dataset for 2015--2019 but not for the other periods (\cref{tab:pilot}, \cref{fig:pilot}a). CipNS was lower in the pilot in 2010--2014 (51.0\% vs 68.5\%) and 2020--2026 (49.2\% vs 78.6\%), and MDR was much higher in 2020--2026 (52.5\% vs 22.5\%). Post-stratified to the main dataset's period mix, the pilot gave MDR 37.5\% (30.1--44.8) against 21.4\% and CipNS 58.7\% (51.2--66.2) against 73.5\%.
+
+\begin{table}[t]
+\centering
+\caption{Pilot of ENA-only genomes compared with the main dataset. Upper part: by period, pilot prevalence with Wilson 95\% CI. Lower part: overall estimates, with the main dataset both crude and directly standardised to the pilot's region $\times$ period composition (247 pilot genomes with a mappable region).}
+\label{tab:pilot}
+\small
+\begin{tabular}{@{}llrcr@{}}
+\toprule
+Period & Marker & Pilot $n$ & Pilot \% (95\% CI) & Main \% \\
+\midrule
+\multirow{3}{*}{2010--2014} & MDR & 100 & 20.0 (13.3--28.9) & 28.4 \\
+ & CipNS & 100 & 51.0 (41.3--60.6) & 68.5 \\
+ & ESBL & 100 & 1.0 (0.2--5.4) & 0.3 \\
+\multirow{3}{*}{2015--2019} & MDR & 96 & 20.8 (13.9--30.0) & 18.6 \\
+ & CipNS & 96 & 72.9 (63.3--80.8) & 67.7 \\
+ & ESBL & 96 & 11.5 (6.5--19.4) & 3.4 \\
+\multirow{3}{*}{2020--2026} & MDR & 61 & 52.5 (40.2--64.5) & 22.5 \\
+ & CipNS & 61 & 49.2 (37.1--61.4) & 78.6 \\
+ & ESBL & 61 & 21.3 (12.9--33.1) & 12.7 \\
+\midrule
+ & & & \multicolumn{2}{c}{Main dataset} \\
+\cmidrule(l){4-5}
+Overall & Marker & Pilot \% (95\% CI) & Crude & Standardised \\
+\midrule
+ & MDR & 28.7 (23.5--34.7) & 22.2 & 36.2 \\
+ & CipNS & 57.5 (51.3--63.5) & 72.7 & 64.1 \\
+ & CipR & 10.5 (7.3--15.0) & 15.5 & 17.3 \\
+ & ESBL & 10.1 (7.0--14.5) & 8.4 & 13.3 \\
+ & XDR & 2.8 (1.4--5.7) & 4.6 & 8.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{Fig9_pilot.pdf}
+\caption{Independent pilot of ENA-only genomes. (a) Pilot prevalence by period (points, Wilson 95\% CI) against the main dataset for the same period (horizontal bars). (b) Overall pilot prevalence against the main dataset, crude and directly standardised to the pilot's region $\times$ period composition.}
+\label{fig:pilot}
+\end{figure}
+
+These differences are largely explained by geography. The pilot drew 23\% of its genomes from Sub-Saharan Africa and 22\% from South Asia, against 10\% each in the main trend set, where Europe and North America contribute 59\%. Standardising the main dataset to the pilot's region $\times$ period mix raised its MDR from 22.2\% to 36.2\% and lowered its CipNS from 72.7\% to 64.1\%, both closer to the pilot (28.7\% and 57.5\%) (\cref{fig:pilot}b). After standardisation the pilot was \emph{lower} than the main dataset for MDR, CipNS, CipR, ESBL and XDR, which is consistent with residual within-region differences in the sources sampled. Two pilot genomes carried \gene{bla}\textsubscript{NDM}, but assembly QC separated a genuine hit from contamination: the United Kingdom 2022 run (\texttt{SRR22801806}) assembled cleanly (206 contigs, 4.79~Mb) with \gene{bla}\textsubscript{NDM-5} on a 40.9~kb contig at $775\times$ depth, whereas the Iraq 2019 run (\texttt{SRR17733149}) was severely fragmented and oversized (4,074 contigs, 6.32~Mb) with \gene{bla}\textsubscript{NDM} on a 2.7~kb contig at $2.9\times$ depth, consistent with mixed-culture contamination. Pilot assemblies were often fragmented (median 151 contigs). Restricting to assemblies with $\leq$500 contigs ($n=216$) left MDR unchanged (28.7\%) but lowered CipR from 10.5\% to 6.9\% and ESBL from 9.7\% to 6.5\% (\cref{tab:s-qc}), underscoring the need for assembly QC before interpreting rare calls.
+
+% =====================================================================
+\section{Discussion}\label{sec:discussion}
+
+\subsection{Principal findings}
+
+In 21,163 public \Typhi{} genomes, genotypic resistance continued to change after 2020. ESBL, XDR and high-level ciprofloxacin-resistance genotypes became more common, and \gene{bla}\textsubscript{NDM-5} appeared in Indian isolates from 2022. The ESBL increase was the most robust result: it held under every model specification and every ESBL definition, and it was steepest in South Asia. The XDR and CipR increases had stable point estimates, but they depended on travel-associated genomes from high-income settings and, for CipR, on counting \gene{qnr} together with QRDR mutations. MDR showed no global trend but strong regional divergence, with a steep decline in Southeast Asia. Apparent azithromycin and global carbapenemase trends did not survive the robustness checks: the first disappeared once standard errors were clustered, and the second could not be separated from Indian surveillance. Genotypes predicted laboratory resistance well for ampicillin and chloramphenicol, and sensitively but not specifically for ciprofloxacin.
+
+\subsection{Relation to earlier work}
+
+The South Asian and Pakistani trends agree with the GTGC analysis and earlier reports of the emergence and dominance of XDR typhoid in Pakistan \citep{klemm2018,dasilva2022,carey2023}. Those studies also described declining MDR in India and Bangladesh; the South Asia-wide MDR model here was not significant, so these data neither confirm nor refute that decline. The analysis differs from earlier work in three ways. It covers 7,374 genomes collected after 2020 that were not in the GTGC dataset. It estimates regional trends with cluster-robust inference and a systematic robustness analysis instead of a single model. And it validates genotypes against laboratory phenotypes while explicitly excluding phenotypes predicted from the same genes, a source of circularity that inflates concordance when BV-BRC records are used uncritically. The \gene{bla}\textsubscript{NDM-5} findings extend case reports from India \citep{thirumoorthy2025,simon2025} and Pakistan \citep{nizamuddin2023}. This study is not the first to report them; it shows that they now account for a measurable share of recent Indian genomes in public repositories.
+
+Typhi-specific genotyping tools, Pathogenwatch \citep{argimon2021} and Typhi Mykrobe \citep{ingle2025_typhimykrobe}, call resistance directly from reads or assemblies, and I found no published comparison of either with BV-BRC. The tool comparison here agrees with earlier reports of discordance between AMR databases \citep{doyle2020_discordant,papp2022_ardb}: tools agree on the major acquired genes and differ on labelling, newer alleles such as \gene{dfrA51}, and chromosomal mutations. The dependence on BV-BRC's internal source (CARD versus NDARO or PATRIC) is a practical trap, because the same platform can yield complete or nearly empty \gene{sul} and \gene{dfrA} calls depending on which field is read.
+
+\subsection{Methodological implications}
+
+Three lessons apply beyond typhoid. First, inference from public genomes must account for project-level clustering: without it, confidence intervals were 1.5 to 11 times narrower on the log scale, and a spurious azithromycin trend appeared. Second, the composition of public collections changes over time and severely undersamples high-burden regions: weighting endemic estimates by GBD 2017 typhoid burden doubled global ESBL prevalence (6.5\% to 13.1\%) and raised CipR from 13.3\% to 21.2\%, while the pilot showed that a different sampling frame shifts MDR prevalence by 14 percentage points through geography alone. Third, genotype rules and phenotype metadata must be audited together: apparent ciprofloxacin false positives for \gene{gyrB} S464F arose predominantly in pre-2012 isolates lacking recorded MICs or CLSI/EUCAST breakpoint standards \citep{balaji2014_breakpoints}, while whether \gene{qnr} counts towards CipR decided whether CipR had a trend at all. Surveillance pipelines should report \gene{gyrB} S464 separately alongside MIC distributions and breakpoint standards rather than discarding it against unstandardized legacy labels.
+
+\subsection{Limitations}
+
+Public genomes remain a convenience sample. Most come from high-income countries and travellers, 21.2\% lack a collection year in Pathogen Detection (17.1\% after GTGC recovery), and regional estimates resting on fewer than 20 BioProjects are exploratory even with cluster-robust intervals, which are anticonservative with few clusters. Genotypes show that a determinant is present, not that it is expressed, and a genotype-negative call does not establish susceptibility. The primary phenotype comparison is limited to 166--172 genomes lacking recorded MICs or breakpoint standards, and azithromycin could not be evaluated for sensitivity. Core-genome phylogeny, GenoTyphi typing and plasmid replicon analysis were performed on 98 targeted assemblies plus 4,164 GTGC-linked genomes rather than all 21,163 genomes, and short-read assemblies cannot resolve complete circular plasmid structures in every isolate. The ENA pilot reported here uses 257 in-window genomes (61 of 100 in 2020--2026) and Wald intervals for post-stratified estimates. Pathogen Detection and BV-BRC are living resources; the release used here is pinned, though later releases will give different numbers. Vaccination status and individual travel histories are unavailable for most post-2020 submissions, so vaccine-impact predictions \citep{kaufhold2019,birger2022} cannot be tested directly.
+
+\subsection{Implications for surveillance}
+
+ESBL and XDR genotypes should be monitored by region, and \gene{bla}\textsubscript{NDM} in \Typhi{} warrants targeted surveillance in India and Pakistan and among returning travellers. Analyses of public genomes should report sampling structure alongside prevalence, cluster their uncertainty by submitting project, pre-specify and publish genotype rules, and show how sensitive their headline trends are to those choices.
+
+% =====================================================================
+\section{Conclusions}\label{sec:conclusion}
+
+Using public genomes up to 2026, this study found a robust increase in ESBL genotypes in \Typhi{}, increases in XDR and ciprofloxacin-resistance genotypes that depend partly on how the sample and the rule are defined, and the regional emergence of \gene{bla}\textsubscript{NDM-5} in India. Genotypes were good predictors of laboratory resistance to ampicillin and chloramphenicol, and their specificity for ciprofloxacin improves when \gene{gyrB} S464 is set aside. BV-BRC and AMRFinderPlus agreed on most acquired genes, with predictable differences in labelling. Because sampling and definitions can change both the size and the significance of trends, they should be reported as part of the result.
+
+% =====================================================================
+\section*{Data and code availability}
+All primary data are public: NCBI Pathogen Detection release PDG000000002.4271 (\url{https://ftp.ncbi.nlm.nih.gov/pathogen/Results/Salmonella/}, folder PDG000000002.4271), BV-BRC genome AMR records for taxon 90370 (\url{https://www.bv-brc.org}), the GTGC dataset (Zenodo 7487862) and ENA run accessions listed in the pilot run list. Analysis code, genotype rules and all result tables (prefixed T and S in this paper) are provided with this preprint and reproduce every number from these sources.
+
+\section*{Ethics statement}
+This study used only publicly available genome sequences and metadata and involved no human participants or identifiable personal data.
+
+\section*{Author contributions}
+F.E.E. is the sole author and was responsible for conceptualisation, data curation, formal analysis, investigation, methodology, software, validation, visualisation and writing (original draft, review and editing).
+
+\section*{Competing interests}
+The author declares no competing interests.
+
+\section*{Funding}
+This research received no specific grant from any funding agency.
+
+\section*{Use of AI tools}
+An AI assistant (Claude, Anthropic) was used to help write analysis code and to edit the manuscript text. The author designed the study, checked every analysis and number against the underlying result files, and takes full responsibility for the content.
+
+% =====================================================================
+\bibliographystyle{plainnat}
+\bibliography{references}
+
+% =====================================================================
+\clearpage
+\appendix
+\renewcommand{\thetable}{S\arabic{table}}
+\renewcommand{\thefigure}{S\arabic{figure}}
+\setcounter{table}{0}
+\setcounter{figure}{0}
+\section*{Supplementary material}
+\addcontentsline{toc}{section}{Supplementary material}
+
+\begin{table}[H]
+\centering
+\caption{Phenotype evidence type among the 1,113 BV-BRC genomes linked to the primary dataset, by drug (genome counts). Only \emph{Laboratory Method} records are used in \cref{tab:conc}.}
+\label{tab:s-evidence}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Drug & Computational Method & Laboratory Method \\
+\midrule
+Ampicillin & 1,113 & 166 \\
+Chloramphenicol & 1,113 & 166 \\
+Ceftriaxone & 1,113 & 164 \\
+Trimethoprim/sulfamethoxazole & 962 & 163 \\
+Ciprofloxacin & 1,113 & 144 \\
+Gentamicin & 962 & 95 \\
+Tetracycline & 1,113 & 95 \\
+Azithromycin & 1,113 & 93 \\
+Meropenem & 0 & 93 \\
+Ceftazidime & 0 & 84 \\
+Pefloxacin & 1,113 & 84 \\
+Nalidixic acid & 1,113 & 36 \\
+Ertapenem & 0 & 34 \\
+Cefotaxime & 1,113 & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Determinants carried by the nine phenotypically ciprofloxacin-susceptible genomes called non-susceptible by the primary rule.}
+\label{tab:s-cipfp}
+\small
+\begin{tabular}{@{}lr@{}}
+\toprule
+Determinant(s) & Genomes \\
+\midrule
+\gene{gyrB} S464F only & 6 \\
+\gene{gyrA} S83F only & 2 \\
+\gene{gyrA} D87N only & 1 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Most frequent QRDR substitutions in the primary dataset ($n=21{,}163$).}
+\label{tab:s-qrdr}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Substitution & Genomes & \% \\
+\midrule
+gyrA S83F & 10,312 & 48.7 \\
+gyrA S83Y & 2,282 & 10.8 \\
+gyrA D87N & 1,959 & 9.3 \\
+parC S80I & 1,682 & 7.9 \\
+gyrB S464F & 383 & 1.8 \\
+gyrA D87G & 257 & 1.2 \\
+parC E84G & 146 & 0.7 \\
+gyrB S464Y & 116 & 0.5 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Overlap of the primary dataset with the Global Typhoid Genomics Consortium dataset, by collection period.}
+\label{tab:s-overlap}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Collection period & Genomes & In GTGC & New \\
+\midrule
+$\leq$2009 & 1,414 & 526 (37.2\%) & 888 \\
+2010--2020 & 7,889 & 2,709 (34.3\%) & 5,180 \\
+2021--2026 & 7,375 & 1 (0.0\%) & 7,374 \\
+No year & 4,485 & 928 & 3,557 \\
+\midrule
+All & 21,163 & 4,164 (19.7\%) & 16,999 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Pre-specified sensitivity analyses of the regional trend models: share of significant primary associations ($q<0.05$) whose direction is preserved.}
+\label{tab:s-sens}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Analysis & Significant associations compared & Direction preserved \\
+\midrule
+2015--2025 only & 26 & 96.2\% \\
+Endemic-setting countries only & 12 & 100\% \\
+Excluding isolates with partial/HMM hits & 29 & 100\% \\
+Including 168 submitter-labelled Typhi & 29 & 100\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{BV-BRC versus AMRFinderPlus sensitivity by BV-BRC annotation source, for families where sources differ (33 genomes).}
+\label{tab:s-tools-source}
+\small
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Family (AMRFinderPlus positives) & BV-BRC CARD & BV-BRC NDARO & BV-BRC PATRIC \\
+\midrule
+\gene{sul1} (13) & 13/13 & 0/13 & 0/13 \\
+\gene{sul2} (12) & 12/12 & 0/12 & 0/12 \\
+\gene{dfrA} any (17) & 14/17 & 1/17 & 0/17 \\
+\gene{qnrS} (6) & 6/6 & 0/6 & 0/6 \\
+QRDR mutation (29) & 29/29 & 0/29 & 0/29 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Pilot prevalence (\%) by assembly fragmentation (2010--2026 genomes).}
+\label{tab:s-qc}
+\small
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Marker & All ($n=257$) & $\leq$500 contigs ($n=216$) & $\leq$200 contigs ($n=173$) \\
+\midrule
+MDR & 28.0 & 28.7 & 28.3 \\
+CipNS & 58.8 & 56.9 & 54.9 \\
+CipR & 10.5 & 6.9 & 5.8 \\
+ESBL & 9.7 & 6.5 & 6.9 \\
+XDR & 2.7 & 1.9 & 2.3 \\
+AziR & 2.3 & 1.4 & 1.2 \\
+Carbapenemase & 0.8 & 0.5 & 0.0 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[H]
+\centering
+\caption{Supplementary result files provided with the code. Each is regenerated by \texttt{run\_all.sh}.}
+\label{tab:s-files}
+\small
+\begin{tabularx}{\textwidth}{@{}lL@{}}
+\toprule
+File & Content \\
+\midrule
+\texttt{S1\_filtering\_flow.csv} & Record counts at each filtering step \\
+\texttt{S2\_prevalence\_by\_setting.csv} & Prevalence in endemic vs non-endemic settings \\
+\texttt{S3}, \texttt{S4} & Acquired-gene and QRDR substitution frequencies \\
+\texttt{S5\_trend\_sensitivity.csv} & All region $\times$ marker models under each pre-specified sensitivity analysis \\
+\texttt{S7\_annual\_prevalence.csv} & Annual prevalence by region and marker (source of \cref{fig:trends}) \\
+\texttt{S9\_gene\_cooccurrence\_phi.csv} & Phi coefficients for acquired-gene pairs (\cref{fig:cooc}) \\
+\texttt{S10}--\texttt{S13} & In-house genome map, per-call tool comparison, BV-BRC hit composition \\
+\texttt{S15}, \texttt{S16} & Post hoc ciprofloxacin rule; phenotype evidence by drug \\
+\texttt{S17}--\texttt{S20} & Pilot by period, post-stratified, geography-standardised and by assembly QC \\
+\texttt{T7}, \texttt{T8} & Genotype-definition and model-specification ablations \\
+\texttt{T9}, \texttt{T10}, \texttt{S21}, \texttt{S22} & Expanded BV-BRC ($n=1{,}136$) and GTGC/Pathogenwatch ($n=4{,}164$) concordance \\
+\texttt{T11}, \texttt{S23}--\texttt{S25} & Missing-year recovery, travel-origin reassignment, GTGC lineages and GBD burden-weighted prevalence \\
+\texttt{T12}, \texttt{T6\_sxt}, \texttt{S30} & External GTGC-linked lab AST audit, trimethoprim--sulfamethoxazole validation and \gene{gyrB} AST metadata \\
+\texttt{T13}, \texttt{S27}--\texttt{S29} & GenoTyphi lineages, plasmid replicon co-localization, \gene{bla}\textsubscript{NDM} assembly QC and post-emergence/version-locked sensitivity \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\textwidth]{Fig5_gene_cooccurrence.pdf}
+\caption{Co-occurrence (phi coefficient) of acquired resistance genes with prevalence $\geq$0.5\%, ordered by average-linkage hierarchical clustering. Percentages give gene prevalence.}
+\label{fig:cooc}
+\end{figure}
+
+\end{document}

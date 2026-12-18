@@ -1,0 +1,9 @@
+step,n
+Salmonella isolates in Pathogen Detection release,903696
+Submitter-labelled Typhi with missing/incomplete computed serotype (sensitivity set),168
+Computed serotype = Typhi (primary set),21182
+AMRFinderPlus applied (primary set),21182
+Unique BioSample (primary set),21163
+With collection year (primary set),16678
+With country (primary set),16931
+With year and country (primary set),15897

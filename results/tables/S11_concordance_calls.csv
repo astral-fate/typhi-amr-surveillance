@@ -1,0 +1,496 @@
+genome_label,family,amrfinder,bvbrc_any,bvbrc_CARD,bvbrc_NDARO,bvbrc_PATRIC
+ST1,blaTEM,True,True,True,True,True
+ST1,blaCTX-M,False,False,False,False,False
+ST1,blaSHV,False,False,False,False,False
+ST1,catA1,False,False,False,False,False
+ST1,sul1,False,False,False,False,False
+ST1,sul2,True,True,True,False,False
+ST1,sul (any),True,True,True,True,False
+ST1,dfrA (any),True,True,True,True,False
+ST1,aph(3'')-Ib,True,True,True,True,True
+ST1,aph(6)-Id,True,True,True,True,True
+ST1,qnrS,False,False,False,False,False
+ST1,qnrB,False,False,False,False,False
+ST1,tet(A),False,False,False,False,False
+ST1,tet(B),False,False,False,False,False
+ST1,QRDR mutation (gyrA/gyrB/parC/parE),False,True,True,False,False
+ST2,blaTEM,False,False,False,False,False
+ST2,blaCTX-M,False,False,False,False,False
+ST2,blaSHV,False,False,False,False,False
+ST2,catA1,True,True,True,True,True
+ST2,sul1,True,True,True,False,False
+ST2,sul2,False,False,False,False,False
+ST2,sul (any),True,True,True,True,False
+ST2,dfrA (any),True,True,True,False,False
+ST2,aph(3'')-Ib,False,False,False,False,False
+ST2,aph(6)-Id,False,False,False,False,False
+ST2,qnrS,False,False,False,False,False
+ST2,qnrB,False,False,False,False,False
+ST2,tet(A),False,False,False,False,False
+ST2,tet(B),False,False,False,False,False
+ST2,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST3,blaTEM,False,False,False,False,False
+ST3,blaCTX-M,False,False,False,False,False
+ST3,blaSHV,False,False,False,False,False
+ST3,catA1,False,False,False,False,False
+ST3,sul1,False,False,False,False,False
+ST3,sul2,False,False,False,False,False
+ST3,sul (any),False,False,False,False,False
+ST3,dfrA (any),False,False,False,False,False
+ST3,aph(3'')-Ib,False,False,False,False,False
+ST3,aph(6)-Id,False,False,False,False,False
+ST3,qnrS,False,False,False,False,False
+ST3,qnrB,False,False,False,False,False
+ST3,tet(A),False,False,False,False,False
+ST3,tet(B),False,False,False,False,False
+ST3,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST4,blaTEM,True,True,True,True,True
+ST4,blaCTX-M,True,True,True,True,True
+ST4,blaSHV,False,False,False,False,False
+ST4,catA1,True,True,True,True,True
+ST4,sul1,True,True,True,False,False
+ST4,sul2,True,True,True,False,False
+ST4,sul (any),True,True,True,True,False
+ST4,dfrA (any),True,True,True,False,False
+ST4,aph(3'')-Ib,True,True,True,True,True
+ST4,aph(6)-Id,True,True,True,True,True
+ST4,qnrS,True,True,True,False,False
+ST4,qnrB,False,True,True,True,True
+ST4,tet(A),False,False,False,False,False
+ST4,tet(B),False,False,False,False,False
+ST4,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST5,blaTEM,False,False,False,False,False
+ST5,blaCTX-M,False,False,False,False,False
+ST5,blaSHV,False,False,False,False,False
+ST5,catA1,False,False,False,False,False
+ST5,sul1,False,False,False,False,False
+ST5,sul2,False,False,False,False,False
+ST5,sul (any),False,False,False,False,False
+ST5,dfrA (any),False,False,False,False,False
+ST5,aph(3'')-Ib,False,False,False,False,False
+ST5,aph(6)-Id,False,False,False,False,False
+ST5,qnrS,False,False,False,False,False
+ST5,qnrB,False,False,False,False,False
+ST5,tet(A),False,False,False,False,False
+ST5,tet(B),False,False,False,False,False
+ST5,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST6,blaTEM,False,False,False,False,False
+ST6,blaCTX-M,False,False,False,False,False
+ST6,blaSHV,False,False,False,False,False
+ST6,catA1,False,False,False,False,False
+ST6,sul1,False,False,False,False,False
+ST6,sul2,False,False,False,False,False
+ST6,sul (any),False,False,False,False,False
+ST6,dfrA (any),False,False,False,False,False
+ST6,aph(3'')-Ib,False,False,False,False,False
+ST6,aph(6)-Id,False,False,False,False,False
+ST6,qnrS,False,False,False,False,False
+ST6,qnrB,False,False,False,False,False
+ST6,tet(A),False,False,False,False,False
+ST6,tet(B),False,False,False,False,False
+ST6,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST7,blaTEM,False,False,False,False,False
+ST7,blaCTX-M,False,False,False,False,False
+ST7,blaSHV,False,False,False,False,False
+ST7,catA1,False,False,False,False,False
+ST7,sul1,False,False,False,False,False
+ST7,sul2,False,False,False,False,False
+ST7,sul (any),False,False,False,False,False
+ST7,dfrA (any),False,False,False,False,False
+ST7,aph(3'')-Ib,False,False,False,False,False
+ST7,aph(6)-Id,False,False,False,False,False
+ST7,qnrS,False,False,False,False,False
+ST7,qnrB,False,False,False,False,False
+ST7,tet(A),False,False,False,False,False
+ST7,tet(B),False,False,False,False,False
+ST7,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST8,blaTEM,False,False,False,False,False
+ST8,blaCTX-M,False,False,False,False,False
+ST8,blaSHV,False,False,False,False,False
+ST8,catA1,False,False,False,False,False
+ST8,sul1,False,False,False,False,False
+ST8,sul2,False,False,False,False,False
+ST8,sul (any),False,False,False,False,False
+ST8,dfrA (any),False,False,False,False,False
+ST8,aph(3'')-Ib,False,False,False,False,False
+ST8,aph(6)-Id,False,False,False,False,False
+ST8,qnrS,False,False,False,False,False
+ST8,qnrB,False,False,False,False,False
+ST8,tet(A),False,False,False,False,False
+ST8,tet(B),False,False,False,False,False
+ST8,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST9,blaTEM,True,True,True,True,True
+ST9,blaCTX-M,False,False,False,False,False
+ST9,blaSHV,False,False,False,False,False
+ST9,catA1,True,True,True,True,True
+ST9,sul1,True,True,True,False,False
+ST9,sul2,True,True,True,False,False
+ST9,sul (any),True,True,True,True,False
+ST9,dfrA (any),True,True,True,False,False
+ST9,aph(3'')-Ib,True,True,True,True,True
+ST9,aph(6)-Id,True,True,True,True,True
+ST9,qnrS,False,False,False,False,False
+ST9,qnrB,False,False,False,False,False
+ST9,tet(A),False,False,False,False,False
+ST9,tet(B),False,False,False,False,False
+ST9,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST10,blaTEM,True,True,True,True,True
+ST10,blaCTX-M,True,True,True,True,True
+ST10,blaSHV,False,False,False,False,False
+ST10,catA1,True,True,True,True,True
+ST10,sul1,True,True,True,False,False
+ST10,sul2,True,True,True,False,False
+ST10,sul (any),True,True,True,True,False
+ST10,dfrA (any),True,True,True,False,False
+ST10,aph(3'')-Ib,True,True,True,True,True
+ST10,aph(6)-Id,True,True,True,True,True
+ST10,qnrS,True,True,True,False,False
+ST10,qnrB,False,True,True,True,True
+ST10,tet(A),False,False,False,False,False
+ST10,tet(B),False,False,False,False,False
+ST10,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST11,blaTEM,True,True,True,True,True
+ST11,blaCTX-M,False,False,False,False,False
+ST11,blaSHV,False,False,False,False,False
+ST11,catA1,True,True,True,True,True
+ST11,sul1,True,True,True,False,False
+ST11,sul2,True,True,True,False,False
+ST11,sul (any),True,True,True,True,False
+ST11,dfrA (any),True,True,True,False,False
+ST11,aph(3'')-Ib,True,True,True,True,True
+ST11,aph(6)-Id,True,True,True,True,True
+ST11,qnrS,False,False,False,False,False
+ST11,qnrB,False,False,False,False,False
+ST11,tet(A),False,False,False,False,False
+ST11,tet(B),True,True,True,True,True
+ST11,QRDR mutation (gyrA/gyrB/parC/parE),False,True,True,False,False
+ST12,blaTEM,False,False,False,False,False
+ST12,blaCTX-M,False,False,False,False,False
+ST12,blaSHV,False,False,False,False,False
+ST12,catA1,False,False,False,False,False
+ST12,sul1,False,False,False,False,False
+ST12,sul2,False,False,False,False,False
+ST12,sul (any),False,False,False,False,False
+ST12,dfrA (any),True,False,False,False,False
+ST12,aph(3'')-Ib,False,False,False,False,False
+ST12,aph(6)-Id,False,False,False,False,False
+ST12,qnrS,False,False,False,False,False
+ST12,qnrB,False,False,False,False,False
+ST12,tet(A),False,False,False,False,False
+ST12,tet(B),False,False,False,False,False
+ST12,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST13,blaTEM,True,True,True,True,True
+ST13,blaCTX-M,True,True,True,True,True
+ST13,blaSHV,False,False,False,False,False
+ST13,catA1,True,True,True,True,True
+ST13,sul1,True,True,True,False,False
+ST13,sul2,True,True,True,False,False
+ST13,sul (any),True,True,True,True,False
+ST13,dfrA (any),True,True,True,False,False
+ST13,aph(3'')-Ib,True,True,True,True,True
+ST13,aph(6)-Id,True,True,True,True,True
+ST13,qnrS,True,True,True,False,False
+ST13,qnrB,False,True,True,True,True
+ST13,tet(A),False,False,False,False,False
+ST13,tet(B),False,False,False,False,False
+ST13,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST14,blaTEM,False,False,False,False,False
+ST14,blaCTX-M,False,False,False,False,False
+ST14,blaSHV,False,False,False,False,False
+ST14,catA1,False,False,False,False,False
+ST14,sul1,False,False,False,False,False
+ST14,sul2,False,False,False,False,False
+ST14,sul (any),False,False,False,False,False
+ST14,dfrA (any),False,False,False,False,False
+ST14,aph(3'')-Ib,False,False,False,False,False
+ST14,aph(6)-Id,False,False,False,False,False
+ST14,qnrS,False,False,False,False,False
+ST14,qnrB,False,False,False,False,False
+ST14,tet(A),False,False,False,False,False
+ST14,tet(B),False,False,False,False,False
+ST14,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST15,blaTEM,True,True,True,True,True
+ST15,blaCTX-M,True,True,True,True,True
+ST15,blaSHV,False,False,False,False,False
+ST15,catA1,True,True,True,True,True
+ST15,sul1,True,True,True,False,False
+ST15,sul2,True,True,True,False,False
+ST15,sul (any),True,True,True,True,False
+ST15,dfrA (any),True,True,True,False,False
+ST15,aph(3'')-Ib,True,True,True,True,True
+ST15,aph(6)-Id,True,True,True,True,True
+ST15,qnrS,True,True,True,False,False
+ST15,qnrB,False,True,True,True,True
+ST15,tet(A),False,False,False,False,False
+ST15,tet(B),False,False,False,False,False
+ST15,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST16,blaTEM,True,True,True,True,True
+ST16,blaCTX-M,True,True,True,True,True
+ST16,blaSHV,False,False,False,False,False
+ST16,catA1,True,True,True,True,True
+ST16,sul1,True,True,True,False,False
+ST16,sul2,True,True,True,False,False
+ST16,sul (any),True,True,True,True,False
+ST16,dfrA (any),True,True,True,False,False
+ST16,aph(3'')-Ib,True,True,True,True,True
+ST16,aph(6)-Id,True,True,True,True,True
+ST16,qnrS,True,True,True,False,False
+ST16,qnrB,False,True,True,True,True
+ST16,tet(A),False,False,False,False,False
+ST16,tet(B),False,False,False,False,False
+ST16,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST17,blaTEM,False,False,False,False,False
+ST17,blaCTX-M,False,False,False,False,False
+ST17,blaSHV,False,False,False,False,False
+ST17,catA1,False,False,False,False,False
+ST17,sul1,False,False,False,False,False
+ST17,sul2,False,False,False,False,False
+ST17,sul (any),False,False,False,False,False
+ST17,dfrA (any),False,False,False,False,False
+ST17,aph(3'')-Ib,False,False,False,False,False
+ST17,aph(6)-Id,False,False,False,False,False
+ST17,qnrS,False,False,False,False,False
+ST17,qnrB,False,False,False,False,False
+ST17,tet(A),False,False,False,False,False
+ST17,tet(B),False,False,False,False,False
+ST17,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST18,blaTEM,False,False,False,False,False
+ST18,blaCTX-M,False,False,False,False,False
+ST18,blaSHV,False,False,False,False,False
+ST18,catA1,False,False,False,False,False
+ST18,sul1,False,False,False,False,False
+ST18,sul2,False,False,False,False,False
+ST18,sul (any),False,False,False,False,False
+ST18,dfrA (any),False,False,False,False,False
+ST18,aph(3'')-Ib,False,False,False,False,False
+ST18,aph(6)-Id,False,False,False,False,False
+ST18,qnrS,False,False,False,False,False
+ST18,qnrB,False,False,False,False,False
+ST18,tet(A),False,False,False,False,False
+ST18,tet(B),False,False,False,False,False
+ST18,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST19,blaTEM,True,True,True,True,True
+ST19,blaCTX-M,False,False,False,False,False
+ST19,blaSHV,False,False,False,False,False
+ST19,catA1,True,True,True,True,True
+ST19,sul1,True,True,True,False,False
+ST19,sul2,True,True,True,False,False
+ST19,sul (any),True,True,True,True,False
+ST19,dfrA (any),True,True,True,False,False
+ST19,aph(3'')-Ib,True,True,True,True,True
+ST19,aph(6)-Id,True,True,True,True,True
+ST19,qnrS,False,False,False,False,False
+ST19,qnrB,False,False,False,False,False
+ST19,tet(A),False,False,False,False,False
+ST19,tet(B),True,True,True,True,True
+ST19,QRDR mutation (gyrA/gyrB/parC/parE),False,True,True,False,False
+ST20,blaTEM,False,False,False,False,False
+ST20,blaCTX-M,False,False,False,False,False
+ST20,blaSHV,True,True,True,True,True
+ST20,catA1,False,False,False,False,False
+ST20,sul1,False,False,False,False,False
+ST20,sul2,False,False,False,False,False
+ST20,sul (any),False,False,False,False,False
+ST20,dfrA (any),False,False,False,False,False
+ST20,aph(3'')-Ib,False,False,False,False,False
+ST20,aph(6)-Id,False,False,False,False,False
+ST20,qnrS,False,False,False,False,False
+ST20,qnrB,False,False,False,False,False
+ST20,tet(A),False,False,False,False,False
+ST20,tet(B),False,False,False,False,False
+ST20,QRDR mutation (gyrA/gyrB/parC/parE),False,True,True,False,False
+ST21,blaTEM,False,False,False,False,False
+ST21,blaCTX-M,False,False,False,False,False
+ST21,blaSHV,False,False,False,False,False
+ST21,catA1,False,False,False,False,False
+ST21,sul1,False,False,False,False,False
+ST21,sul2,False,False,False,False,False
+ST21,sul (any),False,False,False,False,False
+ST21,dfrA (any),False,False,False,False,False
+ST21,aph(3'')-Ib,False,False,False,False,False
+ST21,aph(6)-Id,False,False,False,False,False
+ST21,qnrS,False,False,False,False,False
+ST21,qnrB,False,False,False,False,False
+ST21,tet(A),False,False,False,False,False
+ST21,tet(B),False,False,False,False,False
+ST21,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST22,blaTEM,False,False,False,False,False
+ST22,blaCTX-M,False,False,False,False,False
+ST22,blaSHV,False,False,False,False,False
+ST22,catA1,False,False,False,False,False
+ST22,sul1,False,False,False,False,False
+ST22,sul2,False,False,False,False,False
+ST22,sul (any),False,False,False,False,False
+ST22,dfrA (any),False,False,False,False,False
+ST22,aph(3'')-Ib,False,False,False,False,False
+ST22,aph(6)-Id,False,False,False,False,False
+ST22,qnrS,False,False,False,False,False
+ST22,qnrB,False,False,False,False,False
+ST22,tet(A),False,False,False,False,False
+ST22,tet(B),False,False,False,False,False
+ST22,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST23,blaTEM,False,False,False,False,False
+ST23,blaCTX-M,False,False,False,False,False
+ST23,blaSHV,False,False,False,False,False
+ST23,catA1,False,False,False,False,False
+ST23,sul1,False,False,False,False,False
+ST23,sul2,False,False,False,False,False
+ST23,sul (any),False,False,False,False,False
+ST23,dfrA (any),True,False,False,False,False
+ST23,aph(3'')-Ib,False,False,False,False,False
+ST23,aph(6)-Id,False,False,False,False,False
+ST23,qnrS,False,False,False,False,False
+ST23,qnrB,False,False,False,False,False
+ST23,tet(A),False,False,False,False,False
+ST23,tet(B),False,False,False,False,False
+ST23,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST24,blaTEM,True,True,True,True,True
+ST24,blaCTX-M,False,False,False,False,False
+ST24,blaSHV,False,False,False,False,False
+ST24,catA1,True,True,True,True,True
+ST24,sul1,True,True,True,False,False
+ST24,sul2,True,True,True,False,False
+ST24,sul (any),True,True,True,True,False
+ST24,dfrA (any),True,True,True,False,False
+ST24,aph(3'')-Ib,True,True,True,True,True
+ST24,aph(6)-Id,True,True,True,True,True
+ST24,qnrS,False,False,False,False,False
+ST24,qnrB,False,False,False,False,False
+ST24,tet(A),False,False,False,False,False
+ST24,tet(B),False,False,False,False,False
+ST24,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST25,blaTEM,False,False,False,False,False
+ST25,blaCTX-M,True,True,True,True,True
+ST25,blaSHV,False,False,False,False,False
+ST25,catA1,True,True,True,True,True
+ST25,sul1,True,True,True,False,False
+ST25,sul2,False,False,False,False,False
+ST25,sul (any),True,True,True,True,False
+ST25,dfrA (any),True,True,True,False,False
+ST25,aph(3'')-Ib,False,False,False,False,False
+ST25,aph(6)-Id,False,False,False,False,False
+ST25,qnrS,False,False,False,False,False
+ST25,qnrB,False,False,False,False,False
+ST25,tet(A),False,False,False,False,False
+ST25,tet(B),False,False,False,False,False
+ST25,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST26,blaTEM,False,False,False,False,False
+ST26,blaCTX-M,False,False,False,False,False
+ST26,blaSHV,False,False,False,False,False
+ST26,catA1,False,False,False,False,False
+ST26,sul1,False,False,False,False,False
+ST26,sul2,False,False,False,False,False
+ST26,sul (any),False,False,False,False,False
+ST26,dfrA (any),False,False,False,False,False
+ST26,aph(3'')-Ib,False,False,False,False,False
+ST26,aph(6)-Id,False,False,False,False,False
+ST26,qnrS,False,False,False,False,False
+ST26,qnrB,False,False,False,False,False
+ST26,tet(A),False,False,False,False,False
+ST26,tet(B),False,False,False,False,False
+ST26,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST27,blaTEM,False,False,False,False,False
+ST27,blaCTX-M,False,False,False,False,False
+ST27,blaSHV,False,False,False,False,False
+ST27,catA1,False,False,False,False,False
+ST27,sul1,False,False,False,False,False
+ST27,sul2,False,False,False,False,False
+ST27,sul (any),False,False,False,False,False
+ST27,dfrA (any),False,False,False,False,False
+ST27,aph(3'')-Ib,False,False,False,False,False
+ST27,aph(6)-Id,False,False,False,False,False
+ST27,qnrS,False,False,False,False,False
+ST27,qnrB,False,False,False,False,False
+ST27,tet(A),False,False,False,False,False
+ST27,tet(B),False,False,False,False,False
+ST27,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST28,blaTEM,False,False,False,False,False
+ST28,blaCTX-M,False,False,False,False,False
+ST28,blaSHV,False,False,False,False,False
+ST28,catA1,False,False,False,False,False
+ST28,sul1,False,False,False,False,False
+ST28,sul2,False,False,False,False,False
+ST28,sul (any),False,False,False,False,False
+ST28,dfrA (any),False,False,False,False,False
+ST28,aph(3'')-Ib,False,False,False,False,False
+ST28,aph(6)-Id,False,False,False,False,False
+ST28,qnrS,False,False,False,False,False
+ST28,qnrB,False,False,False,False,False
+ST28,tet(A),False,False,False,False,False
+ST28,tet(B),False,False,False,False,False
+ST28,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST29,blaTEM,False,False,False,False,False
+ST29,blaCTX-M,False,False,False,False,False
+ST29,blaSHV,False,False,False,False,False
+ST29,catA1,False,False,False,False,False
+ST29,sul1,False,False,False,False,False
+ST29,sul2,False,False,False,False,False
+ST29,sul (any),False,False,False,False,False
+ST29,dfrA (any),True,False,False,False,False
+ST29,aph(3'')-Ib,False,False,False,False,False
+ST29,aph(6)-Id,False,False,False,False,False
+ST29,qnrS,False,False,False,False,False
+ST29,qnrB,False,False,False,False,False
+ST29,tet(A),False,False,False,False,False
+ST29,tet(B),False,False,False,False,False
+ST29,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST30,blaTEM,False,False,False,False,False
+ST30,blaCTX-M,False,False,False,False,False
+ST30,blaSHV,False,False,False,False,False
+ST30,catA1,False,False,False,False,False
+ST30,sul1,False,False,False,False,False
+ST30,sul2,False,False,False,False,False
+ST30,sul (any),False,False,False,False,False
+ST30,dfrA (any),False,False,False,False,False
+ST30,aph(3'')-Ib,False,False,False,False,False
+ST30,aph(6)-Id,False,False,False,False,False
+ST30,qnrS,False,False,False,False,False
+ST30,qnrB,False,False,False,False,False
+ST30,tet(A),False,False,False,False,False
+ST30,tet(B),False,False,False,False,False
+ST30,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST31,blaTEM,True,True,True,True,True
+ST31,blaCTX-M,True,True,True,True,True
+ST31,blaSHV,False,False,False,False,False
+ST31,catA1,True,True,True,True,True
+ST31,sul1,True,True,True,False,False
+ST31,sul2,True,True,True,False,False
+ST31,sul (any),True,True,True,True,False
+ST31,dfrA (any),True,True,True,False,False
+ST31,aph(3'')-Ib,True,True,True,True,True
+ST31,aph(6)-Id,True,True,True,True,True
+ST31,qnrS,True,True,True,False,False
+ST31,qnrB,False,True,True,True,True
+ST31,tet(A),False,False,False,False,False
+ST31,tet(B),False,False,False,False,False
+ST31,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST32,blaTEM,False,False,False,False,False
+ST32,blaCTX-M,False,False,False,False,False
+ST32,blaSHV,False,False,False,False,False
+ST32,catA1,False,False,False,False,False
+ST32,sul1,False,False,False,False,False
+ST32,sul2,False,False,False,False,False
+ST32,sul (any),False,False,False,False,False
+ST32,dfrA (any),False,False,False,False,False
+ST32,aph(3'')-Ib,False,False,False,False,False
+ST32,aph(6)-Id,False,False,False,False,False
+ST32,qnrS,False,False,False,False,False
+ST32,qnrB,False,False,False,False,False
+ST32,tet(A),False,False,False,False,False
+ST32,tet(B),False,False,False,False,False
+ST32,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False
+ST34,blaTEM,True,True,True,True,True
+ST34,blaCTX-M,False,False,False,False,False
+ST34,blaSHV,False,False,False,False,False
+ST34,catA1,True,True,True,True,True
+ST34,sul1,True,True,True,False,False
+ST34,sul2,True,True,True,False,False
+ST34,sul (any),True,True,True,True,False
+ST34,dfrA (any),True,True,True,False,False
+ST34,aph(3'')-Ib,True,True,True,True,True
+ST34,aph(6)-Id,True,True,True,True,True
+ST34,qnrS,False,False,False,False,False
+ST34,qnrB,False,False,False,False,False
+ST34,tet(A),False,False,False,False,False
+ST34,tet(B),True,True,True,True,True
+ST34,QRDR mutation (gyrA/gyrB/parC/parE),True,True,True,False,False

@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "primary_genomes": 21163,
+  "post_2020_genomes": 7375,
+  "trend_n": 14538,
+  "bioproject_clusters": 214,
+  "esbl_or_yr": 1.2,
+  "xdr_or_yr": 1.12,
+  "cipr_or_yr": 1.09,
+  "mdr_or_yr": 0.99
+}

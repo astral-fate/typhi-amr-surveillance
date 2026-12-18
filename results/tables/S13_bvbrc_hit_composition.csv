@@ -1,0 +1,34 @@
+Classification,False,True
+aminocoumarin resistance gene,66,0
+aminoglycoside resistance gene,33,0
+"aminoglycoside resistance gene,antibiotic inactivation enzyme",33,24
+antibiotic activation enzyme,33,0
+antibiotic inactivation enzyme,66,57
+"antibiotic inactivation enzyme,beta-lactam resistance gene",0,20
+"antibiotic inactivation enzyme,chloramphenicol resistance gene",0,13
+"antibiotic resistance gene cluster,cassette,or operon",99,0
+"antibiotic resistant gene variant or mutant,beta-lactam resistance gene,gene modulating permeability to antibiotic",1,0
+"antibiotic resistant gene variant or mutant,efflux pump conferring antibiotic resistance,gene altering cell wall charge conferring antibiotic resistance,gene modulating antibiotic efflux,polymyxin resistance gene",33,0
+"antibiotic resistant gene variant or mutant,efflux pump conferring antibiotic resistance,gene modulating antibiotic efflux",135,0
+"antibiotic resistant gene variant or mutant,efflux pump conferring antibiotic resistance,gene modulating antibiotic efflux,gene modulating permeability to antibiotic",33,0
+"antibiotic resistant gene variant or mutant,elfamycin resistance gene",143,0
+"antibiotic resistant gene variant or mutant,fluoroquinolone resistance gene",132,0
+"antibiotic resistant gene variant or mutant,fosfomycin resistance gene",99,0
+"antibiotic resistant gene variant or mutant,nitrofuratoin resistance gene",33,0
+"antibiotic resistant gene variant or mutant,rifampin resistance gene",33,0
+"antibiotic resistant gene variant or mutant,sulfonamide resistance gene",35,0
+antibiotic target in susceptible species,776,0
+antibiotic target protection protein,33,6
+"antibiotic target protection protein,fluoroquinolone resistance gene",33,6
+"antibiotic target replacement protein,sulfonamide resistance gene",0,13
+"antibiotic target replacement protein,trimethoprim resistance gene",0,14
+efflux pump conferring antibiotic resistance,1400,6
+"efflux pump conferring antibiotic resistance,gene altering cell wall charge conferring antibiotic resistance,gene conferring resistance via absence,gene modulating antibiotic efflux,polymyxin resistance gene",33,0
+"efflux pump conferring antibiotic resistance,gene modulating antibiotic efflux",263,0
+"efflux pump conferring antibiotic resistance,gene modulating antibiotic efflux,gene modulating permeability to antibiotic",66,0
+"gene altering cell wall charge conferring antibiotic resistance,polymyxin resistance gene",132,0
+"gene conferring antibiotic resistance via molecular bypass,peptide antibiotic resistance gene",33,0
+gene conferring resistance via absence,33,0
+"gene modulating antibiotic efflux,sulfonamide resistance gene",33,0
+protein altering cell wall charge conferring antibiotic resistance,66,0
+regulator modulating expression of antibiotic resistance genes,140,0

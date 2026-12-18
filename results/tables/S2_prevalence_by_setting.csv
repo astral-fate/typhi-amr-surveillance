@@ -1,0 +1,15 @@
+setting,marker,k,n,pct,lo,hi
+Endemic setting,MDR,1701,6290,27.04,25.96,28.15
+Endemic setting,CipNS,2950,6290,46.9,45.67,48.13
+Endemic setting,CipR,681,6290,10.83,10.08,11.62
+Endemic setting,ESBL,405,6290,6.44,5.86,7.07
+Endemic setting,XDR,101,6290,1.61,1.32,1.95
+Endemic setting,AziR,51,6290,0.81,0.62,1.06
+Endemic setting,Carbapenemase,31,6290,0.49,0.35,0.7
+Non-endemic setting,MDR,1900,10641,17.86,17.14,18.59
+Non-endemic setting,CipNS,9048,10641,85.03,84.34,85.69
+Non-endemic setting,CipR,1766,10641,16.6,15.9,17.32
+Non-endemic setting,ESBL,851,10641,8.0,7.5,8.53
+Non-endemic setting,XDR,583,10641,5.48,5.06,5.93
+Non-endemic setting,AziR,121,10641,1.14,0.95,1.36
+Non-endemic setting,Carbapenemase,5,10641,0.05,0.02,0.11

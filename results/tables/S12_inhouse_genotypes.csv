@@ -1,0 +1,34 @@
+genome_label,sheet_country,sheet_year,mdr,cip_ns,cip_r,esbl,xdr,azi_r,qrdr_set,acquired_genes
+ST1,Zambia,2022,False,False,False,False,False,False,,aph(3'')-Ib;aph(6)-Id;blaTEM-1;dfrA14;sul2
+ST2,China,1995,False,True,False,False,False,False,gyrA_S83F,catA1;dfrA10;sul1
+ST3,Australia,2023,False,True,False,False,False,False,gyrA_S83F,
+ST4,Pakistan,2018,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST5,Korea,2017,False,True,True,False,False,False,gyrA_D87N;gyrA_S83F;parC_S80I,
+ST6,Canada,2018,False,True,False,False,False,False,gyrB_S464F,
+ST7,United Kingdom,2019,False,True,False,False,False,False,gyrA_S83F,
+ST8,China,2005,False,True,False,False,False,False,gyrA_D87N,
+ST9,Singapore,2017,True,True,False,False,False,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaTEM-1;catA1;dfrA51;dfrA7;sul1;sul2
+ST10,Italy,2019,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST11,Kenya,2011,True,False,False,False,False,False,,aph(3'')-Ib;aph(6)-Id;blaTEM-1;catA1;dfrA7;sul1;sul2;tet(B)
+ST12,Korea,2017,False,True,False,False,False,False,gyrA_S83F,dfrA51
+ST13,Oman,2019,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST14,USA,2018,False,True,True,False,False,False,gyrA_D87N;gyrA_S83F;parC_S80I,
+ST15,Australia,2018,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST16,Oman,2019,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST17,USA,2016,False,True,False,False,False,False,gyrA_S83F,
+ST18,China,2014,False,True,False,False,False,False,gyrA_S83F,
+ST19,Kenya,2009,True,False,False,False,False,False,,aph(3'')-Ib;aph(6)-Id;blaTEM-1;catA1;dfrA7;sul1;sul2;tet(B)
+ST20,Malaysia,2003,False,False,False,True,False,False,,blaSHV-12
+ST21,Singapore,2019,False,True,True,False,False,False,gyrA_D87N;gyrA_S83F;parC_S80I,
+ST22,Singapore,2019,False,True,True,False,False,False,gyrA_D87N;gyrA_S83F;parC_S80I,
+ST23,Australia,2021,False,True,False,False,False,False,gyrA_D87N,dfrA51
+ST24,Tanzania,2016,True,True,False,False,False,False,gyrA_D87G,aph(3'')-Ib;aph(6)-Id;blaTEM-1;catA1;dfrA7;sul1;sul2
+ST25,Pakistan,2020,True,True,False,True,False,False,gyrA_S83F,blaCTX-M-15;catA1;dfrA7;sul1
+ST26,Nepal,2010,False,True,False,False,False,False,gyrA_S83Y,
+ST27,Nepal,2009,False,True,False,False,False,False,gyrA_S83F,
+ST28,Nepal,2008,False,True,False,False,False,False,gyrA_S83F,
+ST29,United Kingdom,2022,False,True,False,False,False,False,gyrA_S83F,dfrA51
+ST30,United Kingdom,2022,False,True,False,False,False,False,gyrB_S464F,
+ST31,USA,2019,True,True,True,True,True,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaCTX-M-15;blaTEM-1;catA1;dfrA7;qnrS1;sul1;sul2
+ST32,USA,2018,False,True,True,False,False,False,gyrA_D87N;gyrA_S83F;parC_S80I,
+ST34,Cambodia,2007,True,True,False,False,False,False,gyrA_S83F,aph(3'')-Ib;aph(6)-Id;blaTEM-1;catA1;dfrA7;sul1;sul2;tet(B)

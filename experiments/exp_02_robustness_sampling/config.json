@@ -1,0 +1,13 @@
+{
+  "experiment": "exp_02_robustness_sampling",
+  "title": "Model/Definition Ablations, GBD Burden Weighting and Travel-Origin Corrections",
+  "live_script": "src/analysis/13_sampling_bias_corrections.py",
+  "required_tables": [
+    "T7_definition_ablation.csv",
+    "T8_model_ablation.csv",
+    "T11_sampling_bias_corrections.csv",
+    "S25_burden_weighted_prevalence.csv",
+    "S29_post_emergence_and_db_sensitivity.csv"
+  ],
+  "seed": 42
+}

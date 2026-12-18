@@ -1,0 +1,8 @@
+genotype,weighted_pct,wald_lo,wald_hi,main_pct_2010_2026
+MDR,37.5,30.1,44.8,21.4
+CipNS,58.7,51.2,66.2,73.5
+CipR,16.8,10.7,22.9,15.6
+ESBL,15.9,9.9,21.8,8.1
+XDR,4.7,1.1,8.2,4.4
+AziR,4.3,0.8,7.7,1.1
+Carbapenemase,1.3,0.0,3.1,0.2

@@ -1,0 +1,939 @@
+region,year,marker,k,n,pct,lo,hi
+East Asia,2010,MDR,0,34,0.0,0.0,10.15
+East Asia,2010,CipNS,6,34,17.65,8.35,33.51
+East Asia,2010,CipR,1,34,2.94,0.52,14.92
+East Asia,2010,ESBL,0,34,0.0,0.0,10.15
+East Asia,2010,XDR,0,34,0.0,0.0,10.15
+East Asia,2010,AziR,0,34,0.0,0.0,10.15
+East Asia,2010,Carbapenemase,0,34,0.0,0.0,10.15
+East Asia,2011,MDR,2,14,14.29,4.01,39.94
+East Asia,2011,CipNS,3,14,21.43,7.57,47.59
+East Asia,2011,CipR,0,14,0.0,0.0,21.53
+East Asia,2011,ESBL,0,14,0.0,0.0,21.53
+East Asia,2011,XDR,0,14,0.0,0.0,21.53
+East Asia,2011,AziR,0,14,0.0,0.0,21.53
+East Asia,2011,Carbapenemase,0,14,0.0,0.0,21.53
+East Asia,2012,MDR,2,25,8.0,2.22,24.97
+East Asia,2012,CipNS,15,25,60.0,40.74,76.6
+East Asia,2012,CipR,4,25,16.0,6.4,34.65
+East Asia,2012,ESBL,0,25,0.0,0.0,13.32
+East Asia,2012,XDR,0,25,0.0,0.0,13.32
+East Asia,2012,AziR,0,25,0.0,0.0,13.32
+East Asia,2012,Carbapenemase,0,25,0.0,0.0,13.32
+East Asia,2013,MDR,1,26,3.85,0.68,18.89
+East Asia,2013,CipNS,23,26,88.46,71.02,96.0
+East Asia,2013,CipR,12,26,46.15,28.76,64.54
+East Asia,2013,ESBL,0,26,0.0,0.0,12.87
+East Asia,2013,XDR,0,26,0.0,0.0,12.87
+East Asia,2013,AziR,0,26,0.0,0.0,12.87
+East Asia,2013,Carbapenemase,0,26,0.0,0.0,12.87
+East Asia,2014,MDR,0,32,0.0,0.0,10.72
+East Asia,2014,CipNS,23,32,71.88,54.63,84.44
+East Asia,2014,CipR,6,32,18.75,8.89,35.31
+East Asia,2014,ESBL,0,32,0.0,0.0,10.72
+East Asia,2014,XDR,0,32,0.0,0.0,10.72
+East Asia,2014,AziR,0,32,0.0,0.0,10.72
+East Asia,2014,Carbapenemase,0,32,0.0,0.0,10.72
+East Asia,2015,MDR,1,39,2.56,0.45,13.18
+East Asia,2015,CipNS,13,39,33.33,20.63,49.02
+East Asia,2015,CipR,4,39,10.26,4.06,23.58
+East Asia,2015,ESBL,0,39,0.0,0.0,8.97
+East Asia,2015,XDR,0,39,0.0,0.0,8.97
+East Asia,2015,AziR,0,39,0.0,0.0,8.97
+East Asia,2015,Carbapenemase,0,39,0.0,0.0,8.97
+East Asia,2016,MDR,0,75,0.0,0.0,4.87
+East Asia,2016,CipNS,11,75,14.67,8.39,24.38
+East Asia,2016,CipR,4,75,5.33,2.09,12.93
+East Asia,2016,ESBL,0,75,0.0,0.0,4.87
+East Asia,2016,XDR,0,75,0.0,0.0,4.87
+East Asia,2016,AziR,0,75,0.0,0.0,4.87
+East Asia,2016,Carbapenemase,0,75,0.0,0.0,4.87
+East Asia,2017,MDR,0,28,0.0,0.0,12.06
+East Asia,2017,CipNS,21,28,75.0,56.64,87.32
+East Asia,2017,CipR,4,28,14.29,5.7,31.49
+East Asia,2017,ESBL,0,28,0.0,0.0,12.06
+East Asia,2017,XDR,0,28,0.0,0.0,12.06
+East Asia,2017,AziR,0,28,0.0,0.0,12.06
+East Asia,2017,Carbapenemase,0,28,0.0,0.0,12.06
+East Asia,2018,MDR,3,40,7.5,2.58,19.86
+East Asia,2018,CipNS,21,40,52.5,37.5,67.06
+East Asia,2018,CipR,0,40,0.0,0.0,8.76
+East Asia,2018,ESBL,0,40,0.0,0.0,8.76
+East Asia,2018,XDR,0,40,0.0,0.0,8.76
+East Asia,2018,AziR,0,40,0.0,0.0,8.76
+East Asia,2018,Carbapenemase,0,40,0.0,0.0,8.76
+East Asia,2019,MDR,2,15,13.33,3.74,37.88
+East Asia,2019,CipNS,7,15,46.67,24.81,69.88
+East Asia,2019,CipR,1,15,6.67,1.19,29.82
+East Asia,2019,ESBL,1,15,6.67,1.19,29.82
+East Asia,2019,XDR,1,15,6.67,1.19,29.82
+East Asia,2019,AziR,0,15,0.0,0.0,20.39
+East Asia,2019,Carbapenemase,0,15,0.0,0.0,20.39
+East Asia,2020,MDR,0,1,0.0,0.0,79.35
+East Asia,2020,CipNS,0,1,0.0,0.0,79.35
+East Asia,2020,CipR,0,1,0.0,0.0,79.35
+East Asia,2020,ESBL,0,1,0.0,0.0,79.35
+East Asia,2020,XDR,0,1,0.0,0.0,79.35
+East Asia,2020,AziR,0,1,0.0,0.0,79.35
+East Asia,2020,Carbapenemase,0,1,0.0,0.0,79.35
+East Asia,2021,MDR,0,2,0.0,0.0,65.76
+East Asia,2021,CipNS,0,2,0.0,0.0,65.76
+East Asia,2021,CipR,0,2,0.0,0.0,65.76
+East Asia,2021,ESBL,0,2,0.0,0.0,65.76
+East Asia,2021,XDR,0,2,0.0,0.0,65.76
+East Asia,2021,AziR,0,2,0.0,0.0,65.76
+East Asia,2021,Carbapenemase,0,2,0.0,0.0,65.76
+East Asia,2022,MDR,2,15,13.33,3.74,37.88
+East Asia,2022,CipNS,7,15,46.67,24.81,69.88
+East Asia,2022,CipR,3,15,20.0,7.05,45.19
+East Asia,2022,ESBL,1,15,6.67,1.19,29.82
+East Asia,2022,XDR,1,15,6.67,1.19,29.82
+East Asia,2022,AziR,0,15,0.0,0.0,20.39
+East Asia,2022,Carbapenemase,0,15,0.0,0.0,20.39
+East Asia,2023,MDR,2,12,16.67,4.7,44.8
+East Asia,2023,CipNS,10,12,83.33,55.2,95.3
+East Asia,2023,CipR,3,12,25.0,8.89,53.23
+East Asia,2023,ESBL,2,12,16.67,4.7,44.8
+East Asia,2023,XDR,2,12,16.67,4.7,44.8
+East Asia,2023,AziR,0,12,0.0,0.0,24.25
+East Asia,2023,Carbapenemase,0,12,0.0,0.0,24.25
+Europe,2010,MDR,6,12,50.0,25.38,74.62
+Europe,2010,CipNS,10,12,83.33,55.2,95.3
+Europe,2010,CipR,0,12,0.0,0.0,24.25
+Europe,2010,ESBL,0,12,0.0,0.0,24.25
+Europe,2010,XDR,0,12,0.0,0.0,24.25
+Europe,2010,AziR,0,12,0.0,0.0,24.25
+Europe,2010,Carbapenemase,0,12,0.0,0.0,24.25
+Europe,2011,MDR,2,19,10.53,2.94,31.39
+Europe,2011,CipNS,15,19,78.95,56.67,91.49
+Europe,2011,CipR,0,19,0.0,0.0,16.82
+Europe,2011,ESBL,0,19,0.0,0.0,16.82
+Europe,2011,XDR,0,19,0.0,0.0,16.82
+Europe,2011,AziR,0,19,0.0,0.0,16.82
+Europe,2011,Carbapenemase,0,19,0.0,0.0,16.82
+Europe,2012,MDR,10,42,23.81,13.48,38.53
+Europe,2012,CipNS,32,42,76.19,61.47,86.52
+Europe,2012,CipR,5,42,11.9,5.19,25.0
+Europe,2012,ESBL,2,42,4.76,1.32,15.79
+Europe,2012,XDR,0,42,0.0,0.0,8.38
+Europe,2012,AziR,0,42,0.0,0.0,8.38
+Europe,2012,Carbapenemase,0,42,0.0,0.0,8.38
+Europe,2013,MDR,1,6,16.67,3.01,56.35
+Europe,2013,CipNS,4,6,66.67,30.0,90.32
+Europe,2013,CipR,0,6,0.0,0.0,39.03
+Europe,2013,ESBL,0,6,0.0,0.0,39.03
+Europe,2013,XDR,0,6,0.0,0.0,39.03
+Europe,2013,AziR,0,6,0.0,0.0,39.03
+Europe,2013,Carbapenemase,0,6,0.0,0.0,39.03
+Europe,2014,MDR,28,128,21.88,15.59,29.8
+Europe,2014,CipNS,109,128,85.16,77.98,90.29
+Europe,2014,CipR,16,128,12.5,7.84,19.34
+Europe,2014,ESBL,0,128,0.0,0.0,2.91
+Europe,2014,XDR,0,128,0.0,0.0,2.91
+Europe,2014,AziR,2,128,1.56,0.43,5.52
+Europe,2014,Carbapenemase,0,128,0.0,0.0,2.91
+Europe,2015,MDR,47,237,19.83,15.25,25.37
+Europe,2015,CipNS,183,237,77.22,71.47,82.1
+Europe,2015,CipR,22,237,9.28,6.21,13.65
+Europe,2015,ESBL,1,237,0.42,0.07,2.35
+Europe,2015,XDR,0,237,0.0,0.0,1.6
+Europe,2015,AziR,0,237,0.0,0.0,1.6
+Europe,2015,Carbapenemase,0,237,0.0,0.0,1.6
+Europe,2016,MDR,55,241,22.82,17.97,28.52
+Europe,2016,CipNS,214,241,88.8,84.19,92.19
+Europe,2016,CipR,29,241,12.03,8.51,16.75
+Europe,2016,ESBL,0,241,0.0,0.0,1.57
+Europe,2016,XDR,0,241,0.0,0.0,1.57
+Europe,2016,AziR,0,241,0.0,0.0,1.57
+Europe,2016,Carbapenemase,0,241,0.0,0.0,1.57
+Europe,2017,MDR,57,235,24.26,19.22,30.12
+Europe,2017,CipNS,211,235,89.79,85.25,93.04
+Europe,2017,CipR,33,235,14.04,10.18,19.06
+Europe,2017,ESBL,2,235,0.85,0.23,3.05
+Europe,2017,XDR,2,235,0.85,0.23,3.05
+Europe,2017,AziR,1,235,0.43,0.08,2.37
+Europe,2017,Carbapenemase,0,235,0.0,0.0,1.61
+Europe,2018,MDR,82,289,28.37,23.49,33.83
+Europe,2018,CipNS,228,289,78.89,73.82,83.2
+Europe,2018,CipR,40,289,13.84,10.33,18.3
+Europe,2018,ESBL,14,289,4.84,2.91,7.97
+Europe,2018,XDR,13,289,4.5,2.65,7.54
+Europe,2018,AziR,0,289,0.0,0.0,1.31
+Europe,2018,Carbapenemase,0,289,0.0,0.0,1.31
+Europe,2019,MDR,123,387,31.78,27.34,36.58
+Europe,2019,CipNS,359,387,92.76,89.74,94.95
+Europe,2019,CipR,86,387,22.22,18.36,26.63
+Europe,2019,ESBL,43,387,11.11,8.35,14.63
+Europe,2019,XDR,39,387,10.08,7.46,13.48
+Europe,2019,AziR,0,387,0.0,0.0,0.98
+Europe,2019,Carbapenemase,0,387,0.0,0.0,0.98
+Europe,2020,MDR,83,185,44.86,37.87,52.06
+Europe,2020,CipNS,167,185,90.27,85.15,93.76
+Europe,2020,CipR,62,185,33.51,27.11,40.59
+Europe,2020,ESBL,42,185,22.7,17.26,29.26
+Europe,2020,XDR,41,185,22.16,16.78,28.68
+Europe,2020,AziR,1,185,0.54,0.1,3.0
+Europe,2020,Carbapenemase,0,185,0.0,0.0,2.03
+Europe,2021,MDR,78,176,44.32,37.18,51.7
+Europe,2021,CipNS,160,176,90.91,85.74,94.33
+Europe,2021,CipR,39,176,22.16,16.65,28.85
+Europe,2021,ESBL,42,176,23.86,18.17,30.68
+Europe,2021,XDR,26,176,14.77,10.29,20.77
+Europe,2021,AziR,1,176,0.57,0.1,3.15
+Europe,2021,Carbapenemase,0,176,0.0,0.0,2.14
+Europe,2022,MDR,147,444,33.11,28.89,37.61
+Europe,2022,CipNS,434,444,97.75,95.9,98.77
+Europe,2022,CipR,102,444,22.97,19.3,27.11
+Europe,2022,ESBL,80,444,18.02,14.72,21.86
+Europe,2022,XDR,57,444,12.84,10.04,16.27
+Europe,2022,AziR,10,444,2.25,1.23,4.1
+Europe,2022,Carbapenemase,4,444,0.9,0.35,2.29
+Europe,2023,MDR,145,537,27.0,23.42,30.91
+Europe,2023,CipNS,508,537,94.6,92.35,96.21
+Europe,2023,CipR,103,537,19.18,16.07,22.72
+Europe,2023,ESBL,74,537,13.78,11.12,16.95
+Europe,2023,XDR,48,537,8.94,6.81,11.65
+Europe,2023,AziR,9,537,1.68,0.88,3.15
+Europe,2023,Carbapenemase,0,537,0.0,0.0,0.71
+Europe,2024,MDR,139,624,22.28,19.19,25.7
+Europe,2024,CipNS,598,624,95.83,93.96,97.14
+Europe,2024,CipR,115,624,18.43,15.58,21.66
+Europe,2024,ESBL,82,624,13.14,10.71,16.02
+Europe,2024,XDR,53,624,8.49,6.55,10.94
+Europe,2024,AziR,10,624,1.6,0.87,2.92
+Europe,2024,Carbapenemase,1,624,0.16,0.03,0.9
+Europe,2025,MDR,92,473,19.45,16.14,23.26
+Europe,2025,CipNS,458,473,96.83,94.83,98.07
+Europe,2025,CipR,82,473,17.34,14.19,21.01
+Europe,2025,ESBL,44,473,9.3,7.0,12.26
+Europe,2025,XDR,22,473,4.65,3.09,6.94
+Europe,2025,AziR,11,473,2.33,1.3,4.12
+Europe,2025,Carbapenemase,0,473,0.0,0.0,0.81
+Europe,2026,MDR,96,388,24.74,20.71,29.27
+Europe,2026,CipNS,369,388,95.1,92.48,96.84
+Europe,2026,CipR,88,388,22.68,18.79,27.1
+Europe,2026,ESBL,58,388,14.95,11.74,18.84
+Europe,2026,XDR,48,388,12.37,9.46,16.02
+Europe,2026,AziR,8,388,2.06,1.05,4.02
+Europe,2026,Carbapenemase,0,388,0.0,0.0,0.98
+Latin America & Caribbean,2010,MDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2010,CipNS,2,6,33.33,9.68,70.0
+Latin America & Caribbean,2010,CipR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2010,ESBL,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2010,XDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2010,AziR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2010,Carbapenemase,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2011,MDR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,CipNS,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,CipR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,ESBL,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,XDR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,AziR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2011,Carbapenemase,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2012,MDR,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2012,CipNS,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2012,CipR,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2012,ESBL,1,9,11.11,1.99,43.5
+Latin America & Caribbean,2012,XDR,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2012,AziR,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2012,Carbapenemase,0,9,0.0,0.0,29.91
+Latin America & Caribbean,2015,MDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2015,CipNS,1,6,16.67,3.01,56.35
+Latin America & Caribbean,2015,CipR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2015,ESBL,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2015,XDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2015,AziR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2015,Carbapenemase,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2016,MDR,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,CipNS,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,CipR,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,ESBL,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,XDR,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,AziR,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2016,Carbapenemase,0,5,0.0,0.0,43.45
+Latin America & Caribbean,2017,MDR,0,22,0.0,0.0,14.87
+Latin America & Caribbean,2017,CipNS,3,22,13.64,4.75,33.33
+Latin America & Caribbean,2017,CipR,1,22,4.55,0.81,21.8
+Latin America & Caribbean,2017,ESBL,0,22,0.0,0.0,14.87
+Latin America & Caribbean,2017,XDR,0,22,0.0,0.0,14.87
+Latin America & Caribbean,2017,AziR,0,22,0.0,0.0,14.87
+Latin America & Caribbean,2017,Carbapenemase,0,22,0.0,0.0,14.87
+Latin America & Caribbean,2018,MDR,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2018,CipNS,3,25,12.0,4.17,29.96
+Latin America & Caribbean,2018,CipR,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2018,ESBL,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2018,XDR,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2018,AziR,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2018,Carbapenemase,0,25,0.0,0.0,13.32
+Latin America & Caribbean,2019,MDR,0,20,0.0,0.0,16.11
+Latin America & Caribbean,2019,CipNS,4,20,20.0,8.07,41.6
+Latin America & Caribbean,2019,CipR,1,20,5.0,0.89,23.61
+Latin America & Caribbean,2019,ESBL,0,20,0.0,0.0,16.11
+Latin America & Caribbean,2019,XDR,0,20,0.0,0.0,16.11
+Latin America & Caribbean,2019,AziR,0,20,0.0,0.0,16.11
+Latin America & Caribbean,2019,Carbapenemase,0,20,0.0,0.0,16.11
+Latin America & Caribbean,2020,MDR,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2020,CipNS,3,13,23.08,8.18,50.26
+Latin America & Caribbean,2020,CipR,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2020,ESBL,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2020,XDR,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2020,AziR,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2020,Carbapenemase,0,13,0.0,0.0,22.81
+Latin America & Caribbean,2021,MDR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,CipNS,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,CipR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,ESBL,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,XDR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,AziR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2021,Carbapenemase,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2022,MDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,CipNS,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,CipR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,ESBL,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,XDR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,AziR,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2022,Carbapenemase,0,6,0.0,0.0,39.03
+Latin America & Caribbean,2023,MDR,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,CipNS,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,CipR,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,ESBL,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,XDR,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,AziR,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2023,Carbapenemase,0,10,0.0,0.0,27.75
+Latin America & Caribbean,2024,MDR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,CipNS,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,CipR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,ESBL,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,XDR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,AziR,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2024,Carbapenemase,0,2,0.0,0.0,65.76
+Latin America & Caribbean,2025,MDR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,CipNS,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,CipR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,ESBL,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,XDR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,AziR,0,1,0.0,0.0,79.35
+Latin America & Caribbean,2025,Carbapenemase,0,1,0.0,0.0,79.35
+North Africa & Middle East,2010,MDR,2,6,33.33,9.68,70.0
+North Africa & Middle East,2010,CipNS,0,6,0.0,0.0,39.03
+North Africa & Middle East,2010,CipR,0,6,0.0,0.0,39.03
+North Africa & Middle East,2010,ESBL,0,6,0.0,0.0,39.03
+North Africa & Middle East,2010,XDR,0,6,0.0,0.0,39.03
+North Africa & Middle East,2010,AziR,0,6,0.0,0.0,39.03
+North Africa & Middle East,2010,Carbapenemase,0,6,0.0,0.0,39.03
+North Africa & Middle East,2012,MDR,0,2,0.0,0.0,65.76
+North Africa & Middle East,2012,CipNS,1,2,50.0,9.45,90.55
+North Africa & Middle East,2012,CipR,0,2,0.0,0.0,65.76
+North Africa & Middle East,2012,ESBL,0,2,0.0,0.0,65.76
+North Africa & Middle East,2012,XDR,0,2,0.0,0.0,65.76
+North Africa & Middle East,2012,AziR,0,2,0.0,0.0,65.76
+North Africa & Middle East,2012,Carbapenemase,0,2,0.0,0.0,65.76
+North Africa & Middle East,2013,MDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,CipNS,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,CipR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,ESBL,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,XDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,AziR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2013,Carbapenemase,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,MDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,CipNS,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,CipR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,ESBL,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,XDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,AziR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2017,Carbapenemase,0,1,0.0,0.0,79.35
+North Africa & Middle East,2018,MDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2018,CipNS,1,1,100.0,20.65,100.0
+North Africa & Middle East,2018,CipR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2018,ESBL,1,1,100.0,20.65,100.0
+North Africa & Middle East,2018,XDR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2018,AziR,0,1,0.0,0.0,79.35
+North Africa & Middle East,2018,Carbapenemase,0,1,0.0,0.0,79.35
+North Africa & Middle East,2019,MDR,21,29,72.41,54.28,85.3
+North Africa & Middle East,2019,CipNS,26,29,89.66,73.61,96.42
+North Africa & Middle East,2019,CipR,19,29,65.52,47.35,80.06
+North Africa & Middle East,2019,ESBL,26,29,89.66,73.61,96.42
+North Africa & Middle East,2019,XDR,19,29,65.52,47.35,80.06
+North Africa & Middle East,2019,AziR,0,29,0.0,0.0,11.7
+North Africa & Middle East,2019,Carbapenemase,0,29,0.0,0.0,11.7
+North Africa & Middle East,2020,MDR,2,19,10.53,2.94,31.39
+North Africa & Middle East,2020,CipNS,19,19,100.0,83.18,100.0
+North Africa & Middle East,2020,CipR,10,19,52.63,31.71,72.67
+North Africa & Middle East,2020,ESBL,2,19,10.53,2.94,31.39
+North Africa & Middle East,2020,XDR,2,19,10.53,2.94,31.39
+North Africa & Middle East,2020,AziR,0,19,0.0,0.0,16.82
+North Africa & Middle East,2020,Carbapenemase,0,19,0.0,0.0,16.82
+North Africa & Middle East,2022,MDR,0,3,0.0,0.0,56.15
+North Africa & Middle East,2022,CipNS,2,3,66.67,20.77,93.85
+North Africa & Middle East,2022,CipR,1,3,33.33,6.15,79.23
+North Africa & Middle East,2022,ESBL,0,3,0.0,0.0,56.15
+North Africa & Middle East,2022,XDR,0,3,0.0,0.0,56.15
+North Africa & Middle East,2022,AziR,0,3,0.0,0.0,56.15
+North Africa & Middle East,2022,Carbapenemase,0,3,0.0,0.0,56.15
+North America,2010,MDR,1,7,14.29,2.57,51.31
+North America,2010,CipNS,2,7,28.57,8.22,64.11
+North America,2010,CipR,0,7,0.0,0.0,35.43
+North America,2010,ESBL,0,7,0.0,0.0,35.43
+North America,2010,XDR,0,7,0.0,0.0,35.43
+North America,2010,AziR,0,7,0.0,0.0,35.43
+North America,2010,Carbapenemase,0,7,0.0,0.0,35.43
+North America,2011,MDR,2,5,40.0,11.76,76.93
+North America,2011,CipNS,5,5,100.0,56.55,100.0
+North America,2011,CipR,1,5,20.0,3.62,62.45
+North America,2011,ESBL,0,5,0.0,0.0,43.45
+North America,2011,XDR,0,5,0.0,0.0,43.45
+North America,2011,AziR,0,5,0.0,0.0,43.45
+North America,2011,Carbapenemase,0,5,0.0,0.0,43.45
+North America,2012,MDR,1,8,12.5,2.24,47.09
+North America,2012,CipNS,6,8,75.0,40.93,92.85
+North America,2012,CipR,1,8,12.5,2.24,47.09
+North America,2012,ESBL,0,8,0.0,0.0,32.44
+North America,2012,XDR,0,8,0.0,0.0,32.44
+North America,2012,AziR,0,8,0.0,0.0,32.44
+North America,2012,Carbapenemase,0,8,0.0,0.0,32.44
+North America,2013,MDR,1,17,5.88,1.05,26.98
+North America,2013,CipNS,7,17,41.18,21.61,63.99
+North America,2013,CipR,0,17,0.0,0.0,18.43
+North America,2013,ESBL,0,17,0.0,0.0,18.43
+North America,2013,XDR,0,17,0.0,0.0,18.43
+North America,2013,AziR,0,17,0.0,0.0,18.43
+North America,2013,Carbapenemase,0,17,0.0,0.0,18.43
+North America,2014,MDR,0,9,0.0,0.0,29.91
+North America,2014,CipNS,5,9,55.56,26.67,81.12
+North America,2014,CipR,0,9,0.0,0.0,29.91
+North America,2014,ESBL,0,9,0.0,0.0,29.91
+North America,2014,XDR,0,9,0.0,0.0,29.91
+North America,2014,AziR,0,9,0.0,0.0,29.91
+North America,2014,Carbapenemase,0,9,0.0,0.0,29.91
+North America,2015,MDR,3,36,8.33,2.87,21.83
+North America,2015,CipNS,8,36,22.22,11.72,38.08
+North America,2015,CipR,1,36,2.78,0.49,14.17
+North America,2015,ESBL,0,36,0.0,0.0,9.64
+North America,2015,XDR,0,36,0.0,0.0,9.64
+North America,2015,AziR,0,36,0.0,0.0,9.64
+North America,2015,Carbapenemase,0,36,0.0,0.0,9.64
+North America,2016,MDR,37,329,11.25,8.27,15.12
+North America,2016,CipNS,254,329,77.2,72.37,81.41
+North America,2016,CipR,21,329,6.38,4.21,9.56
+North America,2016,ESBL,0,329,0.0,0.0,1.15
+North America,2016,XDR,0,329,0.0,0.0,1.15
+North America,2016,AziR,0,329,0.0,0.0,1.15
+North America,2016,Carbapenemase,0,329,0.0,0.0,1.15
+North America,2017,MDR,54,495,10.91,8.46,13.96
+North America,2017,CipNS,391,495,78.99,75.18,82.35
+North America,2017,CipR,58,495,11.72,9.17,14.85
+North America,2017,ESBL,0,495,0.0,0.0,0.77
+North America,2017,XDR,0,495,0.0,0.0,0.77
+North America,2017,AziR,6,495,1.21,0.56,2.62
+North America,2017,Carbapenemase,0,495,0.0,0.0,0.77
+North America,2018,MDR,48,403,11.91,9.1,15.44
+North America,2018,CipNS,349,403,86.6,82.93,89.58
+North America,2018,CipR,60,403,14.89,11.74,18.69
+North America,2018,ESBL,18,403,4.47,2.84,6.95
+North America,2018,XDR,15,403,3.72,2.27,6.05
+North America,2018,AziR,0,403,0.0,0.0,0.94
+North America,2018,Carbapenemase,0,403,0.0,0.0,0.94
+North America,2019,MDR,66,471,14.01,11.17,17.44
+North America,2019,CipNS,361,471,76.65,72.62,80.24
+North America,2019,CipR,82,471,17.41,14.25,21.09
+North America,2019,ESBL,46,471,9.77,7.4,12.78
+North America,2019,XDR,42,471,8.92,6.66,11.83
+North America,2019,AziR,1,471,0.21,0.04,1.19
+North America,2019,Carbapenemase,0,471,0.0,0.0,0.81
+North America,2020,MDR,45,218,20.64,15.8,26.5
+North America,2020,CipNS,181,218,83.03,77.48,87.43
+North America,2020,CipR,44,218,20.18,15.39,26.01
+North America,2020,ESBL,27,218,12.39,8.65,17.42
+North America,2020,XDR,23,218,10.55,7.13,15.33
+North America,2020,AziR,1,218,0.46,0.08,2.55
+North America,2020,Carbapenemase,0,218,0.0,0.0,1.73
+North America,2021,MDR,35,244,14.34,10.5,19.3
+North America,2021,CipNS,181,244,74.18,68.34,79.27
+North America,2021,CipR,33,244,13.52,9.79,18.38
+North America,2021,ESBL,26,244,10.66,7.38,15.16
+North America,2021,XDR,14,244,5.74,3.45,9.4
+North America,2021,AziR,1,244,0.41,0.07,2.28
+North America,2021,Carbapenemase,0,244,0.0,0.0,1.55
+North America,2022,MDR,69,506,13.64,10.92,16.9
+North America,2022,CipNS,428,506,84.58,81.18,87.47
+North America,2022,CipR,80,506,15.81,12.89,19.25
+North America,2022,ESBL,49,506,9.68,7.4,12.57
+North America,2022,XDR,28,506,5.53,3.86,7.88
+North America,2022,AziR,2,506,0.4,0.11,1.43
+North America,2022,Carbapenemase,0,506,0.0,0.0,0.75
+North America,2023,MDR,52,429,12.12,9.36,15.55
+North America,2023,CipNS,367,429,85.55,81.9,88.56
+North America,2023,CipR,78,429,18.18,14.82,22.11
+North America,2023,ESBL,36,429,8.39,6.12,11.4
+North America,2023,XDR,18,429,4.2,2.67,6.53
+North America,2023,AziR,13,429,3.03,1.78,5.11
+North America,2023,Carbapenemase,0,429,0.0,0.0,0.89
+North America,2024,MDR,27,243,11.11,7.75,15.68
+North America,2024,CipNS,209,243,86.01,81.08,89.81
+North America,2024,CipR,34,243,13.99,10.19,18.92
+North America,2024,ESBL,15,243,6.17,3.78,9.93
+North America,2024,XDR,10,243,4.12,2.25,7.41
+North America,2024,AziR,5,243,2.06,0.88,4.73
+North America,2024,Carbapenemase,0,243,0.0,0.0,1.56
+North America,2025,MDR,37,484,7.64,5.6,10.36
+North America,2025,CipNS,416,484,85.95,82.57,88.76
+North America,2025,CipR,78,484,16.12,13.11,19.66
+North America,2025,ESBL,28,484,5.79,4.03,8.23
+North America,2025,XDR,11,484,2.27,1.27,4.02
+North America,2025,AziR,11,484,2.27,1.27,4.02
+North America,2025,Carbapenemase,0,484,0.0,0.0,0.79
+North America,2026,MDR,34,293,11.6,8.42,15.78
+North America,2026,CipNS,254,293,86.69,82.32,90.11
+North America,2026,CipR,39,293,13.31,9.89,17.68
+North America,2026,ESBL,21,293,7.17,4.74,10.71
+North America,2026,XDR,10,293,3.41,1.86,6.17
+North America,2026,AziR,6,293,2.05,0.94,4.39
+North America,2026,Carbapenemase,0,293,0.0,0.0,1.29
+Oceania,2010,MDR,0,2,0.0,0.0,65.76
+Oceania,2010,CipNS,1,2,50.0,9.45,90.55
+Oceania,2010,CipR,0,2,0.0,0.0,65.76
+Oceania,2010,ESBL,0,2,0.0,0.0,65.76
+Oceania,2010,XDR,0,2,0.0,0.0,65.76
+Oceania,2010,AziR,0,2,0.0,0.0,65.76
+Oceania,2010,Carbapenemase,0,2,0.0,0.0,65.76
+Oceania,2011,MDR,0,1,0.0,0.0,79.35
+Oceania,2011,CipNS,0,1,0.0,0.0,79.35
+Oceania,2011,CipR,0,1,0.0,0.0,79.35
+Oceania,2011,ESBL,0,1,0.0,0.0,79.35
+Oceania,2011,XDR,0,1,0.0,0.0,79.35
+Oceania,2011,AziR,0,1,0.0,0.0,79.35
+Oceania,2011,Carbapenemase,0,1,0.0,0.0,79.35
+Oceania,2012,MDR,0,7,0.0,0.0,35.43
+Oceania,2012,CipNS,1,7,14.29,2.57,51.31
+Oceania,2012,CipR,0,7,0.0,0.0,35.43
+Oceania,2012,ESBL,0,7,0.0,0.0,35.43
+Oceania,2012,XDR,0,7,0.0,0.0,35.43
+Oceania,2012,AziR,0,7,0.0,0.0,35.43
+Oceania,2012,Carbapenemase,0,7,0.0,0.0,35.43
+Oceania,2013,MDR,0,40,0.0,0.0,8.76
+Oceania,2013,CipNS,0,40,0.0,0.0,8.76
+Oceania,2013,CipR,0,40,0.0,0.0,8.76
+Oceania,2013,ESBL,0,40,0.0,0.0,8.76
+Oceania,2013,XDR,0,40,0.0,0.0,8.76
+Oceania,2013,AziR,0,40,0.0,0.0,8.76
+Oceania,2013,Carbapenemase,0,40,0.0,0.0,8.76
+Oceania,2014,MDR,0,67,0.0,0.0,5.42
+Oceania,2014,CipNS,2,67,2.99,0.82,10.25
+Oceania,2014,CipR,0,67,0.0,0.0,5.42
+Oceania,2014,ESBL,0,67,0.0,0.0,5.42
+Oceania,2014,XDR,0,67,0.0,0.0,5.42
+Oceania,2014,AziR,0,67,0.0,0.0,5.42
+Oceania,2014,Carbapenemase,0,67,0.0,0.0,5.42
+Oceania,2015,MDR,0,73,0.0,0.0,5.0
+Oceania,2015,CipNS,3,73,4.11,1.41,11.4
+Oceania,2015,CipR,0,73,0.0,0.0,5.0
+Oceania,2015,ESBL,0,73,0.0,0.0,5.0
+Oceania,2015,XDR,0,73,0.0,0.0,5.0
+Oceania,2015,AziR,0,73,0.0,0.0,5.0
+Oceania,2015,Carbapenemase,0,73,0.0,0.0,5.0
+Oceania,2016,MDR,0,77,0.0,0.0,4.75
+Oceania,2016,CipNS,0,77,0.0,0.0,4.75
+Oceania,2016,CipR,0,77,0.0,0.0,4.75
+Oceania,2016,ESBL,0,77,0.0,0.0,4.75
+Oceania,2016,XDR,0,77,0.0,0.0,4.75
+Oceania,2016,AziR,0,77,0.0,0.0,4.75
+Oceania,2016,Carbapenemase,0,77,0.0,0.0,4.75
+Oceania,2017,MDR,2,218,0.92,0.25,3.28
+Oceania,2017,CipNS,13,218,5.96,3.52,9.93
+Oceania,2017,CipR,2,218,0.92,0.25,3.28
+Oceania,2017,ESBL,0,218,0.0,0.0,1.73
+Oceania,2017,XDR,0,218,0.0,0.0,1.73
+Oceania,2017,AziR,0,218,0.0,0.0,1.73
+Oceania,2017,Carbapenemase,0,218,0.0,0.0,1.73
+Oceania,2018,MDR,7,294,2.38,1.16,4.83
+Oceania,2018,CipNS,50,294,17.01,13.14,21.72
+Oceania,2018,CipR,7,294,2.38,1.16,4.83
+Oceania,2018,ESBL,2,294,0.68,0.19,2.45
+Oceania,2018,XDR,2,294,0.68,0.19,2.45
+Oceania,2018,AziR,0,294,0.0,0.0,1.29
+Oceania,2018,Carbapenemase,0,294,0.0,0.0,1.29
+Oceania,2019,MDR,20,400,5.0,3.26,7.6
+Oceania,2019,CipNS,188,400,47.0,42.16,51.9
+Oceania,2019,CipR,32,400,8.0,5.72,11.08
+Oceania,2019,ESBL,9,400,2.25,1.19,4.22
+Oceania,2019,XDR,9,400,2.25,1.19,4.22
+Oceania,2019,AziR,0,400,0.0,0.0,0.95
+Oceania,2019,Carbapenemase,0,400,0.0,0.0,0.95
+Oceania,2020,MDR,12,120,10.0,5.81,16.67
+Oceania,2020,CipNS,80,120,66.67,57.83,74.47
+Oceania,2020,CipR,13,120,10.83,6.44,17.66
+Oceania,2020,ESBL,6,120,5.0,2.31,10.48
+Oceania,2020,XDR,4,120,3.33,1.3,8.26
+Oceania,2020,AziR,0,120,0.0,0.0,3.1
+Oceania,2020,Carbapenemase,0,120,0.0,0.0,3.1
+Oceania,2021,MDR,0,25,0.0,0.0,13.32
+Oceania,2021,CipNS,8,25,32.0,17.21,51.59
+Oceania,2021,CipR,1,25,4.0,0.71,19.54
+Oceania,2021,ESBL,0,25,0.0,0.0,13.32
+Oceania,2021,XDR,0,25,0.0,0.0,13.32
+Oceania,2021,AziR,0,25,0.0,0.0,13.32
+Oceania,2021,Carbapenemase,0,25,0.0,0.0,13.32
+Oceania,2022,MDR,6,225,2.67,1.23,5.69
+Oceania,2022,CipNS,58,225,25.78,20.5,31.87
+Oceania,2022,CipR,14,225,6.22,3.74,10.17
+Oceania,2022,ESBL,4,225,1.78,0.69,4.48
+Oceania,2022,XDR,4,225,1.78,0.69,4.48
+Oceania,2022,AziR,1,225,0.44,0.08,2.47
+Oceania,2022,Carbapenemase,0,225,0.0,0.0,1.68
+Oceania,2023,MDR,7,319,2.19,1.07,4.46
+Oceania,2023,CipNS,179,319,56.11,50.63,61.45
+Oceania,2023,CipR,47,319,14.73,11.26,19.04
+Oceania,2023,ESBL,5,319,1.57,0.67,3.62
+Oceania,2023,XDR,0,319,0.0,0.0,1.19
+Oceania,2023,AziR,4,319,1.25,0.49,3.18
+Oceania,2023,Carbapenemase,0,319,0.0,0.0,1.19
+Oceania,2024,MDR,4,103,3.88,1.52,9.56
+Oceania,2024,CipNS,80,103,77.67,68.72,84.63
+Oceania,2024,CipR,21,103,20.39,13.74,29.17
+Oceania,2024,ESBL,5,103,4.85,2.09,10.86
+Oceania,2024,XDR,3,103,2.91,1.0,8.22
+Oceania,2024,AziR,0,103,0.0,0.0,3.6
+Oceania,2024,Carbapenemase,0,103,0.0,0.0,3.6
+Oceania,2025,MDR,8,111,7.21,3.7,13.58
+Oceania,2025,CipNS,101,111,90.99,84.21,95.03
+Oceania,2025,CipR,9,111,8.11,4.32,14.69
+Oceania,2025,ESBL,4,111,3.6,1.41,8.9
+Oceania,2025,XDR,2,111,1.8,0.5,6.33
+Oceania,2025,AziR,4,111,3.6,1.41,8.9
+Oceania,2025,Carbapenemase,0,111,0.0,0.0,3.35
+Oceania,2026,MDR,13,82,15.85,9.51,25.26
+Oceania,2026,CipNS,81,82,98.78,93.41,99.78
+Oceania,2026,CipR,24,82,29.27,20.53,39.87
+Oceania,2026,ESBL,18,82,21.95,14.36,32.05
+Oceania,2026,XDR,6,82,7.32,3.4,15.06
+Oceania,2026,AziR,1,82,1.22,0.22,6.59
+Oceania,2026,Carbapenemase,0,82,0.0,0.0,4.48
+South Asia,2010,MDR,15,122,12.3,7.59,19.3
+South Asia,2010,CipNS,102,122,83.61,76.03,89.13
+South Asia,2010,CipR,8,122,6.56,3.36,12.41
+South Asia,2010,ESBL,0,122,0.0,0.0,3.05
+South Asia,2010,XDR,0,122,0.0,0.0,3.05
+South Asia,2010,AziR,0,122,0.0,0.0,3.05
+South Asia,2010,Carbapenemase,0,122,0.0,0.0,3.05
+South Asia,2011,MDR,15,99,15.15,9.4,23.5
+South Asia,2011,CipNS,94,99,94.95,88.72,97.82
+South Asia,2011,CipR,15,99,15.15,9.4,23.5
+South Asia,2011,ESBL,0,99,0.0,0.0,3.74
+South Asia,2011,XDR,0,99,0.0,0.0,3.74
+South Asia,2011,AziR,0,99,0.0,0.0,3.74
+South Asia,2011,Carbapenemase,0,99,0.0,0.0,3.74
+South Asia,2012,MDR,15,64,23.44,14.75,35.13
+South Asia,2012,CipNS,58,64,90.62,81.02,95.63
+South Asia,2012,CipR,10,64,15.62,8.71,26.43
+South Asia,2012,ESBL,0,64,0.0,0.0,5.66
+South Asia,2012,XDR,0,64,0.0,0.0,5.66
+South Asia,2012,AziR,0,64,0.0,0.0,5.66
+South Asia,2012,Carbapenemase,0,64,0.0,0.0,5.66
+South Asia,2013,MDR,16,62,25.81,16.55,37.88
+South Asia,2013,CipNS,62,62,100.0,94.17,100.0
+South Asia,2013,CipR,16,62,25.81,16.55,37.88
+South Asia,2013,ESBL,0,62,0.0,0.0,5.83
+South Asia,2013,XDR,0,62,0.0,0.0,5.83
+South Asia,2013,AziR,4,62,6.45,2.54,15.45
+South Asia,2013,Carbapenemase,0,62,0.0,0.0,5.83
+South Asia,2014,MDR,11,16,68.75,44.4,85.84
+South Asia,2014,CipNS,16,16,100.0,80.64,100.0
+South Asia,2014,CipR,1,16,6.25,1.11,28.33
+South Asia,2014,ESBL,0,16,0.0,0.0,19.36
+South Asia,2014,XDR,0,16,0.0,0.0,19.36
+South Asia,2014,AziR,8,16,50.0,28.0,72.0
+South Asia,2014,Carbapenemase,0,16,0.0,0.0,19.36
+South Asia,2015,MDR,6,25,24.0,11.5,43.43
+South Asia,2015,CipNS,24,25,96.0,80.46,99.29
+South Asia,2015,CipR,6,25,24.0,11.5,43.43
+South Asia,2015,ESBL,2,25,8.0,2.22,24.97
+South Asia,2015,XDR,2,25,8.0,2.22,24.97
+South Asia,2015,AziR,2,25,8.0,2.22,24.97
+South Asia,2015,Carbapenemase,0,25,0.0,0.0,13.32
+South Asia,2016,MDR,16,41,39.02,25.66,54.27
+South Asia,2016,CipNS,41,41,100.0,91.43,100.0
+South Asia,2016,CipR,10,41,24.39,13.83,39.34
+South Asia,2016,ESBL,2,41,4.88,1.35,16.14
+South Asia,2016,XDR,2,41,4.88,1.35,16.14
+South Asia,2016,AziR,11,41,26.83,15.69,41.93
+South Asia,2016,Carbapenemase,0,41,0.0,0.0,8.57
+South Asia,2017,MDR,4,26,15.38,6.15,33.53
+South Asia,2017,CipNS,24,26,92.31,75.86,97.86
+South Asia,2017,CipR,2,26,7.69,2.14,24.14
+South Asia,2017,ESBL,1,26,3.85,0.68,18.89
+South Asia,2017,XDR,1,26,3.85,0.68,18.89
+South Asia,2017,AziR,0,26,0.0,0.0,12.87
+South Asia,2017,Carbapenemase,0,26,0.0,0.0,12.87
+South Asia,2018,MDR,2,114,1.75,0.48,6.17
+South Asia,2018,CipNS,111,114,97.37,92.55,99.1
+South Asia,2018,CipR,21,114,18.42,12.38,26.52
+South Asia,2018,ESBL,4,114,3.51,1.37,8.68
+South Asia,2018,XDR,1,114,0.88,0.16,4.8
+South Asia,2018,AziR,6,114,5.26,2.43,11.01
+South Asia,2018,Carbapenemase,0,114,0.0,0.0,3.26
+South Asia,2019,MDR,30,261,11.49,8.17,15.93
+South Asia,2019,CipNS,226,261,86.59,81.92,90.2
+South Asia,2019,CipR,47,261,18.01,13.82,23.12
+South Asia,2019,ESBL,30,261,11.49,8.17,15.93
+South Asia,2019,XDR,28,261,10.73,7.53,15.07
+South Asia,2019,AziR,5,261,1.92,0.82,4.41
+South Asia,2019,Carbapenemase,0,261,0.0,0.0,1.45
+South Asia,2020,MDR,11,30,36.67,21.87,54.49
+South Asia,2020,CipNS,27,30,90.0,74.38,96.54
+South Asia,2020,CipR,11,30,36.67,21.87,54.49
+South Asia,2020,ESBL,7,30,23.33,11.79,40.93
+South Asia,2020,XDR,7,30,23.33,11.79,40.93
+South Asia,2020,AziR,0,30,0.0,0.0,11.35
+South Asia,2020,Carbapenemase,0,30,0.0,0.0,11.35
+South Asia,2021,MDR,31,60,51.67,39.31,63.82
+South Asia,2021,CipNS,59,60,98.33,91.14,99.71
+South Asia,2021,CipR,34,60,56.67,44.1,68.43
+South Asia,2021,ESBL,28,60,46.67,34.63,59.11
+South Asia,2021,XDR,27,60,45.0,33.09,57.51
+South Asia,2021,AziR,0,60,0.0,0.0,6.02
+South Asia,2021,Carbapenemase,0,60,0.0,0.0,6.02
+South Asia,2022,MDR,34,133,25.56,18.91,33.59
+South Asia,2022,CipNS,129,133,96.99,92.52,98.82
+South Asia,2022,CipR,64,133,48.12,39.8,56.54
+South Asia,2022,ESBL,60,133,45.11,36.91,53.59
+South Asia,2022,XDR,17,133,12.78,8.14,19.52
+South Asia,2022,AziR,0,133,0.0,0.0,2.81
+South Asia,2022,Carbapenemase,1,133,0.75,0.13,4.14
+South Asia,2023,MDR,2,327,0.61,0.17,2.2
+South Asia,2023,CipNS,275,327,84.1,79.74,87.66
+South Asia,2023,CipR,206,327,63.0,57.64,68.05
+South Asia,2023,ESBL,191,327,58.41,53.0,63.62
+South Asia,2023,XDR,1,327,0.31,0.05,1.71
+South Asia,2023,AziR,1,327,0.31,0.05,1.71
+South Asia,2023,Carbapenemase,0,327,0.0,0.0,1.16
+South Asia,2024,MDR,0,37,0.0,0.0,9.41
+South Asia,2024,CipNS,36,37,97.3,86.18,99.52
+South Asia,2024,CipR,15,37,40.54,26.35,56.51
+South Asia,2024,ESBL,29,37,78.38,62.8,88.61
+South Asia,2024,XDR,0,37,0.0,0.0,9.41
+South Asia,2024,AziR,0,37,0.0,0.0,9.41
+South Asia,2024,Carbapenemase,14,37,37.84,24.06,53.9
+South Asia,2025,MDR,0,24,0.0,0.0,13.8
+South Asia,2025,CipNS,24,24,100.0,86.2,100.0
+South Asia,2025,CipR,20,24,83.33,64.15,93.32
+South Asia,2025,ESBL,20,24,83.33,64.15,93.32
+South Asia,2025,XDR,0,24,0.0,0.0,13.8
+South Asia,2025,AziR,0,24,0.0,0.0,13.8
+South Asia,2025,Carbapenemase,16,24,66.67,46.71,82.03
+Southeast Asia,2010,MDR,27,33,81.82,65.61,91.39
+Southeast Asia,2010,CipNS,31,33,93.94,80.39,98.32
+Southeast Asia,2010,CipR,0,33,0.0,0.0,10.43
+Southeast Asia,2010,ESBL,0,33,0.0,0.0,10.43
+Southeast Asia,2010,XDR,0,33,0.0,0.0,10.43
+Southeast Asia,2010,AziR,0,33,0.0,0.0,10.43
+Southeast Asia,2010,Carbapenemase,0,33,0.0,0.0,10.43
+Southeast Asia,2011,MDR,44,48,91.67,80.45,96.71
+Southeast Asia,2011,CipNS,47,48,97.92,89.1,99.63
+Southeast Asia,2011,CipR,0,48,0.0,0.0,7.41
+Southeast Asia,2011,ESBL,0,48,0.0,0.0,7.41
+Southeast Asia,2011,XDR,0,48,0.0,0.0,7.41
+Southeast Asia,2011,AziR,0,48,0.0,0.0,7.41
+Southeast Asia,2011,Carbapenemase,0,48,0.0,0.0,7.41
+Southeast Asia,2012,MDR,72,80,90.0,81.49,94.85
+Southeast Asia,2012,CipNS,76,80,95.0,87.84,98.04
+Southeast Asia,2012,CipR,0,80,0.0,0.0,4.58
+Southeast Asia,2012,ESBL,0,80,0.0,0.0,4.58
+Southeast Asia,2012,XDR,0,80,0.0,0.0,4.58
+Southeast Asia,2012,AziR,0,80,0.0,0.0,4.58
+Southeast Asia,2012,Carbapenemase,0,80,0.0,0.0,4.58
+Southeast Asia,2013,MDR,0,1,0.0,0.0,79.35
+Southeast Asia,2013,CipNS,0,1,0.0,0.0,79.35
+Southeast Asia,2013,CipR,0,1,0.0,0.0,79.35
+Southeast Asia,2013,ESBL,0,1,0.0,0.0,79.35
+Southeast Asia,2013,XDR,0,1,0.0,0.0,79.35
+Southeast Asia,2013,AziR,0,1,0.0,0.0,79.35
+Southeast Asia,2013,Carbapenemase,0,1,0.0,0.0,79.35
+Southeast Asia,2015,MDR,0,1,0.0,0.0,79.35
+Southeast Asia,2015,CipNS,0,1,0.0,0.0,79.35
+Southeast Asia,2015,CipR,0,1,0.0,0.0,79.35
+Southeast Asia,2015,ESBL,0,1,0.0,0.0,79.35
+Southeast Asia,2015,XDR,0,1,0.0,0.0,79.35
+Southeast Asia,2015,AziR,0,1,0.0,0.0,79.35
+Southeast Asia,2015,Carbapenemase,0,1,0.0,0.0,79.35
+Southeast Asia,2016,MDR,0,5,0.0,0.0,43.45
+Southeast Asia,2016,CipNS,1,5,20.0,3.62,62.45
+Southeast Asia,2016,CipR,0,5,0.0,0.0,43.45
+Southeast Asia,2016,ESBL,1,5,20.0,3.62,62.45
+Southeast Asia,2016,XDR,0,5,0.0,0.0,43.45
+Southeast Asia,2016,AziR,0,5,0.0,0.0,43.45
+Southeast Asia,2016,Carbapenemase,0,5,0.0,0.0,43.45
+Southeast Asia,2017,MDR,1,8,12.5,2.24,47.09
+Southeast Asia,2017,CipNS,3,8,37.5,13.68,69.43
+Southeast Asia,2017,CipR,2,8,25.0,7.15,59.07
+Southeast Asia,2017,ESBL,0,8,0.0,0.0,32.44
+Southeast Asia,2017,XDR,0,8,0.0,0.0,32.44
+Southeast Asia,2017,AziR,0,8,0.0,0.0,32.44
+Southeast Asia,2017,Carbapenemase,0,8,0.0,0.0,32.44
+Southeast Asia,2018,MDR,1,11,9.09,1.62,37.74
+Southeast Asia,2018,CipNS,4,11,36.36,15.17,64.62
+Southeast Asia,2018,CipR,2,11,18.18,5.14,47.7
+Southeast Asia,2018,ESBL,0,11,0.0,0.0,25.88
+Southeast Asia,2018,XDR,0,11,0.0,0.0,25.88
+Southeast Asia,2018,AziR,0,11,0.0,0.0,25.88
+Southeast Asia,2018,Carbapenemase,0,11,0.0,0.0,25.88
+Southeast Asia,2019,MDR,0,8,0.0,0.0,32.44
+Southeast Asia,2019,CipNS,8,8,100.0,67.56,100.0
+Southeast Asia,2019,CipR,5,8,62.5,30.57,86.32
+Southeast Asia,2019,ESBL,0,8,0.0,0.0,32.44
+Southeast Asia,2019,XDR,0,8,0.0,0.0,32.44
+Southeast Asia,2019,AziR,2,8,25.0,7.15,59.07
+Southeast Asia,2019,Carbapenemase,0,8,0.0,0.0,32.44
+Southeast Asia,2020,MDR,1,8,12.5,2.24,47.09
+Southeast Asia,2020,CipNS,6,8,75.0,40.93,92.85
+Southeast Asia,2020,CipR,0,8,0.0,0.0,32.44
+Southeast Asia,2020,ESBL,0,8,0.0,0.0,32.44
+Southeast Asia,2020,XDR,0,8,0.0,0.0,32.44
+Southeast Asia,2020,AziR,1,8,12.5,2.24,47.09
+Southeast Asia,2020,Carbapenemase,0,8,0.0,0.0,32.44
+Southeast Asia,2021,MDR,0,1,0.0,0.0,79.35
+Southeast Asia,2021,CipNS,0,1,0.0,0.0,79.35
+Southeast Asia,2021,CipR,0,1,0.0,0.0,79.35
+Southeast Asia,2021,ESBL,0,1,0.0,0.0,79.35
+Southeast Asia,2021,XDR,0,1,0.0,0.0,79.35
+Southeast Asia,2021,AziR,0,1,0.0,0.0,79.35
+Southeast Asia,2021,Carbapenemase,0,1,0.0,0.0,79.35
+Southeast Asia,2022,MDR,0,1,0.0,0.0,79.35
+Southeast Asia,2022,CipNS,1,1,100.0,20.65,100.0
+Southeast Asia,2022,CipR,0,1,0.0,0.0,79.35
+Southeast Asia,2022,ESBL,0,1,0.0,0.0,79.35
+Southeast Asia,2022,XDR,0,1,0.0,0.0,79.35
+Southeast Asia,2022,AziR,0,1,0.0,0.0,79.35
+Southeast Asia,2022,Carbapenemase,0,1,0.0,0.0,79.35
+Southeast Asia,2023,MDR,0,22,0.0,0.0,14.87
+Southeast Asia,2023,CipNS,22,22,100.0,85.13,100.0
+Southeast Asia,2023,CipR,21,22,95.45,78.2,99.19
+Southeast Asia,2023,ESBL,0,22,0.0,0.0,14.87
+Southeast Asia,2023,XDR,0,22,0.0,0.0,14.87
+Southeast Asia,2023,AziR,3,22,13.64,4.75,33.33
+Southeast Asia,2023,Carbapenemase,0,22,0.0,0.0,14.87
+Southeast Asia,2024,MDR,0,31,0.0,0.0,11.03
+Southeast Asia,2024,CipNS,31,31,100.0,88.97,100.0
+Southeast Asia,2024,CipR,29,31,93.55,79.28,98.21
+Southeast Asia,2024,ESBL,0,31,0.0,0.0,11.03
+Southeast Asia,2024,XDR,0,31,0.0,0.0,11.03
+Southeast Asia,2024,AziR,3,31,9.68,3.35,24.9
+Southeast Asia,2024,Carbapenemase,0,31,0.0,0.0,11.03
+Sub-Saharan Africa,2010,MDR,10,18,55.56,33.72,75.44
+Sub-Saharan Africa,2010,CipNS,9,18,50.0,29.03,70.97
+Sub-Saharan Africa,2010,CipR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2010,ESBL,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2010,XDR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2010,AziR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2010,Carbapenemase,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2011,MDR,4,10,40.0,16.82,68.73
+Sub-Saharan Africa,2011,CipNS,2,10,20.0,5.67,50.98
+Sub-Saharan Africa,2011,CipR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2011,ESBL,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2011,XDR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2011,AziR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2011,Carbapenemase,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2012,MDR,22,29,75.86,57.89,87.78
+Sub-Saharan Africa,2012,CipNS,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2012,CipR,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2012,ESBL,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2012,XDR,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2012,AziR,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2012,Carbapenemase,0,29,0.0,0.0,11.7
+Sub-Saharan Africa,2013,MDR,12,18,66.67,43.75,83.72
+Sub-Saharan Africa,2013,CipNS,7,18,38.89,20.31,61.38
+Sub-Saharan Africa,2013,CipR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2013,ESBL,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2013,XDR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2013,AziR,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2013,Carbapenemase,0,18,0.0,0.0,17.59
+Sub-Saharan Africa,2014,MDR,7,10,70.0,39.68,89.22
+Sub-Saharan Africa,2014,CipNS,2,10,20.0,5.67,50.98
+Sub-Saharan Africa,2014,CipR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2014,ESBL,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2014,XDR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2014,AziR,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2014,Carbapenemase,0,10,0.0,0.0,27.75
+Sub-Saharan Africa,2015,MDR,37,43,86.05,72.74,93.44
+Sub-Saharan Africa,2015,CipNS,26,43,60.47,45.58,73.63
+Sub-Saharan Africa,2015,CipR,0,43,0.0,0.0,8.2
+Sub-Saharan Africa,2015,ESBL,0,43,0.0,0.0,8.2
+Sub-Saharan Africa,2015,XDR,0,43,0.0,0.0,8.2
+Sub-Saharan Africa,2015,AziR,0,43,0.0,0.0,8.2
+Sub-Saharan Africa,2015,Carbapenemase,0,43,0.0,0.0,8.2
+Sub-Saharan Africa,2016,MDR,38,49,77.55,64.12,86.98
+Sub-Saharan Africa,2016,CipNS,32,49,65.31,51.31,77.08
+Sub-Saharan Africa,2016,CipR,2,49,4.08,1.13,13.71
+Sub-Saharan Africa,2016,ESBL,0,49,0.0,0.0,7.27
+Sub-Saharan Africa,2016,XDR,0,49,0.0,0.0,7.27
+Sub-Saharan Africa,2016,AziR,0,49,0.0,0.0,7.27
+Sub-Saharan Africa,2016,Carbapenemase,0,49,0.0,0.0,7.27
+Sub-Saharan Africa,2017,MDR,46,84,54.76,44.14,64.96
+Sub-Saharan Africa,2017,CipNS,19,84,22.62,14.99,32.65
+Sub-Saharan Africa,2017,CipR,1,84,1.19,0.21,6.44
+Sub-Saharan Africa,2017,ESBL,0,84,0.0,0.0,4.37
+Sub-Saharan Africa,2017,XDR,0,84,0.0,0.0,4.37
+Sub-Saharan Africa,2017,AziR,0,84,0.0,0.0,4.37
+Sub-Saharan Africa,2017,Carbapenemase,0,84,0.0,0.0,4.37
+Sub-Saharan Africa,2018,MDR,118,160,73.75,66.43,79.95
+Sub-Saharan Africa,2018,CipNS,89,160,55.62,47.88,63.1
+Sub-Saharan Africa,2018,CipR,19,160,11.88,7.74,17.8
+Sub-Saharan Africa,2018,ESBL,0,160,0.0,0.0,2.34
+Sub-Saharan Africa,2018,XDR,0,160,0.0,0.0,2.34
+Sub-Saharan Africa,2018,AziR,0,160,0.0,0.0,2.34
+Sub-Saharan Africa,2018,Carbapenemase,0,160,0.0,0.0,2.34
+Sub-Saharan Africa,2019,MDR,176,207,85.02,79.53,89.24
+Sub-Saharan Africa,2019,CipNS,94,207,45.41,38.77,52.22
+Sub-Saharan Africa,2019,CipR,4,207,1.93,0.75,4.86
+Sub-Saharan Africa,2019,ESBL,1,207,0.48,0.09,2.69
+Sub-Saharan Africa,2019,XDR,1,207,0.48,0.09,2.69
+Sub-Saharan Africa,2019,AziR,0,207,0.0,0.0,1.82
+Sub-Saharan Africa,2019,Carbapenemase,0,207,0.0,0.0,1.82
+Sub-Saharan Africa,2020,MDR,52,82,63.41,52.61,73.02
+Sub-Saharan Africa,2020,CipNS,20,82,24.39,16.38,34.69
+Sub-Saharan Africa,2020,CipR,3,82,3.66,1.25,10.21
+Sub-Saharan Africa,2020,ESBL,0,82,0.0,0.0,4.48
+Sub-Saharan Africa,2020,XDR,0,82,0.0,0.0,4.48
+Sub-Saharan Africa,2020,AziR,0,82,0.0,0.0,4.48
+Sub-Saharan Africa,2020,Carbapenemase,0,82,0.0,0.0,4.48
+Sub-Saharan Africa,2021,MDR,63,103,61.17,51.51,70.01
+Sub-Saharan Africa,2021,CipNS,44,103,42.72,33.6,52.36
+Sub-Saharan Africa,2021,CipR,0,103,0.0,0.0,3.6
+Sub-Saharan Africa,2021,ESBL,0,103,0.0,0.0,3.6
+Sub-Saharan Africa,2021,XDR,0,103,0.0,0.0,3.6
+Sub-Saharan Africa,2021,AziR,0,103,0.0,0.0,3.6
+Sub-Saharan Africa,2021,Carbapenemase,0,103,0.0,0.0,3.6
+Sub-Saharan Africa,2022,MDR,122,152,80.26,73.22,85.81
+Sub-Saharan Africa,2022,CipNS,33,152,21.71,15.9,28.92
+Sub-Saharan Africa,2022,CipR,0,152,0.0,0.0,2.46
+Sub-Saharan Africa,2022,ESBL,0,152,0.0,0.0,2.46
+Sub-Saharan Africa,2022,XDR,0,152,0.0,0.0,2.46
+Sub-Saharan Africa,2022,AziR,0,152,0.0,0.0,2.46
+Sub-Saharan Africa,2022,Carbapenemase,0,152,0.0,0.0,2.46
+Sub-Saharan Africa,2023,MDR,115,163,70.55,63.15,77.01
+Sub-Saharan Africa,2023,CipNS,36,163,22.09,16.4,29.06
+Sub-Saharan Africa,2023,CipR,4,163,2.45,0.96,6.14
+Sub-Saharan Africa,2023,ESBL,4,163,2.45,0.96,6.14
+Sub-Saharan Africa,2023,XDR,4,163,2.45,0.96,6.14
+Sub-Saharan Africa,2023,AziR,0,163,0.0,0.0,2.3
+Sub-Saharan Africa,2023,Carbapenemase,0,163,0.0,0.0,2.3
+Sub-Saharan Africa,2024,MDR,54,89,60.67,50.29,70.18
+Sub-Saharan Africa,2024,CipNS,12,89,13.48,7.88,22.1
+Sub-Saharan Africa,2024,CipR,4,89,4.49,1.76,10.99
+Sub-Saharan Africa,2024,ESBL,0,89,0.0,0.0,4.14
+Sub-Saharan Africa,2024,XDR,0,89,0.0,0.0,4.14
+Sub-Saharan Africa,2024,AziR,0,89,0.0,0.0,4.14
+Sub-Saharan Africa,2024,Carbapenemase,0,89,0.0,0.0,4.14
+Sub-Saharan Africa,2025,MDR,102,168,60.71,53.17,67.78
+Sub-Saharan Africa,2025,CipNS,37,168,22.02,16.42,28.88
+Sub-Saharan Africa,2025,CipR,1,168,0.6,0.11,3.29
+Sub-Saharan Africa,2025,ESBL,3,168,1.79,0.61,5.12
+Sub-Saharan Africa,2025,XDR,0,168,0.0,0.0,2.24
+Sub-Saharan Africa,2025,AziR,4,168,2.38,0.93,5.96
+Sub-Saharan Africa,2025,Carbapenemase,0,168,0.0,0.0,2.24
+Sub-Saharan Africa,2026,MDR,69,122,56.56,47.69,65.02
+Sub-Saharan Africa,2026,CipNS,15,122,12.3,7.59,19.3
+Sub-Saharan Africa,2026,CipR,1,122,0.82,0.14,4.5
+Sub-Saharan Africa,2026,ESBL,1,122,0.82,0.14,4.5
+Sub-Saharan Africa,2026,XDR,1,122,0.82,0.14,4.5
+Sub-Saharan Africa,2026,AziR,1,122,0.82,0.14,4.5
+Sub-Saharan Africa,2026,Carbapenemase,0,122,0.0,0.0,3.05

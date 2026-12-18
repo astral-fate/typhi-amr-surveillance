@@ -1,0 +1,28 @@
+antibiotic,Computational Method,Laboratory Method
+amoxicillin/clavulanic acid,962,6
+ampicillin,1113,166
+ampicillin_clavulanic_acid,151,0
+azithromycin,1113,93
+cefotaxime,1113,1
+cefoxitin,1113,9
+ceftazidime,0,84
+ceftiofur,1113,0
+ceftriaxone,1113,164
+chloramphenicol,1113,166
+ciprofloxacin,1113,144
+co_trimoxazole,151,0
+ertapenem,0,34
+geamycin,151,0
+gentamicin,962,95
+kanamycin,1113,2
+meropenem,0,93
+nalidixic acid,1113,36
+pefloxacin,1113,84
+spectinomycin,1113,2
+streptomycin,1113,9
+sulfamethoxazole,1113,2
+sulfisoxazole,1113,0
+tetracycline,1113,95
+trimethoprim,962,2
+trimethoprim/sulfamethoxazole,962,163
+trimotheprim,151,0

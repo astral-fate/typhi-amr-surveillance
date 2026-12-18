@@ -1,0 +1,50 @@
+specification,marker,or_per_year,lo,hi,p,n,events
+Primary (cluster-robust SE by BioProject),MDR,0.987,0.9185,1.0607,0.7217,14538,3223
+Primary (cluster-robust SE by BioProject),CipNS,1.0794,0.9726,1.1978,0.1507,14538,10568
+Primary (cluster-robust SE by BioProject),CipR,1.089,1.0375,1.143,0.0006,14538,2260
+Primary (cluster-robust SE by BioProject),ESBL,1.1954,1.1253,1.2699,0.0,14538,1221
+Primary (cluster-robust SE by BioProject),XDR,1.1208,1.0594,1.1857,0.0001,14538,667
+Primary (cluster-robust SE by BioProject),AziR,1.1098,0.9551,1.2895,0.1739,14538,160
+Primary (cluster-robust SE by BioProject),Carbapenemase,1.5913,1.2423,2.0385,0.0002,14538,36
+Model-based SE (no clustering),MDR,0.987,0.9772,0.9969,0.0102,14538,3223
+Model-based SE (no clustering),CipNS,1.0794,1.0693,1.0894,0.0,14538,10568
+Model-based SE (no clustering),CipR,1.089,1.0755,1.1027,0.0,14538,2260
+Model-based SE (no clustering),ESBL,1.1954,1.1733,1.218,0.0,14538,1221
+Model-based SE (no clustering),XDR,1.1208,1.0956,1.1466,0.0,14538,667
+Model-based SE (no clustering),AziR,1.1098,1.0607,1.161,0.0,14538,160
+Model-based SE (no clustering),Carbapenemase,1.5913,1.3458,1.8816,0.0,14538,36
+Adjusted for region (fixed effects),MDR,0.966,0.9339,0.9992,0.0446,14538,3223
+Adjusted for region (fixed effects),CipNS,1.1061,1.0172,1.2027,0.0183,14538,10568
+Adjusted for region (fixed effects),CipR,1.1218,1.0476,1.2013,0.001,14538,2260
+Adjusted for region (fixed effects),ESBL,1.2492,1.1192,1.3943,0.0001,14538,1221
+Adjusted for region (fixed effects),XDR,1.1105,1.0656,1.1573,0.0,14538,667
+Adjusted for region (fixed effects),AziR,1.134,0.993,1.2949,0.0633,14538,160
+Adjusted for region (fixed effects),Carbapenemase,5.0828,0.7422,34.8083,0.0977,14538,36
+Excluding partial year 2026,MDR,0.9819,0.9083,1.0614,0.6455,13653,3011
+Excluding partial year 2026,CipNS,1.0788,0.9743,1.1944,0.1445,13653,9849
+Excluding partial year 2026,CipR,1.1027,1.0427,1.1662,0.0006,13653,2108
+Excluding partial year 2026,ESBL,1.2317,1.1424,1.3279,0.0,13653,1123
+Excluding partial year 2026,XDR,1.1253,1.0691,1.1846,0.0,13653,602
+Excluding partial year 2026,AziR,1.1113,0.9369,1.3181,0.2256,13653,144
+Excluding partial year 2026,Carbapenemase,2.2437,1.2183,4.132,0.0095,13653,36
+Excluding USA and United Kingdom,MDR,1.0017,0.8626,1.1631,0.9825,6438,1602
+Excluding USA and United Kingdom,CipNS,0.9911,0.862,1.1395,0.9001,6438,3509
+Excluding USA and United Kingdom,CipR,1.1282,0.9979,1.2756,0.0541,6438,882
+Excluding USA and United Kingdom,ESBL,1.29,1.1163,1.4907,0.0006,6438,490
+Excluding USA and United Kingdom,XDR,1.0901,1.0019,1.1861,0.0451,6438,163
+Excluding USA and United Kingdom,AziR,0.9926,0.8585,1.1478,0.9204,6438,66
+Excluding USA and United Kingdom,Carbapenemase,1.9589,1.51,2.5413,0.0,6438,32
+Endemic-setting countries only,MDR,1.0211,0.8728,1.1945,0.7943,4769,1414
+Endemic-setting countries only,CipNS,0.9379,0.822,1.0703,0.3416,4769,2124
+Endemic-setting countries only,CipR,1.1745,0.9722,1.4189,0.0953,4769,587
+Endemic-setting countries only,ESBL,1.3632,1.0717,1.734,0.0116,4769,395
+Endemic-setting countries only,XDR,1.105,0.9825,1.2428,0.0959,4769,97
+Endemic-setting countries only,AziR,0.9695,0.8339,1.1272,0.6875,4769,50
+Endemic-setting countries only,Carbapenemase,2.1245,1.3654,3.3055,0.0008,4769,31
+BioProjects weighted equally,MDR,0.9982,0.9386,1.0616,0.9549,14538,3223
+BioProjects weighted equally,CipNS,1.1322,1.0592,1.2102,0.0003,14538,10568
+BioProjects weighted equally,CipR,1.1094,1.0322,1.1925,0.0048,14538,2260
+BioProjects weighted equally,ESBL,1.136,1.0592,1.2183,0.0004,14538,1221
+BioProjects weighted equally,XDR,1.0667,1.0014,1.1362,0.0452,14538,667
+BioProjects weighted equally,AziR,0.9835,0.8906,1.086,0.7417,14538,160
+BioProjects weighted equally,Carbapenemase,3.3831,2.1309,5.371,0.0,14538,36

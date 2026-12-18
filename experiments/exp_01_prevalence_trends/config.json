@@ -1,0 +1,12 @@
+{
+  "experiment": "exp_01_prevalence_trends",
+  "title": "Primary Prevalence and 2010-2026 BioProject-Clustered Trends",
+  "live_script": "src/analysis/03_analysis.py",
+  "required_tables": [
+    "T1_dataset_by_region.csv",
+    "T2_prevalence_by_region.csv",
+    "T3_trend_models.csv",
+    "S1_filtering_flow.csv"
+  ],
+  "seed": 42
+}

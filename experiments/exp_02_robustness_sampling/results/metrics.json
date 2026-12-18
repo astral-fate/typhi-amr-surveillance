@@ -1,0 +1,11 @@
+{
+  "status": "verified",
+  "gbd_weighted_esbl_pct": 13.14,
+  "gbd_weighted_cipns_pct": 77.59,
+  "gbd_weighted_cipr_pct": 21.21,
+  "gbd_weighted_esbl_or": 1.482,
+  "post_emergence_2016_esbl_or": 1.161,
+  "post_emergence_2016_xdr_or": 1.07,
+  "gtgc_years_recovered": 862,
+  "travel_reassigned_n": 2254
+}

@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "n_assemblies": 98,
+  "ndm_qc_pass": "36/36",
+  "ndm_4311_n": "31/32",
+  "ndm_incx3_n": "30/32",
+  "xdr_4311p1_n": "50/50",
+  "xdr_incy_n": "37/50",
+  "esbl_nonxdr_4312_n": "10/15"
+}

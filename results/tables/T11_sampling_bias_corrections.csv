@@ -1,0 +1,29 @@
+specification,marker,n,events,or_yr,ci_lo,ci_hi,p
+Primary (PD year & region),MDR,14538,3223,0.987,0.918,1.061,0.7217163035179096
+Primary (PD year & region),CipNS,14538,10568,1.079,0.973,1.198,0.15070151889878491
+Primary (PD year & region),CipR,14538,2260,1.089,1.038,1.143,0.0005554527385009525
+Primary (PD year & region),ESBL,14538,1221,1.195,1.125,1.27,7.244661501648633e-09
+Primary (PD year & region),XDR,14538,667,1.121,1.059,1.186,7.181588510036209e-05
+Primary (PD year & region),AziR,14538,160,1.11,0.955,1.289,0.17391979971765092
+Primary (PD year & region),Carbapenemase,14538,36,1.591,1.242,2.038,0.00023609268401774108
+With 928 GTGC-recovered years,MDR,14583,3230,0.987,0.919,1.061,0.7312699115654557
+With 928 GTGC-recovered years,CipNS,14583,10600,1.079,0.973,1.198,0.15073222015023668
+With 928 GTGC-recovered years,CipR,14583,2268,1.089,1.038,1.143,0.000541049337010547
+With 928 GTGC-recovered years,ESBL,14583,1225,1.195,1.125,1.27,6.606860200730162e-09
+With 928 GTGC-recovered years,XDR,14583,671,1.121,1.059,1.186,7.125230730774296e-05
+With 928 GTGC-recovered years,AziR,14583,160,1.111,0.955,1.291,0.1722141268565106
+With 928 GTGC-recovered years,Carbapenemase,14583,36,1.592,1.243,2.039,0.0002299579977883502
+Travel-origin reassigned (endemic regions),MDR,7019,1620,1.006,0.849,1.193,0.9412686219963297
+Travel-origin reassigned (endemic regions),CipNS,7019,4094,0.974,0.839,1.13,0.7283841420556096
+Travel-origin reassigned (endemic regions),CipR,7019,1011,1.124,0.989,1.276,0.07342102394732196
+Travel-origin reassigned (endemic regions),ESBL,7019,485,1.337,1.128,1.583,0.0007801233237813216
+Travel-origin reassigned (endemic regions),XDR,7019,160,1.111,1.012,1.219,0.027591636753407044
+Travel-origin reassigned (endemic regions),AziR,7019,68,0.999,0.855,1.168,0.9895286336699078
+Travel-origin reassigned (endemic regions),Carbapenemase,7019,31,2.022,1.53,2.673,7.622963497777187e-07
+GBD 2017 burden-weighted (endemic countries),MDR,4769,1414,0.916,0.795,1.055,0.22348118280423956
+GBD 2017 burden-weighted (endemic countries),CipNS,4769,2124,0.947,0.824,1.088,0.4403211547424807
+GBD 2017 burden-weighted (endemic countries),CipR,4769,587,1.245,1.073,1.444,0.00383996276230791
+GBD 2017 burden-weighted (endemic countries),ESBL,4769,395,1.482,1.159,1.893,0.0016729805982868139
+GBD 2017 burden-weighted (endemic countries),XDR,4769,97,1.112,0.993,1.245,0.06580846287369063
+GBD 2017 burden-weighted (endemic countries),AziR,4769,50,0.966,0.839,1.112,0.6269221798118175
+GBD 2017 burden-weighted (endemic countries),Carbapenemase,4769,31,3.19,1.29,7.892,0.012063389430720097

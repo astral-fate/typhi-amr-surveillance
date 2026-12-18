@@ -1,0 +1,12 @@
+{
+  "experiment": "exp_05_ena_pilot",
+  "title": "Independent ENA-Only Assembly Pilot and Geographic Standardisation",
+  "live_script": "src/analysis/08_pilot_analysis.py",
+  "required_tables": [
+    "S17_pilot_by_period.csv",
+    "S18_pilot_weighted.csv",
+    "S19_pilot_geo_standardised.csv",
+    "S20_pilot_assembly_qc.csv"
+  ],
+  "seed": 42
+}

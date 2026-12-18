@@ -1,0 +1,19 @@
+cohort,drug,rule,n,R,S,tp,fp,fn,tn,sens,sens_lo,sens_hi,spec,spec_lo,spec_hi,ppv,npv,kappa
+All GTGC-linked Lab AST,ampicillin,primary,438,92,346,59,18,33,328,64.1,53.9,73.2,94.8,91.9,96.7,76.6,90.9,0.627
+All GTGC-linked Lab AST,chloramphenicol,primary,439,90,349,55,21,35,328,61.1,50.8,70.5,94.0,91.0,96.0,72.4,90.4,0.585
+All GTGC-linked Lab AST,trimethoprim/sulfamethoxazole,primary,407,92,315,53,20,39,295,57.6,47.4,67.2,93.7,90.4,95.9,72.6,88.3,0.553
+All GTGC-linked Lab AST,ciprofloxacin,primary,212,110,102,73,33,37,69,66.4,57.1,74.5,67.6,58.1,75.9,68.9,65.1,0.34
+All GTGC-linked Lab AST,ciprofloxacin,excluding gyrB S464,212,110,102,71,32,39,70,64.5,55.3,72.9,68.6,59.1,76.8,68.9,64.2,0.331
+All GTGC-linked Lab AST,nalidixic acid,primary,158,64,94,60,17,4,77,93.8,85.0,97.5,81.9,72.9,88.4,77.9,95.1,0.733
+All GTGC-linked Lab AST,ceftriaxone,primary,188,1,187,0,0,1,187,0.0,0.0,79.3,100.0,98.0,100.0,,99.5,0.0
+All GTGC-linked Lab AST,tetracycline,primary,170,37,133,29,4,8,129,78.4,62.8,88.6,97.0,92.5,98.8,87.9,94.2,0.784
+All GTGC-linked Lab AST,azithromycin,primary,115,0,115,0,0,0,115,,,,100.0,96.8,100.0,,100.0,
+External-only (not in PD),ampicillin,primary,336,47,289,19,7,28,282,40.4,27.6,54.7,97.6,95.1,98.8,73.1,91.0,0.467
+External-only (not in PD),chloramphenicol,primary,338,48,290,17,9,31,281,35.4,23.4,49.6,96.9,94.2,98.4,65.4,90.1,0.4
+External-only (not in PD),trimethoprim/sulfamethoxazole,primary,307,50,257,17,7,33,250,34.0,22.4,47.8,97.3,94.5,98.7,70.8,88.3,0.396
+External-only (not in PD),ciprofloxacin,primary,136,68,68,31,26,37,42,45.6,34.3,57.3,61.8,49.9,72.4,54.4,53.2,0.074
+External-only (not in PD),ciprofloxacin,excluding gyrB S464,136,68,68,29,25,39,43,42.6,31.6,54.5,63.2,51.4,73.7,53.7,52.4,0.059
+External-only (not in PD),nalidixic acid,primary,119,29,90,25,14,4,76,86.2,69.4,94.5,84.4,75.6,90.5,64.1,95.0,0.633
+External-only (not in PD),ceftriaxone,primary,93,1,92,0,0,1,92,0.0,0.0,79.3,100.0,96.0,100.0,,98.9,0.0
+External-only (not in PD),tetracycline,primary,85,18,67,12,0,6,67,66.7,43.7,83.7,100.0,94.6,100.0,100.0,91.8,0.759
+External-only (not in PD),azithromycin,primary,34,0,34,0,0,0,34,,,,100.0,89.8,100.0,,100.0,

@@ -1,0 +1,13 @@
+,0
+n_genomes,33
+gene_level_agreement,0.9848
+gene_level_kappa,0.9582
+genomes_identical_acquired_profile,27
+qrdr_amrfinder_pos,29
+qrdr_bvbrc_pos,33
+dfrA_missed_alleles,{'dfrA51': 3}
+bvbrc_hits_total,4403
+bvbrc_hits_acquired_family,262
+bvbrc_hits_pct_acquired,6.0
+bvbrc_hits_per_genome_median,126.0
+bvbrc_elements_in_all_genomes,95

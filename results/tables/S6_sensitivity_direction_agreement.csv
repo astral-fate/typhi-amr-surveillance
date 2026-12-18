@@ -1,0 +1,5 @@
+analysis,n_sig_primary_compared,direction_agreement
+2015-2025 only,26,0.962
+endemic countries only,12,1.0
+exclude isolates with partial/HMM hits,29,1.0
+include submitter-labelled Typhi with incomplete in silico serotype,29,1.0

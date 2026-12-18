@@ -1,0 +1,14 @@
+{
+  "experiment": "exp_04_concordance_validation",
+  "title": "Laboratory Phenotype Validation and Three-Platform Annotation Concordance",
+  "live_script": "src/analysis/12_expanded_concordance.py",
+  "required_tables": [
+    "T6_genotype_phenotype_concordance.csv",
+    "T6_sxt_addition.csv",
+    "T9_bvbrc_concordance_expanded.csv",
+    "T10_gtgc_concordance.csv",
+    "T12_expanded_phenotype_concordance.csv",
+    "S30_gyrb_ast_metadata.csv"
+  ],
+  "seed": 42
+}

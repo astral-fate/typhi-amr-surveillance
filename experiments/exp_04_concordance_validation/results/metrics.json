@@ -1,0 +1,13 @@
+{
+  "status": "verified",
+  "lab_ast_n": 172,
+  "amp_sens_pct": 97.6,
+  "chl_sens_pct": 98.8,
+  "sxt_sens_pct": 94.9,
+  "cip_sens_pct": 100.0,
+  "bvbrc_expanded_n": 1136,
+  "bvbrc_agree_pct": 96.95,
+  "bvbrc_kappa": 0.92,
+  "gtgc_n": 4164,
+  "gtgc_kappa_min": 0.975
+}

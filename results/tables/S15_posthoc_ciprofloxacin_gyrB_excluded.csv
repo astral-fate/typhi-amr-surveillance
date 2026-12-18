@@ -1,0 +1,2 @@
+drug,n,phenotype_R,geno_pos,TP,FP,FN,TN,sensitivity,sens_lo,sens_hi,specificity,spec_lo,spec_hi,PPV,NPV,kappa
+ciprofloxacin (post-hoc: gyrB S464/E466 excluded),144,100,100,97,3,3,41,97.0,91.5,99.0,93.2,81.8,97.7,97.0,93.2,0.902

@@ -1,0 +1,10 @@
+{
+  "status": "verified",
+  "pilot_in_window_n": 257,
+  "pilot_region_mappable_n": 247,
+  "positive_control": "SRR10279247",
+  "pilot_mdr_pct": 28.7,
+  "main_std_mdr_pct": 36.2,
+  "pilot_cipns_pct": 57.5,
+  "main_std_cipns_pct": 64.1
+}
